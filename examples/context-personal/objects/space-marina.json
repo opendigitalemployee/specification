@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "0.3.0-draft",
+  "kind": "Space",
+  "layer": "environment",
+  "id": "urn:ode:example:context-personal:space-marina",
+  "version": "1.0.0",
+  "title": "space-marina",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true,
+    "author": "ODE fixture author"
+  },
+  "spec": {
+    "purpose": "Synthetic personal context for preparation and review",
+    "responsiblePartyRef": {
+      "objectId": "urn:ode:example:context-personal:marina",
+      "version": "1.0.0"
+    },
+    "environmentRefs": [
+      {
+        "objectId": "urn:ode:example:context-personal:environment",
+        "version": "1.0.0"
+      }
+    ],
+    "memberships": [
+      {
+        "id": "member-marina",
+        "memberRef": {
+          "objectId": "urn:ode:example:context-personal:marina",
+          "version": "1.0.0"
+        },
+        "status": "active",
+        "basis": {
+          "kind": "stated",
+          "source": "Synthetic declared membership",
+          "recordedAt": "2026-10-22T12:00:00Z",
+          "attributedToRef": {
+            "objectId": "urn:ode:example:context-personal:marina",
+            "version": "1.0.0"
+          }
+        }
+      },
+      {
+        "id": "member-agent-personal",
+        "memberRef": {
+          "objectId": "urn:ode:example:context-personal:agent-personal",
+          "version": "1.0.0"
+        },
+        "status": "active",
+        "basis": {
+          "kind": "stated",
+          "source": "Synthetic declared membership",
+          "recordedAt": "2026-10-22T12:00:00Z",
+          "attributedToRef": {
+            "objectId": "urn:ode:example:context-personal:marina",
+            "version": "1.0.0"
+          }
+        }
+      }
+    ],
+    "stakeholders": [
+      {
+        "id": "marina-planning",
+        "aboutRef": {
+          "objectId": "urn:ode:example:context-personal:work",
+          "version": "1.0.0"
+        },
+        "relevance": [
+          "receives-result"
+        ],
+        "concerns": [
+          {
+            "id": "lighter-tuesday",
+            "statement": "Снизить число встреч во вторник",
+            "basis": {
+              "kind": "stated",
+              "source": "Хочу разгрузить вторник; покажи варианты переноса встреч, ничего пока не отправляй.",
+              "recordedAt": "2026-10-22T12:00:00Z",
+              "attributedToRef": {
+                "objectId": "urn:ode:example:context-personal:marina",
+                "version": "1.0.0"
+              }
+            },
+            "handling": {
+              "action": "Предложить варианты; запрос запрещает отправку приглашений.",
+              "status": "open"
+            }
+          }
+        ],
+        "partyRef": {
+          "objectId": "urn:ode:example:context-personal:marina",
+          "version": "1.0.0"
+        }
+      },
+      {
+        "id": "ilya-calendar",
+        "aboutRef": {
+          "objectId": "urn:ode:example:context-personal:work",
+          "version": "1.0.0"
+        },
+        "relevance": [
+          "may-bear-consequence"
+        ],
+        "concerns": [
+          {
+            "id": "calendar-burden",
+            "statement": "Илье может быть неудобно другое время",
+            "basis": {
+              "kind": "inferred",
+              "source": "Перенос может создать неудобство Илье; его мнение пока не запрашивали.",
+              "recordedAt": "2026-10-22T12:00:00Z",
+              "attributedToRef": {
+                "objectId": "urn:ode:example:context-personal:assistant-personal",
+                "version": "1.0.0"
+              }
+            },
+            "handling": {
+              "action": "Не выдавать предположение за пожелание Ильи; сначала показать Марине варианты и неизвестное.",
+              "status": "open"
+            },
+            "effectStatus": "possible"
+          }
+        ],
+        "partyRef": {
+          "objectId": "urn:ode:example:context-personal:ilya",
+          "version": "1.0.0"
+        }
+      }
+    ],
+    "stakeholderReview": {
+      "status": "in-progress",
+      "scope": "This described proposal only",
+      "limitations": [
+        "Authored fictional sources; stakeholder completeness and authority are not independently established."
+      ]
+    }
+  }
+}

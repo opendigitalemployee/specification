@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.1.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "id": "urn:dep:demo:client-brief",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "kind": "Work",
   "layer": "agent",
   "title": "Client Brief",
@@ -21,33 +21,33 @@
     "acceptanceRefs": [
       {
         "objectId": "urn:dep:demo:check-performance",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       {
         "objectId": "urn:dep:demo:check-reliability",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       {
         "objectId": "urn:dep:demo:check-alignment",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "skillRefs": [
       {
         "objectId": "urn:dep:demo:brief-skill",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "toolRefs": [
       {
         "objectId": "urn:dep:demo:read-records",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "policyRefs": [
       {
         "objectId": "urn:dep:demo:review-policy",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "stopConditions": [
@@ -55,7 +55,7 @@
     ],
     "basedOn": {
       "objectId": "urn:dep:demo:brief-method",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "steps": [
       {
@@ -74,15 +74,19 @@
             "skillRefs": [
               {
                 "objectId": "urn:dep:demo:brief-skill",
-                "version": "1.0.0"
+                "version": "2.0.0"
               }
-            ]
+            ],
+            "performerRef": {
+              "objectId": "urn:dep:demo:employee",
+              "version": "2.0.0"
+            }
           }
         ],
         "toolBindingRefs": [
           {
             "objectId": "urn:dep:demo:read-binding",
-            "version": "1.0.0"
+            "version": "2.0.0"
           }
         ]
       }
@@ -90,7 +94,7 @@
     "dataRefs": [
       {
         "objectId": "urn:dep:demo:appointments-snapshot",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "trigger": {

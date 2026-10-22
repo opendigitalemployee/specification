@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.2.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "kind": "Check",
   "layer": "dna",
   "id": "urn:ode:example:product-employee:check",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "Decision record remains reviewable",
   "status": "draft",
   "provenance": {

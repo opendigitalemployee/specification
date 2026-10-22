@@ -6,19 +6,39 @@ This is a structural check, not the private pack/restore tool.
 import argparse
 import hashlib
 import json
+import re
+from datetime import datetime
 from functools import lru_cache
 from pathlib import Path
 from jsonschema import Draft202012Validator, FormatChecker
 
-CURRENT_VERSION = '0.2.0-draft'
-SUPPORTED_VERSIONS = ('0.1.0-draft', CURRENT_VERSION)
+CURRENT_VERSION = '0.3.0-draft'
+SUPPORTED_VERSIONS = (CURRENT_VERSION,)
+
+
+def format_checker():
+    checker = FormatChecker()
+    # jsonschema's optional date-time dependency is not present in every host.
+    @checker.checks('date-time', raises=(ValueError, OverflowError))
+    def date_time(value):
+        if not isinstance(value, str):
+            return True
+        if not re.fullmatch(r'\d{4}-\d\d-\d\d[Tt]\d\d:\d\d:\d\d(?:\.\d+)?(?:[Zz]|[+-]\d\d:\d\d)',value):
+            return False
+        datetime.fromisoformat(value.upper().replace('Z','+00:00'))
+        return True
+    return checker
+
+
+def entrypoint_kinds(version):
+    return [('dna', 'AgentDNA'), ('environments', 'Environment'), ('agents', 'DigitalEmployee'), ('spaces', 'Space')]
 
 
 def schema_directory(root, version):
     if version not in SUPPORTED_VERSIONS:
         raise ValueError('Unsupported specification version: '+str(version))
     root = Path(root)
-    return root/'spec/schema' if version == CURRENT_VERSION else root/'spec/versions'/version/'schema'
+    return root/'spec/schema'
 
 
 def identity(ref):
@@ -28,21 +48,67 @@ def identity(ref):
 def validate_relationships(objects, version):
     for obj in objects.values():
         spec = obj['spec']
-        if version == '0.1.0-draft' and obj['kind'] in ('ClientAgent', 'ToolBinding'):
-            env = objects.get(identity(spec['environmentRef']))
-            if env and identity(env['spec']['organizationRef']) != identity(spec['organizationRef']):
-                raise ValueError('Organization and environment disagree for '+obj['id'])
-        if version == CURRENT_VERSION and obj['kind'] == 'ToolBinding':
+        if obj['kind'] == 'ToolBinding':
             env = objects.get(identity(spec['environmentRef']))
             if env and identity(env['spec']['controllerRef']) != identity(spec['controllerRef']):
                 raise ValueError('Tool binding and environment controllers disagree for '+obj['id'])
         # Serving a person does not require owning every environment used by them.
         # Cross-boundary access needs an explicit policy reference; its existence
         # does not prove approval, enforcement, or runtime readiness.
-        if version == CURRENT_VERSION and obj['kind'] == 'ClientAgent':
+        if obj['kind'] == 'DigitalEmployee':
             env = objects.get(identity(spec['environmentRef']))
             if env and identity(env['spec']['controllerRef']) != identity(spec['servesRef']) and not spec.get('policyRefs'):
                 raise ValueError('Cross-boundary agent requires explicit policyRefs: '+obj['id'])
+    validate_context(objects)
+
+
+def validate_context(objects):
+    def target(ref):
+        return objects.get(identity(ref))
+    def unique(rows, key, label):
+        values = [key(row) for row in rows]
+        if len(values) != len(set(values)):
+            raise ValueError('Duplicate '+label)
+    def person(ref):
+        obj = target(ref)
+        return obj is None or (obj['kind'] == 'Party' and obj['spec']['category'] == 'person')
+    def member(space, ref):
+        return any(identity(m['memberRef']) == identity(ref) and m['status'] == 'active'
+                   for m in space['spec']['memberships'])
+    for obj in objects.values():
+        spec = obj['spec']
+        if obj['kind'] == 'Space':
+            unique(spec['memberships'], lambda x:x['id'], 'membership id')
+            unique(spec['memberships'], lambda x:identity(x['memberRef']), 'member')
+            unique(spec['stakeholders'], lambda x:x['id'], 'stakeholder id')
+            concerns = [c for row in spec['stakeholders'] for c in row['concerns']]
+            unique(concerns, lambda x:x['id'], 'concern id')
+            ids = {c['id'] for c in concerns}
+            for c in concerns:
+                for ref in c.get('conflictsWith', []):
+                    if ref not in ids or ref == c['id']:
+                        raise ValueError('Invalid concern conflict reference')
+        elif obj['kind'] == 'AgentIdentity':
+            home = target(spec['homeSpaceRef'])
+            if home and not member(home, {'objectId': obj['id'], 'version': obj['version']}):
+                raise ValueError('HomeSpace requires active membership of AgentIdentity')
+        elif obj['kind'] == 'DigitalEmployee' and 'identityRef' in spec:
+            space = target(spec['spaceRef'])
+            if space and not member(space, spec['identityRef']):
+                raise ValueError('Working Space requires active membership of AgentIdentity')
+        elif obj['kind'] == 'Work':
+            unique(spec['steps'], lambda x:x['id'], 'work step id')
+            for step in spec['steps']:
+                for c in step['contributions']:
+                    ref = c.get('performerRef')
+                    if obj['layer'] != 'dna' and ref is None:
+                        raise ValueError('Contextual Work contribution requires performerRef')
+                    if ref and c['actor'] == 'human' and not person(ref):
+                        raise ValueError('Human performer must be Party(category=person)')
+                    performer = target(ref) if ref else None
+                    expected = {'agent':'DigitalEmployee', 'other-agent':'DigitalEmployee', 'system':'Connection'}
+                    if performer and c['actor'] in expected and performer['kind'] != expected[c['actor']]:
+                        raise ValueError('Work actor and performer kind disagree')
 
 
 def read(path):
@@ -84,7 +150,7 @@ def references(value, rules, field=None):
 def validator(schema_text):
     schema=json.loads(schema_text)
     Draft202012Validator.check_schema(schema)
-    return Draft202012Validator(schema,format_checker=FormatChecker())
+    return Draft202012Validator(schema,format_checker=format_checker())
 
 
 def check(package, standard_root):
@@ -121,11 +187,12 @@ def check(package, standard_root):
             if key not in objects and key not in external: raise ValueError('Unresolved reference from '+owner)
             if target and kinds and target['kind'] not in kinds: raise ValueError('Wrong target kind from '+owner)
             if target and value.get('layer')=='dna' and target['layer']!='dna': raise ValueError('DNA binds local context')
-    for group, kind in [('dna','AgentDNA'),('environments','Environment'),('agents','ClientAgent')]:
+    for group, kind in entrypoint_kinds(version):
         for ref in manifest['entrypoints'].get(group,[]):
             if objects.get(identity(ref),{}).get('kind')!=kind: raise ValueError('Invalid included entrypoint: '+group)
     required={'dna':'dna','environment':'environments','client':'agents','backup':'agents'}[manifest['profile']]
-    if not manifest['entrypoints'].get(required): raise ValueError('Missing required package root')
+    space_root = manifest['profile']=='environment' and manifest['entrypoints'].get('spaces')
+    if not manifest['entrypoints'].get(required) and not space_root: raise ValueError('Missing required package root')
     validate_relationships(objects,version)
     lock=read(local(package,'package.lock.json'))
     if lock.get('format')!='digital-employee-lock' or lock.get('specVersion')!=version or lock.get('packageId')!=manifest['id'] or lock.get('packageVersion')!=manifest['version'] or set(lock.get('files',{}))!=files:
@@ -133,7 +200,7 @@ def check(package, standard_root):
     for path in files:
         if hashlib.sha256(local(package,path).read_bytes()).hexdigest()!=lock['files'][path]: raise ValueError('Checksum mismatch: '+path)
     return {'valid':True,'specVersion':version,'objects':len(objects),'externalDependencies':len(external),
-            'scope':'schemas, exact references, affiliation relations, inventory and hashes',
+            'scope':'schemas, exact references, affiliation, identity/Space membership, stakeholder records, performers, inventory and hashes',
             'nativeFormatsChecked':False,'runtimeTested':False,'authorityVerified':False}
 
 

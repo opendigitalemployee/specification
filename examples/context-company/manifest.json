@@ -1,0 +1,111 @@
+{
+  "format": "digital-employee-package",
+  "specVersion": "0.3.0-draft",
+  "id": "urn:ode:example:context-company:package",
+  "version": "1.0.0",
+  "profile": "client",
+  "title": "Synthetic company agent context",
+  "entrypoints": {
+    "agents": [
+      {
+        "objectId": "urn:ode:example:context-company:assistant-support",
+        "version": "1.0.0"
+      }
+    ],
+    "environments": [
+      {
+        "objectId": "urn:ode:example:context-company:environment",
+        "version": "1.0.0"
+      }
+    ],
+    "spaces": [
+      {
+        "objectId": "urn:ode:example:context-company:space-support",
+        "version": "1.0.0"
+      }
+    ],
+    "dna": [
+      {
+        "objectId": "urn:ode:example:context-company:dna",
+        "version": "1.0.0"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "id": "urn:ode:example:context-company:company",
+      "version": "1.0.0",
+      "kind": "Party",
+      "path": "objects/company.json"
+    },
+    {
+      "id": "urn:ode:example:context-company:operator",
+      "version": "1.0.0",
+      "kind": "Party",
+      "path": "objects/operator.json"
+    },
+    {
+      "id": "urn:ode:example:context-company:dna",
+      "version": "1.0.0",
+      "kind": "AgentDNA",
+      "path": "objects/dna.json"
+    },
+    {
+      "id": "urn:ode:example:context-company:environment",
+      "version": "1.0.0",
+      "kind": "Environment",
+      "path": "objects/environment.json"
+    },
+    {
+      "id": "urn:ode:example:context-company:agent-support",
+      "version": "1.0.0",
+      "kind": "AgentIdentity",
+      "path": "objects/agent-support.json"
+    },
+    {
+      "id": "urn:ode:example:context-company:space-support",
+      "version": "1.0.0",
+      "kind": "Space",
+      "path": "objects/space-support.json"
+    },
+    {
+      "id": "urn:ode:example:context-company:policy",
+      "version": "1.0.0",
+      "kind": "Policy",
+      "path": "objects/policy.json"
+    },
+    {
+      "id": "urn:ode:example:context-company:acceptance",
+      "version": "1.0.0",
+      "kind": "Check",
+      "path": "objects/acceptance.json"
+    },
+    {
+      "id": "urn:ode:example:context-company:work",
+      "version": "1.0.0",
+      "kind": "Work",
+      "path": "objects/work.json"
+    },
+    {
+      "id": "urn:ode:example:context-company:interaction",
+      "version": "1.0.0",
+      "kind": "InteractionContract",
+      "path": "objects/interaction.json"
+    },
+    {
+      "id": "urn:ode:example:context-company:assistant-support",
+      "version": "1.0.0",
+      "kind": "DigitalEmployee",
+      "path": "objects/assistant-support.json"
+    }
+  ],
+  "resources": [
+    {
+      "path": "README.md",
+      "mediaType": "text/markdown",
+      "role": "attachment"
+    }
+  ],
+  "externalDependencies": [],
+  "standards": []
+}

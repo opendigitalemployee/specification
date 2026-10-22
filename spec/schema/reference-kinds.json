@@ -24,13 +24,73 @@
     "Environment"
   ],
   "agentRef": [
-    "ClientAgent"
+    "DigitalEmployee"
   ],
   "agentRefs": [
-    "ClientAgent"
+    "DigitalEmployee"
   ],
   "basedOnAgentRef": [
-    "ClientAgent"
+    "DigitalEmployee"
+  ],
+  "identityRef": [
+    "AgentIdentity"
+  ],
+  "homeSpaceRef": [
+    "Space"
+  ],
+  "spaceRef": [
+    "Space"
+  ],
+  "responsiblePartyRef": [
+    "Party",
+    "Organization"
+  ],
+  "partyRef": [
+    "Party",
+    "Organization"
+  ],
+  "memberRef": [
+    "Party",
+    "Organization",
+    "AgentIdentity"
+  ],
+  "participantRef": [
+    "Party",
+    "DigitalEmployee",
+    "Connection"
+  ],
+  "performerRef": [
+    "Party",
+    "DigitalEmployee",
+    "Connection"
+  ],
+  "representativeRef": [
+    "Party",
+    "Organization"
+  ],
+  "mandateRef": [
+    "Policy",
+    "Decision"
+  ],
+  "attributedToRef": [
+    "Party",
+    "Organization",
+    "DigitalEmployee"
+  ],
+  "reviewerRef": [
+    "Party",
+    "Organization",
+    "DigitalEmployee"
+  ],
+  "aboutRef": [
+    "Space",
+    "DigitalEmployee",
+    "Work",
+    "GoalMap",
+    "Decision"
+  ],
+  "channelRefs": [
+    "Connection"
   ],
   "workRefs": [
     "Work"

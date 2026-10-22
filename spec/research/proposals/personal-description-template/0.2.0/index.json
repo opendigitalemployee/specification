@@ -1,0 +1,29 @@
+{
+  "format": "ode.experimental.personal-description-index",
+  "formatVersion": "0.1.0",
+  "version": "0.2.0",
+  "descriptionId": null,
+  "synthetic": false,
+  "status": "draft",
+  "completionMeaning": "Dated authored description, linked self-diagnosis and explicit dependencies with routed gaps; no backup or runtime claim.",
+  "artifacts": [
+    {
+      "role": "reflective_profile",
+      "path": "profile.json",
+      "sha256": "262a035585315b05b84386cca4f6d702db357b90efd5743b1d39edf63218681b"
+    },
+    {
+      "role": "structured_composition",
+      "path": "components.json",
+      "sha256": "fab91efc875b4ffbd30f3edea9e2f25d55d40d84a39090ac1653e4712fced3f1"
+    },
+    {
+      "role": "assessment",
+      "path": "assessment.json",
+      "sha256": "83f7ccc7f803857abaeae2546c147eb88c31f170a72f0e1257d7172891900f4f"
+    }
+  ],
+  "resources": [],
+  "dependencyView": "components.json#/dependencies",
+  "backup": "not_created"
+}

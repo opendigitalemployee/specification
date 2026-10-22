@@ -1,7 +1,7 @@
 {
   "format": "ode.experimental.self-diagnosis-checklists",
-  "version": "0.1.0",
-  "date": "2026-10-04",
+  "version": "0.2.0",
+  "date": "2026-10-22",
   "status": "informative_experiment",
   "role": "Agent describing and diagnosing its current description",
   "taskContext": "CHG-0003 / SELF-01; not a new normative role or profile kind",
@@ -198,6 +198,31 @@
       "checkId": "D25",
       "condition": "platform-evolution",
       "question": "How are changes versioned, reviewed, regression-checked and rolled back?"
+    },
+    {
+      "checkId": "D26",
+      "condition": "platform-evolution",
+      "question": "What is my persistent identity, HomeSpace and current working Space?"
+    },
+    {
+      "checkId": "D27",
+      "condition": "outcomes-alignment",
+      "question": "Whose interests, contributions or consequences matter, including people outside the Space?"
+    },
+    {
+      "checkId": "D28",
+      "condition": "working-environment",
+      "question": "For each concern, who stated or inferred it, from which source and when; what remains unknown?"
+    },
+    {
+      "checkId": "D29",
+      "condition": "governance",
+      "question": "Are membership, representation, permission and accepted goals separately grounded?"
+    },
+    {
+      "checkId": "D30",
+      "condition": "outcomes-alignment",
+      "question": "Which interests conflict, what handling is proposed and what remains for a human decision?"
     }
   ],
   "qualityChecklist": [

@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.1.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "id": "urn:dep:demo:activation",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "kind": "ActivationBinding",
   "layer": "agent",
   "title": "Activation",
@@ -12,16 +12,16 @@
   "spec": {
     "skillRef": {
       "objectId": "urn:dep:demo:brief-skill",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "ownerRef": {
       "objectId": "urn:dep:demo:employee",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "trigger": {
       "workRef": {
         "objectId": "urn:dep:demo:client-brief",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       "stepId": "prepare"
     },

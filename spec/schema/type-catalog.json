@@ -1,5 +1,5 @@
 {
-  "specVersion": "0.2.0-draft",
+  "specVersion": "0.3.0-draft",
   "types": [
     {
       "kind": "AgentDNA",
@@ -158,7 +158,7 @@
       ]
     },
     {
-      "kind": "ClientAgent",
+      "kind": "DigitalEmployee",
       "layers": [
         "agent"
       ],
@@ -184,7 +184,47 @@
         "checkRefs",
         "customizations",
         "basedOnAgentRef",
-        "requiredCapabilities"
+        "requiredCapabilities",
+        "identityRef",
+        "spaceRef"
+      ]
+    },
+    {
+      "kind": "AgentIdentity",
+      "layers": [
+        "agent"
+      ],
+      "requiredFields": [
+        "homeSpaceRef"
+      ],
+      "fields": [
+        "homeSpaceRef",
+        "aliases",
+        "description",
+        "channelRefs"
+      ]
+    },
+    {
+      "kind": "Space",
+      "layers": [
+        "environment"
+      ],
+      "requiredFields": [
+        "purpose",
+        "responsiblePartyRef",
+        "memberships",
+        "stakeholders",
+        "stakeholderReview"
+      ],
+      "fields": [
+        "purpose",
+        "responsiblePartyRef",
+        "environmentRefs",
+        "goalRefs",
+        "policyRefs",
+        "memberships",
+        "stakeholders",
+        "stakeholderReview"
       ]
     },
     {

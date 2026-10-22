@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "0.3.0-draft",
+  "kind": "Party",
+  "layer": "environment",
+  "id": "urn:dep:demo:reviewer",
+  "version": "2.0.0",
+  "title": "Synthetic human reviewer",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true
+  },
+  "spec": {
+    "category": "person",
+    "description": "Fictional designated human reviewer; permissions remain separate."
+  }
+}

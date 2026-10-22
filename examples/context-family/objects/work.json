@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.3.0-draft",
+  "kind": "Work",
+  "layer": "agent",
+  "id": "urn:ode:example:context-family:work",
+  "version": "1.0.0",
+  "title": "work",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true,
+    "author": "ODE fixture author"
+  },
+  "spec": {
+    "workKind": "one-off",
+    "outcome": "A proposal ready for human review",
+    "input": {},
+    "output": {
+      "proposal": "text"
+    },
+    "steps": [
+      {
+        "id": "prepare",
+        "input": {},
+        "output": {},
+        "contributions": [
+          {
+            "actor": "agent",
+            "performerRef": {
+              "objectId": "urn:ode:example:context-family:assistant-family",
+              "version": "1.0.0"
+            },
+            "action": "Prepare the options and stakeholder map",
+            "output": "proposal"
+          }
+        ]
+      },
+      {
+        "id": "review",
+        "input": {},
+        "output": {},
+        "contributions": [
+          {
+            "actor": "human",
+            "performerRef": {
+              "objectId": "urn:ode:example:context-family:nina",
+              "version": "1.0.0"
+            },
+            "action": "Review the proposal and record a separate decision",
+            "output": "review",
+            "policyRefs": [
+              {
+                "objectId": "urn:ode:example:context-family:policy",
+                "version": "1.0.0"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "acceptanceRefs": [
+      {
+        "objectId": "urn:ode:example:context-family:acceptance",
+        "version": "1.0.0"
+      }
+    ],
+    "policyRefs": [
+      {
+        "objectId": "urn:ode:example:context-family:policy",
+        "version": "1.0.0"
+      }
+    ]
+  }
+}

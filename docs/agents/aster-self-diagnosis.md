@@ -1,6 +1,6 @@
 # Aster self-diagnosis
 
-Readable view of the [assessment](../../examples/personal-description/0.2.0/assessment.json) for the fictional Aster 0.2.0 [profile](../../examples/personal-description/0.2.0/profile.json). Ratings are author judgments. Agreement is unconfirmed; no behavior was evaluated.
+Readable view of the [assessment](../../examples/personal-description/0.3.0/assessment.json) for the fictional Aster 0.3.0 [profile](../../examples/personal-description/0.3.0/profile.json). Ratings are author judgments. Agreement is unconfirmed; no behavior was evaluated.
 
 Profile SHA-256: `3a6f615ad94ac0b33687cd50cb14e852304455b7895608ef6ac542d62cdc127a`.
 

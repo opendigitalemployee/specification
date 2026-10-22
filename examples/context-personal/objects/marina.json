@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "0.3.0-draft",
+  "kind": "Party",
+  "layer": "environment",
+  "id": "urn:ode:example:context-personal:marina",
+  "version": "1.0.0",
+  "title": "marina",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true,
+    "author": "ODE fixture author"
+  },
+  "spec": {
+    "category": "person"
+  }
+}

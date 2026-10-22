@@ -1,15 +1,15 @@
 # AFFILIATION-01: describe whom an agent serves
 
-**Procedure · 0.1.0 · specification 0.2.0-draft · 4 October 2026.** Use this when creating a normative ClientAgent package. The [self-description collection](self-description.md) may supply reviewed facts but is not automatically converted to a package.
+**Procedure · 0.2.0 · specification 0.3.0-draft · 22 October 2026.** Use this when creating a normative DigitalEmployee package. The [self-description collection](self-description.md) may supply reviewed facts but is not automatically converted to a package.
 
 ## Prerequisites and result
 
-Identify the served party and working environment, or their explicit external dependencies. If either is unknown, retain the gap in the description and do not invent a person or organization to pass validation. Result: exact Party/Organization, ClientAgent, Environment and applicable ToolBinding/WorldModel relationships, with a valid inventory and lock. This describes an affiliation; it does not establish legal ownership or authorize execution.
+Identify the served party and working environment, or their explicit external dependencies. If either is unknown, retain the gap in the description and do not invent a person or organization to pass validation. Result: exact Party/Organization, DigitalEmployee, Environment and applicable ToolBinding/WorldModel relationships, with a valid inventory and lock. This describes an affiliation; it does not establish legal ownership or authorize execution.
 
 ## Steps
 
 1. **Identify whom the agent serves.** Create or pin a Party with category `person`, `family`, `team`, `organization` or `other`. For `other`, supply `categoryLabel`. ID and title can be pseudonymous; neither a legal identity nor an organization ID is required. A role such as assistant, manager or specialist belongs in Role. A family/team party denotes that collective without requiring its member list.
-2. **Separate the relationships.** Set ClientAgent.servesRef. Record authorityRef only when the responsible assigning/reviewing party is known. Set Environment.controllerRef, then the same controller on its ToolBinding objects. A WorldModel records its own controllerRef. Do not assume the served person controls every environment or can authorize another party's resources.
+2. **Separate the relationships.** Set DigitalEmployee.servesRef. Record authorityRef only when the responsible assigning/reviewing party is known. Set Environment.controllerRef, then the same controller on its ToolBinding objects. A WorldModel records its own controllerRef. Do not assume the served person controls every environment or can authorize another party's resources.
 3. **State authority and access separately.** Use Policy for actions, scope, approval, enforcement and revocation. A personal agent using a team's environment needs policyRefs describing that boundary. A structurally valid approval-required policy may still be awaiting approval. External dependencies need resolution and checks before admission.
 4. **Compose the package.** Pin DNA and environment, selected roles/methods and any defined work. An empty workRefs list is permitted when no formal Work has been established. Inventory all included object/resource files and preserve exact versions. Do not bundle surrounding repositories or credentials merely because they are dependencies.
 5. **Check it.** Use the current schemas and the read-only package checker below. Review the actual meaning, authority and external dependencies separately. Missing responsible-party agreement remains a gap after structural validation.
@@ -77,15 +77,20 @@ The company agent uses the same shape:
 }
 ```
 
-These snippets show only the relationship fields. Each linked package supplies the complete graph: ClientAgent → served/authority parties and Environment → controller and WorldModel; ClientAgent → ToolBinding → the same Environment/controller plus ToolDefinition and Policy. All exact references resolve inside each example, and all included bytes are pinned in its lock. The three collective examples use a Party rather than requiring a second Organization object; an Organization target is also supported and regression-tested.
+These snippets show only the relationship fields. Each linked package supplies the complete graph: DigitalEmployee → served/authority parties and Environment → controller and WorldModel; DigitalEmployee → ToolBinding → the same Environment/controller plus ToolDefinition and Policy. All exact references resolve inside each example, and all included bytes are pinned in its lock. The three collective examples use a Party rather than requiring a second Organization object; an Organization target is also supported and regression-tested.
 
 For a personal agent using a team's environment, keep servesRef on the person and controllerRef on the team. The binding follows the team's controller. Add policyRefs for access across that boundary; structural validation accepts this arrangement only with that declared policy and does not assert that approval has already been given. A project itself is a work context, not automatically a person or legal entity: use `team` for its responsible collective, or `other` with a categoryLabel for a separately identified project party.
 
 Run the same check on each of the four linked package directories. CI performs these checks and positive/negative reference tests. These are schema/graph/integrity exercises, not executed family, project or company work.
 
-The [specification](../../../spec/SPECIFICATION.md#11-affiliation-authority-and-environment-control) defines the normative relationships and [migration rules](../../../spec/SPECIFICATION.md#91-compatibility-with-010-draft). Existing 0.1 packages keep their old version and schema. Migration requires reviewed new object versions and updated references; changing the version label alone is insufficient.
+The [specification](../../../spec/SPECIFICATION.md#11-affiliation-authority-and-environment-control) defines the normative relationships and [supported format](../../../spec/SPECIFICATION.md#91-supported-format). Active tools accept only 0.3. Earlier published drafts remain historical snapshots; no compatibility schemas or automatic conversion are shipped.
 
 Return to the [procedure index](README.md).
+
+
+## Persistent context and stakeholder map
+
+For persistent self-description, select AgentIdentity and Space together on DigitalEmployee. The identity selects its HomeSpace; home and working Spaces declare active membership. Follow [the context contract](../../../spec/CONTEXT.md) and [stakeholder inquiry](stakeholders.md). New worked packages are [personal](../../../examples/context-personal/README.md), [family](../../../examples/context-family/README.md) and [company](../../../examples/context-company/README.md). Older affiliation examples have also been refreshed to 0.3; their omissions remain explicit design limits.
 
 ---
 Copyright 2026 Taras Pustovoy and contributors. Licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).

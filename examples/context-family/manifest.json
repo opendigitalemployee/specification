@@ -1,0 +1,117 @@
+{
+  "format": "digital-employee-package",
+  "specVersion": "0.3.0-draft",
+  "id": "urn:ode:example:context-family:package",
+  "version": "1.0.0",
+  "profile": "client",
+  "title": "Synthetic family agent context",
+  "entrypoints": {
+    "agents": [
+      {
+        "objectId": "urn:ode:example:context-family:assistant-family",
+        "version": "1.0.0"
+      }
+    ],
+    "environments": [
+      {
+        "objectId": "urn:ode:example:context-family:environment",
+        "version": "1.0.0"
+      }
+    ],
+    "spaces": [
+      {
+        "objectId": "urn:ode:example:context-family:space-family",
+        "version": "1.0.0"
+      }
+    ],
+    "dna": [
+      {
+        "objectId": "urn:ode:example:context-family:dna",
+        "version": "1.0.0"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "id": "urn:ode:example:context-family:family",
+      "version": "1.0.0",
+      "kind": "Party",
+      "path": "objects/family.json"
+    },
+    {
+      "id": "urn:ode:example:context-family:alexey",
+      "version": "1.0.0",
+      "kind": "Party",
+      "path": "objects/alexey.json"
+    },
+    {
+      "id": "urn:ode:example:context-family:nina",
+      "version": "1.0.0",
+      "kind": "Party",
+      "path": "objects/nina.json"
+    },
+    {
+      "id": "urn:ode:example:context-family:dna",
+      "version": "1.0.0",
+      "kind": "AgentDNA",
+      "path": "objects/dna.json"
+    },
+    {
+      "id": "urn:ode:example:context-family:environment",
+      "version": "1.0.0",
+      "kind": "Environment",
+      "path": "objects/environment.json"
+    },
+    {
+      "id": "urn:ode:example:context-family:agent-family",
+      "version": "1.0.0",
+      "kind": "AgentIdentity",
+      "path": "objects/agent-family.json"
+    },
+    {
+      "id": "urn:ode:example:context-family:space-family",
+      "version": "1.0.0",
+      "kind": "Space",
+      "path": "objects/space-family.json"
+    },
+    {
+      "id": "urn:ode:example:context-family:policy",
+      "version": "1.0.0",
+      "kind": "Policy",
+      "path": "objects/policy.json"
+    },
+    {
+      "id": "urn:ode:example:context-family:acceptance",
+      "version": "1.0.0",
+      "kind": "Check",
+      "path": "objects/acceptance.json"
+    },
+    {
+      "id": "urn:ode:example:context-family:work",
+      "version": "1.0.0",
+      "kind": "Work",
+      "path": "objects/work.json"
+    },
+    {
+      "id": "urn:ode:example:context-family:interaction",
+      "version": "1.0.0",
+      "kind": "InteractionContract",
+      "path": "objects/interaction.json"
+    },
+    {
+      "id": "urn:ode:example:context-family:assistant-family",
+      "version": "1.0.0",
+      "kind": "DigitalEmployee",
+      "path": "objects/assistant-family.json"
+    }
+  ],
+  "resources": [
+    {
+      "path": "README.md",
+      "mediaType": "text/markdown",
+      "role": "attachment"
+    }
+  ],
+  "externalDependencies": [],
+  "standards": []
+}

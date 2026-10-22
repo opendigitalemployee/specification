@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.1.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "id": "urn:dep:demo:goals",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "kind": "GoalMap",
   "layer": "agent",
   "title": "Goals",
@@ -32,13 +32,13 @@
     "workRefs": [
       {
         "objectId": "urn:dep:demo:client-brief",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "styleRefs": [
       {
         "objectId": "urn:dep:demo:style",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ]
   }

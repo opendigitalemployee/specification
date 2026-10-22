@@ -18,7 +18,7 @@
       "const": "digital-employee-package"
     },
     "specVersion": {
-      "const": "0.2.0-draft"
+      "const": "0.3.0-draft"
     },
     "id": {
       "type": "string",
@@ -64,6 +64,13 @@
             "$ref": "#/$defs/ref"
           },
           "uniqueItems": true
+        },
+        "spaces": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "uniqueItems": true
         }
       },
       "additionalProperties": false
@@ -97,7 +104,9 @@
               "ToolDefinition",
               "DecisionStyle",
               "GoalMap",
-              "ClientAgent",
+              "DigitalEmployee",
+              "AgentIdentity",
+              "Space",
               "ActivationBinding",
               "ToolBinding",
               "InteractionContract",

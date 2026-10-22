@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.2.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "kind": "WorldModel",
   "layer": "environment",
   "id": "urn:ode:example:product-employee:world",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "world",
   "status": "draft",
   "provenance": {
@@ -12,7 +12,7 @@
   "spec": {
     "controllerRef": {
       "objectId": "urn:ode:example:product-employee:party",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "instanceId": "synthetic-personal-world",
     "schemaRefs": [],

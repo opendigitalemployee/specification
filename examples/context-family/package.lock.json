@@ -1,0 +1,22 @@
+{
+  "format": "digital-employee-lock",
+  "specVersion": "0.3.0-draft",
+  "packageId": "urn:ode:example:context-family:package",
+  "packageVersion": "1.0.0",
+  "files": {
+    "README.md": "161ff4d4d22be3a4c1fb383a1baa9344244c76e2af3bcd4e45dbdd9fbff0cc93",
+    "manifest.json": "90d68f8cc6fc8255b41f6b794ee674a9a60ccc9e6824bf2b6c0ec6e29079efd2",
+    "objects/acceptance.json": "ff2fd8993655a6ca28416860afbed9954732cd1ff3cfc85e16961fc2a879c1ce",
+    "objects/agent-family.json": "b8cc82ab2e348b1511e3ee373a792ef5cae4aecf0f338e7f59a07758505b5731",
+    "objects/alexey.json": "55a0f4bc8037ddda454098da10cd03b808bafbdd3abce8e099858f93118a6e6e",
+    "objects/assistant-family.json": "fb0359a6cf53871bd7d526554894bedb94a53d6cf2aee2cad7e689d9d5bd6808",
+    "objects/dna.json": "d8dc25fb981e2b28b40218137a0e09e005d7fbba6a1610256475d52151b2f2aa",
+    "objects/environment.json": "66d6f86f494396e4b808d0a26eddc5b55bb7c53f099fcba5d810ad8dc5e30d07",
+    "objects/family.json": "ef2af08e6e56c03d85eb752842dfc16d94034a057962a978bb70e051bb0d6156",
+    "objects/interaction.json": "5eae7d70e7057b6384f80e1ea6f3954b56ffa856024786079c3331a50fc262d8",
+    "objects/nina.json": "4fb78ae5cfcb4e927b473a374d4a6925debac437383b8443a97cd072dd5bc865",
+    "objects/policy.json": "aaa9faf27170438ad63d3f9d12b9e80ed32b24e4561dffe32f84c2085263d194",
+    "objects/space-family.json": "b717cfbe69f4f371d2285bf5f582f2b3db3aa2d97a4fd4765b46dce61bb4e3cf",
+    "objects/work.json": "36bcee993b4927a497f84aa86e09d0bed8ddc3f0c1f2a7b535fdd144aa7c013c"
+  }
+}

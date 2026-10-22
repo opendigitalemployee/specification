@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "0.3.0-draft",
+  "kind": "Space",
+  "layer": "environment",
+  "id": "urn:ode:example:context-family:space-family",
+  "version": "1.0.0",
+  "title": "space-family",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true,
+    "author": "ODE fixture author"
+  },
+  "spec": {
+    "purpose": "Synthetic family context for preparation and review",
+    "responsiblePartyRef": {
+      "objectId": "urn:ode:example:context-family:family",
+      "version": "1.0.0"
+    },
+    "environmentRefs": [
+      {
+        "objectId": "urn:ode:example:context-family:environment",
+        "version": "1.0.0"
+      }
+    ],
+    "memberships": [
+      {
+        "id": "member-family",
+        "memberRef": {
+          "objectId": "urn:ode:example:context-family:family",
+          "version": "1.0.0"
+        },
+        "status": "active",
+        "basis": {
+          "kind": "stated",
+          "source": "Synthetic declared membership",
+          "recordedAt": "2026-10-22T12:00:00Z",
+          "attributedToRef": {
+            "objectId": "urn:ode:example:context-family:nina",
+            "version": "1.0.0"
+          }
+        }
+      },
+      {
+        "id": "member-alexey",
+        "memberRef": {
+          "objectId": "urn:ode:example:context-family:alexey",
+          "version": "1.0.0"
+        },
+        "status": "active",
+        "basis": {
+          "kind": "stated",
+          "source": "Synthetic declared membership",
+          "recordedAt": "2026-10-22T12:00:00Z",
+          "attributedToRef": {
+            "objectId": "urn:ode:example:context-family:nina",
+            "version": "1.0.0"
+          }
+        }
+      },
+      {
+        "id": "member-nina",
+        "memberRef": {
+          "objectId": "urn:ode:example:context-family:nina",
+          "version": "1.0.0"
+        },
+        "status": "active",
+        "basis": {
+          "kind": "stated",
+          "source": "Synthetic declared membership",
+          "recordedAt": "2026-10-22T12:00:00Z",
+          "attributedToRef": {
+            "objectId": "urn:ode:example:context-family:nina",
+            "version": "1.0.0"
+          }
+        }
+      },
+      {
+        "id": "member-agent-family",
+        "memberRef": {
+          "objectId": "urn:ode:example:context-family:agent-family",
+          "version": "1.0.0"
+        },
+        "status": "active",
+        "basis": {
+          "kind": "stated",
+          "source": "Synthetic declared membership",
+          "recordedAt": "2026-10-22T12:00:00Z",
+          "attributedToRef": {
+            "objectId": "urn:ode:example:context-family:nina",
+            "version": "1.0.0"
+          }
+        }
+      }
+    ],
+    "stakeholders": [
+      {
+        "id": "family-plan",
+        "aboutRef": {
+          "objectId": "urn:ode:example:context-family:work",
+          "version": "1.0.0"
+        },
+        "relevance": [
+          "receives-result"
+        ],
+        "concerns": [
+          {
+            "id": "shared-options",
+            "statement": "Получить варианты с явными разногласиями",
+            "basis": {
+              "kind": "stated",
+              "source": "Подготовить варианты общего расписания и показать разногласия.",
+              "recordedAt": "2026-10-22T12:00:00Z",
+              "attributedToRef": {
+                "objectId": "urn:ode:example:context-family:family",
+                "version": "1.0.0"
+              }
+            },
+            "handling": {
+              "action": "Сохранить личные ограничения рядом с коллективным запросом.",
+              "status": "open"
+            }
+          }
+        ],
+        "partyRef": {
+          "objectId": "urn:ode:example:context-family:family",
+          "version": "1.0.0"
+        },
+        "representation": {
+          "representativeRef": {
+            "objectId": "urn:ode:example:context-family:nina",
+            "version": "1.0.0"
+          },
+          "status": "unverified",
+          "scope": "Scheduling; no mandate to agree for every individual."
+        }
+      },
+      {
+        "id": "alexey-evening",
+        "aboutRef": {
+          "objectId": "urn:ode:example:context-family:work",
+          "version": "1.0.0"
+        },
+        "relevance": [
+          "receives-result",
+          "may-bear-consequence"
+        ],
+        "concerns": [
+          {
+            "id": "free-evening",
+            "statement": "Оставить вечер свободным",
+            "basis": {
+              "kind": "stated",
+              "source": "Хочу оставить среду вечером свободной.",
+              "recordedAt": "2026-10-22T12:00:00Z",
+              "attributedToRef": {
+                "objectId": "urn:ode:example:context-family:alexey",
+                "version": "1.0.0"
+              }
+            },
+            "handling": {
+              "action": "Оставить конфликт открытым и представить варианты.",
+              "status": "open"
+            },
+            "conflictsWith": [
+              "shared-evening"
+            ]
+          }
+        ],
+        "partyRef": {
+          "objectId": "urn:ode:example:context-family:alexey",
+          "version": "1.0.0"
+        }
+      },
+      {
+        "id": "nina-evening",
+        "aboutRef": {
+          "objectId": "urn:ode:example:context-family:work",
+          "version": "1.0.0"
+        },
+        "relevance": [
+          "receives-result",
+          "contributes"
+        ],
+        "concerns": [
+          {
+            "id": "shared-evening",
+            "statement": "Провести общее дело в среду вечером",
+            "basis": {
+              "kind": "stated",
+              "source": "Для общего дела мне подходит только среда вечером.",
+              "recordedAt": "2026-10-22T12:00:00Z",
+              "attributedToRef": {
+                "objectId": "urn:ode:example:context-family:nina",
+                "version": "1.0.0"
+              }
+            },
+            "handling": {
+              "action": "Мнение Нины не считать согласием Алексея.",
+              "status": "open"
+            },
+            "conflictsWith": [
+              "free-evening"
+            ]
+          }
+        ],
+        "partyRef": {
+          "objectId": "urn:ode:example:context-family:nina",
+          "version": "1.0.0"
+        }
+      }
+    ],
+    "stakeholderReview": {
+      "status": "in-progress",
+      "scope": "This described proposal only",
+      "limitations": [
+        "Authored fictional sources; stakeholder completeness and authority are not independently established."
+      ]
+    }
+  }
+}

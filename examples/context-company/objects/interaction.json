@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "0.3.0-draft",
+  "kind": "InteractionContract",
+  "layer": "agent",
+  "id": "urn:ode:example:context-company:interaction",
+  "version": "1.0.0",
+  "title": "interaction",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true,
+    "author": "ODE fixture author"
+  },
+  "spec": {
+    "participants": [
+      {
+        "participantRef": {
+          "objectId": "urn:ode:example:context-company:operator",
+          "version": "1.0.0"
+        },
+        "contribution": "Review within separately established authority"
+      },
+      {
+        "participantRef": {
+          "objectId": "urn:ode:example:context-company:assistant-support",
+          "version": "1.0.0"
+        },
+        "contribution": "Prepare options and reveal unknowns"
+      }
+    ],
+    "allowedIntent": [
+      "request clarification",
+      "present proposal"
+    ],
+    "attentionBudget": {
+      "mode": "on request"
+    },
+    "policyRefs": [
+      {
+        "objectId": "urn:ode:example:context-company:policy",
+        "version": "1.0.0"
+      }
+    ]
+  }
+}

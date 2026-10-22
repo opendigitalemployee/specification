@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.1.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "id": "urn:dep:demo:transform",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "kind": "Transformation",
   "layer": "environment",
   "title": "Transform",
@@ -13,13 +13,13 @@
     "inputRefs": [
       {
         "objectId": "urn:dep:demo:source",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "outputSchemaRefs": [
       {
         "objectId": "urn:dep:demo:appointment-type",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "logic": {
@@ -32,7 +32,7 @@
     "qualityCheckRefs": [
       {
         "objectId": "urn:dep:demo:check-reliability",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "failurePolicy": {

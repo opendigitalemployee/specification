@@ -1,8 +1,10 @@
 # Digital Employee Package specification draft
 
-Version `0.2.0-draft`. The names and namespace are provisional. This draft defines a package for designing, preserving and adapting digital employees. It describes independently versioned objects, included resources and exact dependencies. It does not equate successful import with successful work.
+Version `0.3.0-draft`. The names and namespace are provisional. This draft defines a package for designing, preserving and adapting digital employees. It describes independently versioned objects, included resources and exact dependencies. It does not equate successful import with successful work.
 
-Informative future proposals separate Work (the outcome contract) from Workflow (execution), and describe extended personal profiles and consent. See [status and proposals](../STATUS.md#next-version-proposals). Party affiliation is normative in 0.2; the broader proposals are not implemented by these schemas or validators.
+The [identity, spaces and stakeholders contract](CONTEXT.md) is normative. The current catalog contains 36 kinds, including DigitalEmployee (formerly ClientAgent), AgentIdentity and Space. HomeSpace is a relation to Space. Only 0.3 packages are supported by the active tools; earlier drafts are superseded without a compatibility layer. Project, Workflow and WorkflowBinding are deferred.
+
+Workflow, WorkflowBinding, Project and deep person models remain future proposals. See [status and proposals](../STATUS.md#next-version-proposals). DigitalEmployee, AgentIdentity, Space and stakeholder records are normative in 0.3.
 
 The model has three design layers: **Agent DNA + contextual goals + working environment → client agent**. Deployment records and operational state are additional package contents, not additional DNA inheritance layers.
 
@@ -26,15 +28,15 @@ The package may also contain receipts, records, facts, data snapshots, runs and 
 
 | Relationship | Meaning | Target |
 |---|---|---|
-| `ClientAgent.spec.servesRef` (required) | Party served in this concrete agent context | Party or Organization |
-| `ClientAgent.spec.authorityRef` (optional) | Party responsible for assigning/reviewing work and deciding authority within this context | Party or Organization |
+| `DigitalEmployee.spec.servesRef` (required) | Party served in this concrete agent context | Party or Organization |
+| `DigitalEmployee.spec.authorityRef` (optional) | Party responsible for assigning/reviewing work and deciding authority within this context | Party or Organization |
 | `Environment.spec.controllerRef` (required) | Party responsible for this environment boundary | Party or Organization |
 | `ToolBinding.spec.controllerRef` (required) | Controller of the environment containing the binding | Party or Organization |
 | `WorldModel.spec.controllerRef` (required) | Party responsible for this model instance and its governance | Party or Organization |
 
-An existing `Organization` kind remains usable at these references when its richer organization identity/access boundary is needed. It is not required for personal agents. Do not create both a Party and an Organization for the same entity without an explicit reason and identity mapping. One concrete ClientAgent has one served-party context; a team or family can represent a collective. Multiple independent service contexts use distinct agent configurations. This draft does not specify membership, legal ownership or multi-party authority resolution.
+An existing `Organization` kind remains usable at these references when its richer organization identity/access boundary is needed. It is not required for personal agents. Do not create both a Party and an Organization for the same entity without an explicit reason and identity mapping. One concrete DigitalEmployee has one served-party context; a team or family can represent a collective. Multiple independent service contexts use distinct agent configurations. This draft does not specify membership, legal ownership or multi-party authority resolution.
 
-Served party, authority party and environment controller MAY differ. A ToolBinding controller MUST match its referenced Environment controller by exact identity/version when included. A ClientAgent serving a different party from its Environment controller MUST declare nonempty `policyRefs` describing the access boundary. A policy reference alone MUST NOT be treated as approval or runtime enforcement. External party/environment dependencies remain unresolved requirements; consumers MUST resolve and check these relationships before admission. An omitted `authorityRef` means authority is not supplied; it MUST NOT be inferred from `servesRef` or environment control. Actual permitted actions, approvals, enforcement and revocation belong in Policy and related agreements. `ownerRef` remains separate provenance/ownership metadata; it is not a substitute for these relationships. `Policy.principalRef` and `Deployment.principal` keep their existing actor/runtime meanings.
+Served party, authority party and environment controller MAY differ. A ToolBinding controller MUST match its referenced Environment controller by exact identity/version when included. A DigitalEmployee serving a different party from its Environment controller MUST declare nonempty `policyRefs` describing the access boundary. A policy reference alone MUST NOT be treated as approval or runtime enforcement. External party/environment dependencies remain unresolved requirements; consumers MUST resolve and check these relationships before admission. An omitted `authorityRef` means authority is not supplied; it MUST NOT be inferred from `servesRef` or environment control. Actual permitted actions, approvals, enforcement and revocation belong in Policy and related agreements. `ownerRef` remains separate provenance/ownership metadata; it is not a substitute for these relationships. `Policy.principalRef` and `Deployment.principal` keep their existing actor/runtime meanings.
 
 ## 2. Objects and identity
 
@@ -56,8 +58,8 @@ The four profiles are:
 |---|---|---|
 | `dna` | AgentDNA | Publish or edit a professional foundation |
 | `environment` | Environment | Describe or preserve a personal or shared working environment |
-| `client` | ClientAgent | Design or adapt a concrete employee with declared environment dependencies |
-| `backup` | ClientAgent and explicit backup scope | Preserve the selected employee, knowledge and optional state for restoration |
+| `client` | DigitalEmployee | Design or adapt a concrete employee with declared environment dependencies |
+| `backup` | DigitalEmployee and explicit backup scope | Preserve the selected employee, knowledge and optional state for restoration |
 
 A package can include multiple independently versioned roots. Inclusion does not transfer ownership or grant runtime permissions. A portable client package can bundle selected environment objects while declaring infrastructure resources that must be provided at the destination.
 
@@ -118,13 +120,13 @@ Conformance is scoped: a reader may preserve packages, an editor may round-trip 
 
 Migrating legacy formats MUST retain the source and report inferred mappings, unresolved decisions and unsupported semantics. Extracting client-specific content into a DNA object must remain a reviewed proposal. A migration MUST NOT fabricate verified environment connections or successful evidence.
 
-The schemas specify a typed minimum contract for 34 object kinds. Several domain-specific structures remain open JSON contracts in this draft; their detailed vocabularies require further examples and review. The initial implementation must describe these limits rather than claim complete coverage of every domain. Changes to normative semantics go through a documented proposal and a new specification version.
+The schemas specify a typed minimum contract for 36 object kinds. Several domain-specific structures remain open JSON contracts in this draft; their detailed vocabularies require further examples and review. The initial implementation must describe these limits rather than claim complete coverage of every domain. Changes to normative semantics go through a documented proposal and a new specification version.
 
-### 9.1. Compatibility with 0.1.0-draft
+### 9.1. Supported format
 
-The previous contracts remain byte-preserved under `versions/0.1.0-draft/schema/`. A consumer MUST select schemas by `manifest.specVersion` and MUST reject unknown versions or included objects whose `schemaVersion` differs from the manifest. Locks and single-file bundles MUST carry the same specification version as their package. The published clinic examples remain 0.1 packages and retain their original bytes. The new [personal package](../examples/personal-agent/manifest.json) uses 0.2 without any Organization object or organizationRef.
+The active contract and tools accept only `0.3.0-draft`. Earlier drafts are superseded; no compatibility schemas or automatic upgrade are shipped. Included objects, locks and bundles MUST agree with the manifest's specification version. Existing synthetic package examples were refreshed to new object/package versions and pins. Historical published tags remain historical snapshots.
 
-Migration to 0.2 is explicit: review the former ClientAgent organizationRef as a candidate served party and separately identify authority; review Environment, ToolBinding and WorldModel organizationRef as candidate controllerRef. An organization may remain an Organization object. Do not infer a person, team or family from a missing organization. Preserve old definitions; issue new object/package versions, update exact references and regenerate integrity records. Merely replacing schemaVersion is not a valid migration. The experimental self-description collection retains its independent 0.1 contract and Aster 0.2.0 example; it is not a DEP package and receives no automatic conversion.
+The experimental self-description collection is independently versioned: the file contract remains `0.1`, the checklist is `0.2.0`, the template is `0.2.0` and the Aster example is `0.3.0`. It is not a DEP package. Its current checker uses only the current checklist.
 
 ---
 Copyright 2026 Taras Pustovoy and contributors. Licensed under [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0).

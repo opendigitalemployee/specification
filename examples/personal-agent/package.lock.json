@@ -1,17 +1,17 @@
 {
   "format": "digital-employee-lock",
-  "specVersion": "0.2.0-draft",
+  "specVersion": "0.3.0-draft",
   "packageId": "urn:ode:example:personal:package",
-  "packageVersion": "1.0.0",
+  "packageVersion": "2.0.0",
   "files": {
-    "manifest.json": "588a536dc86646ba5a72421343c0aaf16c419e6190313fa4d1d7b1ee89feb3d1",
-    "objects/agent.json": "2fc0d182e6a8808275589481faafde1eedd61ce8c3f49aca9258d53447222904",
-    "objects/binding.json": "8375fd80b5dd775376d6fa301874fea421bba33fd29460403e0cb56b461a0ba8",
-    "objects/dna.json": "1a6de0e0b3ad6a48b8100273bb7b42e16b3712d7fecfb53a3b7ba5b73c25ed19",
-    "objects/environment.json": "e34283fa42235c2b24026674201ee192b6c3c37ff8e6f2bac2ad523ed5881a85",
-    "objects/person.json": "15d370063b6bcae802a14cb0ed2eb25fb64debf578af03beb95bb50c3c1eac09",
-    "objects/read-policy.json": "5d39a40c31e7c697116110e10e76d48f9c32c06fa56a8720ab40f494e023f72d",
-    "objects/tool.json": "12ace8a43b3d85b53a8351ed48ede8bde9138d3fe854a7f744fad323066a1371",
-    "objects/world.json": "46b317e6b8940a5f4dec1258c0bea5caf24c68afb61ab6d1cf068abc04b9dd14"
+    "manifest.json": "854f0fe702358f400a5ca810c8d2b67b38174515235c63b7c8bbe817d49f5fc8",
+    "objects/agent.json": "d01df736dc326685dcaa15b073d48ea1d3a8f73f170409282f954d76711708c4",
+    "objects/binding.json": "677269d848a62c368db5ddc52513ff4fb629e8b30ccf9e6ae74144a083b97ad6",
+    "objects/dna.json": "d02d2b7c985dcb69d192e611e555c1ef07ab19a0560495ef42394528ef86d0ab",
+    "objects/environment.json": "4a7898470cb5ae176f38b15eea9bf3ff331d6958434808afd5237ff570769d1d",
+    "objects/person.json": "00d50db1f85dd8fbe681a8e70ca4e916c97d38b1f1dd948469b4341d54eee72e",
+    "objects/read-policy.json": "3756fbfd776e18b2e75b271f2f39b061ff6daaa6be91bfd05664ad898278ceb7",
+    "objects/tool.json": "2ff78140fddb9c85a2514377994a7cc0c9771169b9b51585427ea46d927df9b5",
+    "objects/world.json": "554ab810ae380647cff642cec32862ca9cef1c4f142267eae8e0edaa9786fda5"
   }
 }

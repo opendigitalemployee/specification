@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "0.3.0-draft",
+  "kind": "Policy",
+  "layer": "agent",
+  "id": "urn:ode:example:context-company:policy",
+  "version": "1.0.0",
+  "title": "policy",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true,
+    "author": "ODE fixture author"
+  },
+  "spec": {
+    "actions": [
+      "send or enact the proposal"
+    ],
+    "resourceScope": {
+      "scope": "Only the described proposal"
+    },
+    "mode": "approval-required",
+    "enforcement": "human",
+    "principalRef": {
+      "objectId": "urn:ode:example:context-company:company",
+      "version": "1.0.0"
+    },
+    "approver": "Designated responsible human; permission not supplied by membership."
+  }
+}

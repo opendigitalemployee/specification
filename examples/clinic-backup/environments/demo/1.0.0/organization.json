@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.1.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "id": "urn:dep:demo:organization",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "kind": "Organization",
   "layer": "environment",
   "title": "Organization",
@@ -20,7 +20,7 @@
     "environmentRefs": [
       {
         "objectId": "urn:dep:demo:company-environment",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ]
   }

@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.2.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "kind": "GoalMap",
   "layer": "agent",
   "id": "urn:ode:example:product-employee:goal",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "Improve activation without added support burden",
   "status": "draft",
   "provenance": {
@@ -30,12 +30,12 @@
     "workRefs": [
       {
         "objectId": "urn:ode:example:product-employee:work",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "ownerRef": {
       "objectId": "urn:ode:example:product-employee:reviewer",
-      "version": "1.0.0"
+      "version": "2.0.0"
     }
   }
 }

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.3.0-draft",
+  "kind": "AgentIdentity",
+  "layer": "agent",
+  "id": "urn:dep:demo:identity",
+  "version": "2.0.0",
+  "title": "identity",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true
+  },
+  "spec": {
+    "homeSpaceRef": {
+      "objectId": "urn:dep:demo:space",
+      "version": "2.0.0"
+    }
+  }
+}

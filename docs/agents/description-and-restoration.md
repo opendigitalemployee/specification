@@ -31,7 +31,7 @@ The concrete map belongs in the owner's agent collection, beside its description
 
 Ownership/semantic placement and byte inclusion are independent. Shared basis or an environment dependency may be captured for a chosen scope without becoming the agent's own identity. A source locator is not an instruction to include the surrounding repository, all available skills or all reachable projects.
 
-Traversal limits and summaries belong to the backup policy. A derived summary retains its source revisions, its own identity/digest, coverage and loss boundaries; it cannot be substituted silently for an exact required resource. A self-contained description set, a complete scoped snapshot and a runnable destination are separate claims. The existing manifest/resources/lock and explicit dependency contracts should serve packaging; the personal experimental description remains distinct from a normative ClientAgent.
+Traversal limits and summaries belong to the backup policy. A derived summary retains its source revisions, its own identity/digest, coverage and loss boundaries; it cannot be substituted silently for an exact required resource. A self-contained description set, a complete scoped snapshot and a runnable destination are separate claims. The existing manifest/resources/lock and explicit dependency contracts should serve packaging; the personal experimental description remains distinct from a normative DigitalEmployee.
 
 ## Restoration is an independently assessed result
 
@@ -51,7 +51,7 @@ Report each check as not assessed, partial, passed or failed with scope/date/evi
 
 ## Current scope and later work
 
-The [synthetic description](../../examples/personal-description/0.2.0/README.md) includes profile, composition, native files, explicit dependencies and assessment. Structural checks verify declared references and bytes. No personal backup, restore trial or running-agent evaluation is produced by this route.
+The [synthetic description](../../examples/personal-description/0.3.0/README.md) includes profile, composition, native files, explicit dependencies and assessment. Structural checks verify declared references and bytes. No personal backup, restore trial or running-agent evaluation is produced by this route.
 
 Backup traversal, tail cutting and packaging are a separate product need. A restoration target and trial require their own scope. Migration exam design remains deferred. Keep description, captured resources and actual test results independently versioned and linked.
 

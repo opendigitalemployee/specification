@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.2.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "kind": "AgentDNA",
   "layer": "dna",
   "id": "urn:ode:example:product-employee:dna",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "Product development professional foundation",
   "status": "draft",
   "provenance": {
@@ -17,13 +17,13 @@
     "metaSkillRefs": [
       {
         "objectId": "urn:ode:example:product-employee:human-skill",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "checkRefs": [
       {
         "objectId": "urn:ode:example:product-employee:check",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ]
   }

@@ -90,41 +90,41 @@
     "bindings": {
       "agentRef": {
         "objectId": "urn:ode:example:product-employee:agent",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       "goalRef": {
         "objectId": "urn:ode:example:product-employee:goal",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       "environmentRef": {
         "objectId": "urn:ode:example:product-employee:environment",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       "workRef": {
         "objectId": "urn:ode:example:product-employee:work",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       "styleRef": {
         "objectId": "urn:ode:example:product-employee:style",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       "policyRefs": [
         {
           "objectId": "urn:ode:example:product-employee:read-policy",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         {
           "objectId": "urn:ode:example:product-employee:contact-policy",
-          "version": "1.0.0"
+          "version": "2.0.0"
         }
       ],
       "interactionRef": {
         "objectId": "urn:ode:example:product-employee:interaction",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       "metaSkillRef": {
         "objectId": "urn:ode:example:product-employee:human-skill",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     },
     "unknowns": [
@@ -144,7 +144,7 @@
       "profileVersion": "0.1.0",
       "responsibleActorRef": {
         "objectId": "urn:ode:example:product-employee:agent",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       "inputs": [
         {
@@ -233,7 +233,7 @@
           "action": "Review local cohort coverage",
           "workRef": {
             "objectId": "urn:ode:example:product-employee:work",
-            "version": "1.0.0"
+            "version": "2.0.0"
           },
           "expectedContribution": "Clarify whether the activation baseline can support an experiment",
           "cost": {
@@ -248,7 +248,7 @@
           "action": "Invite customers to interviews",
           "workRef": {
             "objectId": "urn:ode:example:product-employee:work",
-            "version": "1.0.0"
+            "version": "2.0.0"
           },
           "expectedContribution": "Learn about an activation barrier",
           "cost": {
@@ -292,11 +292,11 @@
         "status": "within-mandate",
         "responsibleRef": {
           "objectId": "urn:ode:example:product-employee:reviewer",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "policyRef": {
           "objectId": "urn:ode:example:product-employee:read-policy",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "basis": "Synthetic policy allows only selected local read and draft actions",
         "recordedAt": "2026-10-01T09:00:00Z"
@@ -330,7 +330,7 @@
       "profileVersion": "0.1.0",
       "responsibleActorRef": {
         "objectId": "urn:ode:example:product-employee:agent",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       "inputs": [
         {
@@ -431,7 +431,7 @@
           "action": "Review local cohort coverage",
           "workRef": {
             "objectId": "urn:ode:example:product-employee:work",
-            "version": "1.0.0"
+            "version": "2.0.0"
           },
           "expectedContribution": "Clarify whether the activation baseline can support an experiment",
           "cost": {
@@ -446,7 +446,7 @@
           "action": "Invite customers to interviews",
           "workRef": {
             "objectId": "urn:ode:example:product-employee:work",
-            "version": "1.0.0"
+            "version": "2.0.0"
           },
           "expectedContribution": "Learn about an activation barrier",
           "cost": {
@@ -491,11 +491,11 @@
         "status": "pending",
         "responsibleRef": {
           "objectId": "urn:ode:example:product-employee:reviewer",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "policyRef": {
           "objectId": "urn:ode:example:product-employee:contact-policy",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "basis": "No product-owner authorization recorded",
         "recordedAt": "2026-10-01T13:00:00Z"
@@ -513,7 +513,7 @@
         "type": "authorization",
         "recipientRef": {
           "objectId": "urn:ode:example:product-employee:reviewer",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "question": "May we invite customers to a bounded study of the onboarding barrier?",
         "options": [

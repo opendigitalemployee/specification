@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.1.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "id": "urn:dep:demo:appointments",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "kind": "DataProduct",
   "layer": "environment",
   "title": "Appointments",
@@ -16,21 +16,21 @@
     },
     "schemaRef": {
       "objectId": "urn:dep:demo:appointment-type",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "inputRefs": [
       {
         "objectId": "urn:dep:demo:source",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "storageRef": {
       "objectId": "urn:dep:demo:storage",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "transformRef": {
       "objectId": "urn:dep:demo:transform",
-      "version": "1.0.0"
+      "version": "2.0.0"
     }
   }
 }

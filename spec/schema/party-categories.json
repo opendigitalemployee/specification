@@ -1,7 +1,7 @@
 {
   "format": "ode-party-categories",
-  "version": "0.1.0",
-  "specVersion": "0.2.0-draft",
+  "version": "0.2.0",
+  "specVersion": "0.3.0-draft",
   "field": "Party.spec.category",
   "scope": "Categories of parties in service, authority and control relationships; not agent roles.",
   "categories": [
@@ -11,7 +11,7 @@
         "en": "Person",
         "ru": "Человек"
       },
-      "definition": "An individual person served by the agent or responsible for a declared context."
+      "definition": "An individual person, including a beneficiary, contributor, responsible or affected party; membership and authority are separate relations."
     },
     {
       "id": "family",

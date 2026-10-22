@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.3.0-draft",
+  "kind": "DigitalEmployee",
+  "layer": "agent",
+  "id": "urn:ode:example:context-personal:assistant-personal",
+  "version": "1.0.0",
+  "title": "assistant-personal",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true,
+    "author": "ODE fixture author"
+  },
+  "spec": {
+    "dnaRef": {
+      "objectId": "urn:ode:example:context-personal:dna",
+      "version": "1.0.0"
+    },
+    "servesRef": {
+      "objectId": "urn:ode:example:context-personal:marina",
+      "version": "1.0.0"
+    },
+    "authorityRef": {
+      "objectId": "urn:ode:example:context-personal:marina",
+      "version": "1.0.0"
+    },
+    "environmentRef": {
+      "objectId": "urn:ode:example:context-personal:environment",
+      "version": "1.0.0"
+    },
+    "workRefs": [
+      {
+        "objectId": "urn:ode:example:context-personal:work",
+        "version": "1.0.0"
+      }
+    ],
+    "identityRef": {
+      "objectId": "urn:ode:example:context-personal:agent-personal",
+      "version": "1.0.0"
+    },
+    "spaceRef": {
+      "objectId": "urn:ode:example:context-personal:space-marina",
+      "version": "1.0.0"
+    },
+    "policyRefs": [
+      {
+        "objectId": "urn:ode:example:context-personal:policy",
+        "version": "1.0.0"
+      }
+    ],
+    "interactionRefs": [
+      {
+        "objectId": "urn:ode:example:context-personal:interaction",
+        "version": "1.0.0"
+      }
+    ]
+  }
+}

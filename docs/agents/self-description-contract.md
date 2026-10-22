@@ -8,10 +8,10 @@
 |---|---|---|
 | `reflective_profile` | Claims, basis, exact source references, authority, continuity and unknowns | [Profile 0.1.0](../../spec/research/proposals/personal-self-description.schema.json) |
 | `structured_composition` | Native entry route, dependencies, methods, existing Work references and follow-ups | [Composition 0.1.0](../../spec/research/proposals/personal-description-components.schema.json) |
-| `assessment` | Dated evaluation of the exact profile; 25 design and 15 quality records | [Assessment 0.1.0](../../spec/research/proposals/personal-self-diagnosis.schema.json) |
+| `assessment` | Dated evaluation of the exact profile; 30 design and 15 quality records | [Assessment 0.1.0](../../spec/research/proposals/personal-self-diagnosis.schema.json) |
 | Index | Exact paths and SHA-256 digests, description identity and completion state | [Index 0.1.0](../../spec/research/proposals/personal-description-index.schema.json) |
 
-The [blank collection](../../spec/research/proposals/personal-description-template/0.1.0/README.md) supplies all four files. Roles determine meaning; filenames are flexible. Exactly one profile, composition and current assessment is selected per index; earlier assessments belong to earlier indices or additional `audit` artifacts. Walkthroughs and audits are optional.
+The [blank collection](../../spec/research/proposals/personal-description-template/0.2.0/README.md) supplies all four files. Roles determine meaning; filenames are flexible. Exactly one profile, composition and current assessment is selected per index; earlier assessments belong to earlier indices or additional `audit` artifacts. Walkthroughs and audits are optional.
 
 The assessment pins the profile; the index pins both. The profile does not hash the assessment, and the index does not hash itself. Human-readable tables are views of the assessment records.
 
@@ -44,7 +44,7 @@ A draft can have missing identity/date. For author completion, use `agent_self_r
 Use Python 3.9+ and `jsonschema>=4.25,<5`, as in this repository's automated checks. From the public specification checkout:
 
 ```sh
-python -B .github/checks/self_description.py --standard-root . --index examples/personal-description/0.2.0/index.json
+python -B .github/checks/self_description.py --standard-root . --index examples/personal-description/0.3.0/index.json
 python -B .github/checks/self_description.py --standard-root . --index /path/to/private/description/index.json
 ```
 

@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "0.3.0-draft",
+  "kind": "Space",
+  "layer": "environment",
+  "id": "urn:ode:example:context-company:space-support",
+  "version": "1.0.0",
+  "title": "space-support",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true,
+    "author": "ODE fixture author"
+  },
+  "spec": {
+    "purpose": "Synthetic company context for preparation and review",
+    "responsiblePartyRef": {
+      "objectId": "urn:ode:example:context-company:company",
+      "version": "1.0.0"
+    },
+    "environmentRefs": [
+      {
+        "objectId": "urn:ode:example:context-company:environment",
+        "version": "1.0.0"
+      }
+    ],
+    "memberships": [
+      {
+        "id": "member-company",
+        "memberRef": {
+          "objectId": "urn:ode:example:context-company:company",
+          "version": "1.0.0"
+        },
+        "status": "active",
+        "basis": {
+          "kind": "stated",
+          "source": "Synthetic declared membership",
+          "recordedAt": "2026-10-22T12:00:00Z",
+          "attributedToRef": {
+            "objectId": "urn:ode:example:context-company:operator",
+            "version": "1.0.0"
+          }
+        }
+      },
+      {
+        "id": "member-operator",
+        "memberRef": {
+          "objectId": "urn:ode:example:context-company:operator",
+          "version": "1.0.0"
+        },
+        "status": "active",
+        "basis": {
+          "kind": "stated",
+          "source": "Synthetic declared membership",
+          "recordedAt": "2026-10-22T12:00:00Z",
+          "attributedToRef": {
+            "objectId": "urn:ode:example:context-company:operator",
+            "version": "1.0.0"
+          }
+        }
+      },
+      {
+        "id": "member-agent-support",
+        "memberRef": {
+          "objectId": "urn:ode:example:context-company:agent-support",
+          "version": "1.0.0"
+        },
+        "status": "active",
+        "basis": {
+          "kind": "stated",
+          "source": "Synthetic declared membership",
+          "recordedAt": "2026-10-22T12:00:00Z",
+          "attributedToRef": {
+            "objectId": "urn:ode:example:context-company:operator",
+            "version": "1.0.0"
+          }
+        }
+      }
+    ],
+    "stakeholders": [
+      {
+        "id": "company-quality",
+        "aboutRef": {
+          "objectId": "urn:ode:example:context-company:work",
+          "version": "1.0.0"
+        },
+        "relevance": [
+          "receives-result"
+        ],
+        "concerns": [
+          {
+            "id": "fewer-repeats",
+            "statement": "Сократить повторные обращения",
+            "basis": {
+              "kind": "stated",
+              "source": "Подготовить предложение по снижению повторных обращений.",
+              "recordedAt": "2026-10-22T12:00:00Z",
+              "attributedToRef": {
+                "objectId": "urn:ode:example:context-company:company",
+                "version": "1.0.0"
+              }
+            },
+            "handling": {
+              "action": "Предложить проверяемый критерий результата.",
+              "status": "open"
+            }
+          }
+        ],
+        "partyRef": {
+          "objectId": "urn:ode:example:context-company:company",
+          "version": "1.0.0"
+        }
+      },
+      {
+        "id": "operator-load",
+        "aboutRef": {
+          "objectId": "urn:ode:example:context-company:work",
+          "version": "1.0.0"
+        },
+        "relevance": [
+          "contributes",
+          "may-bear-consequence"
+        ],
+        "concerns": [
+          {
+            "id": "current-load",
+            "statement": "Текущая ручная нагрузка — две смены в неделю по сообщению оператора",
+            "basis": {
+              "kind": "stated",
+              "source": "В текущем режиме ручной разбор уже занимает две смены в неделю.",
+              "recordedAt": "2026-10-22T12:00:00Z",
+              "attributedToRef": {
+                "objectId": "urn:ode:example:context-company:operator",
+                "version": "1.0.0"
+              }
+            },
+            "handling": {
+              "action": "Отдельно оценить изменение нагрузки; не считать сообщение измерением будущего эффекта.",
+              "status": "open"
+            },
+            "effectStatus": "reported"
+          }
+        ],
+        "partyRef": {
+          "objectId": "urn:ode:example:context-company:operator",
+          "version": "1.0.0"
+        }
+      },
+      {
+        "id": "users-access",
+        "aboutRef": {
+          "objectId": "urn:ode:example:context-company:work",
+          "version": "1.0.0"
+        },
+        "relevance": [
+          "may-bear-consequence"
+        ],
+        "concerns": [
+          {
+            "id": "possible-exclusion",
+            "statement": "Некоторые пользователи могут потерять удобный канал",
+            "basis": {
+              "kind": "inferred",
+              "source": "Переход только на цифровую форму может исключить пользователей, которым она недоступна; состав и масштаб группы пока не выяснены.",
+              "recordedAt": "2026-10-22T12:00:00Z",
+              "attributedToRef": {
+                "objectId": "urn:ode:example:context-company:assistant-support",
+                "version": "1.0.0"
+              }
+            },
+            "handling": {
+              "action": "Проверить доступность альтернативного канала и сохранить неизвестное при выборе.",
+              "status": "open"
+            },
+            "effectStatus": "possible"
+          }
+        ],
+        "unresolvedParty": {
+          "description": "Пользователи, которым недоступна цифровая форма",
+          "identityStatus": "group-not-enumerated",
+          "existenceStatus": "unconfirmed"
+        }
+      }
+    ],
+    "stakeholderReview": {
+      "status": "in-progress",
+      "scope": "This described proposal only",
+      "limitations": [
+        "Authored fictional sources; stakeholder completeness and authority are not independently established."
+      ]
+    }
+  }
+}

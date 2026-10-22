@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.2.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "kind": "Skill",
   "layer": "dna",
   "id": "urn:ode:example:product-employee:human-skill",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "Prepare a human decision brief",
   "status": "draft",
   "provenance": {
@@ -25,7 +25,7 @@
     "checkRefs": [
       {
         "objectId": "urn:ode:example:product-employee:check",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ]
   }

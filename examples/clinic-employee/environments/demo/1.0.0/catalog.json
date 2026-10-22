@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.1.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "id": "urn:dep:demo:catalog",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "kind": "CatalogIndex",
   "layer": "environment",
   "title": "Catalog",
@@ -13,11 +13,11 @@
     "indexedRefs": [
       {
         "objectId": "urn:dep:demo:source",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       {
         "objectId": "urn:dep:demo:appointments-snapshot",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "indexMethod": "Manifest inventory",

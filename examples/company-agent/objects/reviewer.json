@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.2.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "kind": "Party",
   "layer": "environment",
   "id": "urn:ode:example:company-agent:reviewer",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "Responsible reviewer",
   "status": "draft",
   "provenance": {

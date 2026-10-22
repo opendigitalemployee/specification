@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "0.3.0-draft",
+  "kind": "Party",
+  "layer": "environment",
+  "id": "urn:ode:example:context-family:alexey",
+  "version": "1.0.0",
+  "title": "alexey",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true,
+    "author": "ODE fixture author"
+  },
+  "spec": {
+    "category": "person"
+  }
+}

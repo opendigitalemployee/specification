@@ -1,6 +1,6 @@
 # Checklists for agent self-diagnosis
 
-**Informative application material · 0.2.0 · 4 October 2026.** Use these checklists while building or reviewing a personal-agent description in SELF-01. They are part of the agent-facing application material in the standard source, with a [machine-readable catalog](self-diagnosis.checklist.json). They do not add normative ODE kinds, fields or conformance requirements. The filled assessment is part of the experimental description collection.
+**Informative application material · 0.3.0 · 22 October 2026.** Use these checklists while building or reviewing a personal-agent description in SELF-01. They are part of the agent-facing application material in the standard source, with a [machine-readable catalog](self-diagnosis.checklist.json). They do not add normative ODE kinds, fields or conformance requirements. The filled assessment is part of the experimental description collection.
 
 Assess a declared use and a pinned description version. Record each check ID, fill status, the exact description field/claim, remaining question, reviewer and date. Keep agreement and behavioral evidence independent. Do not count a category tag as an answer. Keep a scope-specific reason for every non-applicable item.
 
@@ -81,6 +81,21 @@ The [Aster tables](aster-self-diagnosis.md) show the existing assessment already
 5. Save the dated assessment as a linked part of the profile collection and list it in the output index. A later description version gets a new assessment; prior ratings remain traceable.
 
 A private completed assessment stays in owner-controlled storage. It is not an export input by default. Use the [collection contract](self-description-contract.md) to link it to the profile and its composition. Partial/missing answers refer to follow-up items; agreement or behavior assertions require separately described evidence. Review a disclosure copy before publication.
+
+
+## Context and stakeholders in checklist 0.2.0
+
+The current assessment has 30 design and 15 quality questions. [Stakeholder inquiry](procedures/stakeholders.md) is part of SELF-01.
+
+| ID | Question |
+|---|---|
+| D26 | What are my persistent identity, HomeSpace and working Space? |
+| D27 | Who has a relevant interest, contribution or consequence, including outsiders? |
+| D28 | Who stated or inferred each concern, from what source and when? |
+| D29 | Are membership, representation and authority separately grounded? |
+| D30 | Which interests conflict and what remains for a decision? |
+
+A complete assessment can contain partial and missing answers. Coverage, agreement and behavioral evidence remain separate.
 
 ---
 Copyright 2026 Taras Pustovoy and contributors. Licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).

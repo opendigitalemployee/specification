@@ -1,0 +1,21 @@
+{
+  "format": "digital-employee-lock",
+  "specVersion": "0.3.0-draft",
+  "packageId": "urn:ode:example:context-personal:package",
+  "packageVersion": "1.0.0",
+  "files": {
+    "README.md": "ad53d2e3302c74c052d789877f6b54bef2e8fd10c9ef22eb5d298cb0adb4f3bb",
+    "manifest.json": "7cbf95221e2ac1d8b2d13bd8061b791b96da291e92bf0049be79d2eddd02adcf",
+    "objects/acceptance.json": "cfe1ab1c2aaa34d25cdef400dfe24ef94ff970c9a05641e7e540cb8d43879e84",
+    "objects/agent-personal.json": "3e34197ebb34948a94b0065492eb5c46cc48648be7ba7cb42941f76d777293b2",
+    "objects/assistant-personal.json": "eedacdb471f1a51f669e5f89e53aaf6b1068db0460b7ef631605ab498c4dce07",
+    "objects/dna.json": "abe36a86d6dd905350398a71ac58d861f083870055dd6579e585843b782ba776",
+    "objects/environment.json": "97777363d4662bf7e284562abc0c074b98ea74db4c79b83206bb145a426afa1b",
+    "objects/ilya.json": "a87300e8be37db496c6375a62aa5394d0c2484ffe63d9e930393dc0a6c7449d8",
+    "objects/interaction.json": "3f57630bbf7ecb8530a747e92909fcd8be45a0d14bae2980a1be6a251e5a6dd8",
+    "objects/marina.json": "5fa040a306557e83a78004c0e62090dce7cc893188628f18b94089fa5a12e290",
+    "objects/policy.json": "bf6d75ba0c943a67c8847864b62ebd7e32a05a76ad4bcf144601e75ed850cf1e",
+    "objects/space-marina.json": "48b66d83d720e27e83b2e34991196a6c94188a64e270d7ea96a41d782ff31a1c",
+    "objects/work.json": "3f733b9fc2b2b3b4cb82af209d86b67dfc3954a103f7836e7ab4bbd06a74feaa"
+  }
+}

@@ -13,7 +13,7 @@
   ],
   "properties": {
     "schemaVersion": {
-      "const": "0.2.0-draft"
+      "const": "0.3.0-draft"
     },
     "kind": {
       "enum": [
@@ -24,7 +24,9 @@
         "ToolDefinition",
         "DecisionStyle",
         "GoalMap",
-        "ClientAgent",
+        "DigitalEmployee",
+        "AgentIdentity",
+        "Space",
         "ActivationBinding",
         "ToolBinding",
         "InteractionContract",
@@ -389,6 +391,16 @@
                           },
                           "performerRef": {
                             "$ref": "#/$defs/ref"
+                          },
+                          "authorityRef": {
+                            "$ref": "#/$defs/ref"
+                          },
+                          "policyRefs": {
+                            "type": "array",
+                            "items": {
+                              "$ref": "#/$defs/ref"
+                            },
+                            "uniqueItems": true
                           },
                           "skillRefs": {
                             "type": "array",
@@ -810,7 +822,7 @@
       "if": {
         "properties": {
           "kind": {
-            "const": "ClientAgent"
+            "const": "DigitalEmployee"
           }
         },
         "required": [
@@ -925,6 +937,517 @@
                   "minLength": 1
                 },
                 "uniqueItems": true
+              },
+              "identityRef": {
+                "$ref": "#/$defs/ref"
+              },
+              "spaceRef": {
+                "$ref": "#/$defs/ref"
+              }
+            },
+            "additionalProperties": false,
+            "dependentRequired": {
+              "identityRef": [
+                "spaceRef"
+              ],
+              "spaceRef": [
+                "identityRef"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "AgentIdentity"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "layer": {
+            "enum": [
+              "agent"
+            ]
+          },
+          "spec": {
+            "type": "object",
+            "required": [
+              "homeSpaceRef"
+            ],
+            "properties": {
+              "homeSpaceRef": {
+                "$ref": "#/$defs/ref"
+              },
+              "aliases": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1
+              },
+              "channelRefs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "Space"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "layer": {
+            "enum": [
+              "environment"
+            ]
+          },
+          "spec": {
+            "type": "object",
+            "required": [
+              "purpose",
+              "responsiblePartyRef",
+              "memberships",
+              "stakeholders",
+              "stakeholderReview"
+            ],
+            "properties": {
+              "purpose": {
+                "type": "string",
+                "minLength": 1
+              },
+              "responsiblePartyRef": {
+                "$ref": "#/$defs/ref"
+              },
+              "environmentRefs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true
+              },
+              "goalRefs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true
+              },
+              "policyRefs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true
+              },
+              "memberships": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "memberRef",
+                    "status",
+                    "basis"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "memberRef": {
+                      "$ref": "#/$defs/ref"
+                    },
+                    "status": {
+                      "enum": [
+                        "proposed",
+                        "active",
+                        "retired"
+                      ]
+                    },
+                    "basis": {
+                      "type": "object",
+                      "required": [
+                        "kind",
+                        "source",
+                        "recordedAt"
+                      ],
+                      "properties": {
+                        "kind": {
+                          "enum": [
+                            "stated",
+                            "observed",
+                            "inferred",
+                            "disputed"
+                          ]
+                        },
+                        "source": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "recordedAt": {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        "attributedToRef": {
+                          "$ref": "#/$defs/ref"
+                        },
+                        "evidenceRefs": {
+                          "type": "array",
+                          "items": {
+                            "$ref": "#/$defs/ref"
+                          },
+                          "uniqueItems": true
+                        }
+                      },
+                      "additionalProperties": false
+                    },
+                    "roleLabel": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "stakeholders": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "relevance",
+                    "concerns"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "partyRef": {
+                      "$ref": "#/$defs/ref"
+                    },
+                    "aboutRef": {
+                      "$ref": "#/$defs/ref"
+                    },
+                    "unresolvedParty": {
+                      "type": "object",
+                      "required": [
+                        "description",
+                        "identityStatus",
+                        "existenceStatus"
+                      ],
+                      "properties": {
+                        "description": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "identityStatus": {
+                          "enum": [
+                            "unknown",
+                            "partly-known",
+                            "group-not-enumerated"
+                          ]
+                        },
+                        "existenceStatus": {
+                          "enum": [
+                            "observed",
+                            "intended",
+                            "unconfirmed"
+                          ]
+                        }
+                      },
+                      "additionalProperties": false
+                    },
+                    "relevance": {
+                      "type": "array",
+                      "minItems": 1,
+                      "uniqueItems": true,
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "concerns": {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "id",
+                          "statement",
+                          "basis",
+                          "handling"
+                        ],
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "statement": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "basis": {
+                            "type": "object",
+                            "required": [
+                              "kind",
+                              "source",
+                              "recordedAt"
+                            ],
+                            "properties": {
+                              "kind": {
+                                "enum": [
+                                  "stated",
+                                  "observed",
+                                  "inferred",
+                                  "disputed"
+                                ]
+                              },
+                              "source": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "recordedAt": {
+                                "type": "string",
+                                "format": "date-time"
+                              },
+                              "attributedToRef": {
+                                "$ref": "#/$defs/ref"
+                              },
+                              "evidenceRefs": {
+                                "type": "array",
+                                "items": {
+                                  "$ref": "#/$defs/ref"
+                                },
+                                "uniqueItems": true
+                              }
+                            },
+                            "additionalProperties": false
+                          },
+                          "effectStatus": {
+                            "enum": [
+                              "possible",
+                              "reported",
+                              "observed"
+                            ]
+                          },
+                          "conflictsWith": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "uniqueItems": true
+                          },
+                          "reviewAt": {
+                            "type": "string",
+                            "format": "date-time"
+                          },
+                          "handling": {
+                            "type": "object",
+                            "required": [
+                              "action",
+                              "status"
+                            ],
+                            "properties": {
+                              "action": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "status": {
+                                "enum": [
+                                  "open",
+                                  "considered",
+                                  "resolved"
+                                ]
+                              },
+                              "decisionRef": {
+                                "$ref": "#/$defs/ref"
+                              },
+                              "workRefs": {
+                                "type": "array",
+                                "items": {
+                                  "$ref": "#/$defs/ref"
+                                },
+                                "uniqueItems": true
+                              },
+                              "policyRefs": {
+                                "type": "array",
+                                "items": {
+                                  "$ref": "#/$defs/ref"
+                                },
+                                "uniqueItems": true
+                              },
+                              "checkRefs": {
+                                "type": "array",
+                                "items": {
+                                  "$ref": "#/$defs/ref"
+                                },
+                                "uniqueItems": true
+                              }
+                            },
+                            "additionalProperties": false,
+                            "allOf": [
+                              {
+                                "if": {
+                                  "properties": {
+                                    "status": {
+                                      "const": "resolved"
+                                    }
+                                  }
+                                },
+                                "then": {
+                                  "required": [
+                                    "decisionRef"
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        "additionalProperties": false
+                      }
+                    },
+                    "representation": {
+                      "type": "object",
+                      "required": [
+                        "representativeRef",
+                        "status",
+                        "scope"
+                      ],
+                      "properties": {
+                        "representativeRef": {
+                          "$ref": "#/$defs/ref"
+                        },
+                        "status": {
+                          "enum": [
+                            "unverified",
+                            "recorded",
+                            "revoked"
+                          ]
+                        },
+                        "scope": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "mandateRef": {
+                          "$ref": "#/$defs/ref"
+                        }
+                      },
+                      "additionalProperties": false,
+                      "allOf": [
+                        {
+                          "if": {
+                            "properties": {
+                              "status": {
+                                "const": "recorded"
+                              }
+                            }
+                          },
+                          "then": {
+                            "required": [
+                              "mandateRef"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "oneOf": [
+                    {
+                      "required": [
+                        "partyRef"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "unresolvedParty"
+                      ]
+                    }
+                  ]
+                }
+              },
+              "stakeholderReview": {
+                "type": "object",
+                "required": [
+                  "status",
+                  "scope",
+                  "limitations"
+                ],
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "not-reviewed",
+                      "in-progress",
+                      "reviewed"
+                    ]
+                  },
+                  "scope": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "limitations": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "uniqueItems": true
+                  },
+                  "reviewedAt": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "reviewerRef": {
+                    "$ref": "#/$defs/ref"
+                  }
+                },
+                "additionalProperties": false,
+                "allOf": [
+                  {
+                    "if": {
+                      "properties": {
+                        "status": {
+                          "const": "reviewed"
+                        }
+                      }
+                    },
+                    "then": {
+                      "required": [
+                        "reviewedAt",
+                        "reviewerRef"
+                      ]
+                    }
+                  }
+                ]
               }
             },
             "additionalProperties": false
@@ -1110,7 +1633,35 @@
             ],
             "properties": {
               "participants": {
-                "type": "array"
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "participantRef",
+                    "contribution"
+                  ],
+                  "properties": {
+                    "participantRef": {
+                      "$ref": "#/$defs/ref"
+                    },
+                    "contribution": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "authorityRef": {
+                      "$ref": "#/$defs/ref"
+                    },
+                    "policyRefs": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/$defs/ref"
+                      },
+                      "uniqueItems": true
+                    }
+                  },
+                  "additionalProperties": false
+                }
               },
               "allowedIntent": {
                 "type": "array",

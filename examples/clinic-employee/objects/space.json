@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "0.3.0-draft",
+  "kind": "Space",
+  "layer": "environment",
+  "id": "urn:dep:demo:space",
+  "version": "2.0.0",
+  "title": "space",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true
+  },
+  "spec": {
+    "purpose": "Synthetic clinic work context",
+    "responsiblePartyRef": {
+      "objectId": "urn:dep:demo:organization",
+      "version": "2.0.0"
+    },
+    "environmentRefs": [
+      {
+        "objectId": "urn:dep:demo:company-environment",
+        "version": "2.0.0"
+      }
+    ],
+    "memberships": [
+      {
+        "id": "employee",
+        "memberRef": {
+          "objectId": "urn:dep:demo:identity",
+          "version": "2.0.0"
+        },
+        "status": "active",
+        "basis": {
+          "kind": "stated",
+          "source": "Synthetic example author",
+          "recordedAt": "2026-10-22T12:00:00Z"
+        }
+      }
+    ],
+    "stakeholders": [],
+    "stakeholderReview": {
+      "status": "not-reviewed",
+      "scope": "Existing clinical teaching fixture; stakeholder discovery remains open",
+      "limitations": [
+        "Not a completed stakeholder review."
+      ]
+    }
+  }
+}

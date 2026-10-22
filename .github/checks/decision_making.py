@@ -52,7 +52,7 @@ def check_data(data, package, standard_root):
         return value
 
     profile = data['profile']; method = data['method']; bindings = profile['bindings']
-    expected = dict(agentRef=['ClientAgent'], goalRef=['GoalMap'],
+    expected = dict(agentRef=['DigitalEmployee'], goalRef=['GoalMap'],
                     environmentRef=['Environment'], workRef=['Work'], styleRef=['DecisionStyle'],
                     interactionRef=['InteractionContract'], metaSkillRef=['Skill'])
     resolved = {key: resolve(bindings[key], kinds) for key, kinds in expected.items()}
@@ -77,7 +77,7 @@ def check_data(data, package, standard_root):
             require(at(history[previous]['decidedAt']) < decided, 'History chronology mismatch')
             if history[previous]['review']['status'] == 'recorded':
                 require(at(history[previous]['review']['observedAt']) <= decided, 'Next step predates predecessor review')
-        resolve(episode['responsibleActorRef'], ['ClientAgent','Party','Organization'])
+        resolve(episode['responsibleActorRef'], ['DigitalEmployee','Party','Organization'])
         inputs = {i['id']:i for i in episode['inputs']}
         require(len(inputs) == len(episode['inputs']), 'Duplicate input ID')
         for item in inputs.values():

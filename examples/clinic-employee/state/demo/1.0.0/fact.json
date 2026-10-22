@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.1.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "id": "urn:dep:demo:fact",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "kind": "Fact",
   "layer": "state",
   "title": "Fact",
@@ -12,7 +12,7 @@
   "spec": {
     "subjectRef": {
       "objectId": "urn:dep:demo:appointment-record",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "predicate": "appointment-status",
     "value": "cancelled",
@@ -20,14 +20,14 @@
     "confidence": 1,
     "sourceRef": {
       "objectId": "urn:dep:demo:source",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "sourceSpan": {
       "recordId": "demo-a1"
     },
     "decisionRef": {
       "objectId": "urn:dep:demo:acceptance-decision",
-      "version": "1.0.0"
+      "version": "2.0.0"
     }
   }
 }

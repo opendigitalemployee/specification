@@ -1,6 +1,6 @@
 {
   "format": "digital-employee-glossary",
-  "version": "0.2",
+  "version": "0.3",
   "referenceLanguage": "en",
   "requiredLanguages": [
     "ru",
@@ -112,7 +112,7 @@
         }
       },
       "modelKinds": [
-        "ClientAgent"
+        "DigitalEmployee"
       ],
       "seeAlso": [
         "agent",
@@ -1805,6 +1805,192 @@
       ],
       "externalMappings": [],
       "reviewNote": "Experimental decision-making vocabulary; not new core kinds."
+    },
+    {
+      "id": "agent-identity",
+      "group": "core",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "AgentIdentity"
+      ],
+      "seeAlso": [
+        "digital-employee"
+      ],
+      "docs": [
+        "spec/CONTEXT.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "AgentIdentity",
+          "aliases": [],
+          "definition": "Persistent agent identity across working configurations and runtimes; selects one primary HomeSpace.",
+          "example": "A personal assistant retains its home while working in a family Space.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Устойчивая идентичность агента",
+          "aliases": [],
+          "definition": "Устойчивая идентичность агента между рабочими конфигурациями и платформами; выбирает один основной HomeSpace.",
+          "example": "Личный помощник сохраняет свой дом, работая в семейном Space.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "space",
+      "group": "core",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "Space"
+      ],
+      "seeAlso": [
+        "digital-employee"
+      ],
+      "docs": [
+        "spec/CONTEXT.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Space",
+          "aliases": [],
+          "definition": "A context with a purpose, responsible party, memberships, stakeholder map and optional environment links.",
+          "example": "A personal assistant retains its home while working in a family Space.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Пространство деятельности",
+          "aliases": [],
+          "definition": "Контекст с назначением, ответственной стороной, участниками, картой интересов и необязательными ссылками на среды.",
+          "example": "Личный помощник сохраняет свой дом, работая в семейном Space.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "home-space",
+      "group": "core",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "AgentIdentity",
+        "Space"
+      ],
+      "seeAlso": [
+        "digital-employee"
+      ],
+      "docs": [
+        "spec/CONTEXT.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "HomeSpace",
+          "aliases": [],
+          "definition": "The Space selected by AgentIdentity.homeSpaceRef; a relationship, not a separate object kind or exclusive category.",
+          "example": "A personal assistant retains its home while working in a family Space.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Основной дом агента",
+          "aliases": [],
+          "definition": "Space, выбранное через AgentIdentity.homeSpaceRef; связь основного дома, а не отдельный вид объекта или исключительная категория.",
+          "example": "Личный помощник сохраняет свой дом, работая в семейном Space.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "stakeholder",
+      "group": "core",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "Space"
+      ],
+      "seeAlso": [
+        "digital-employee"
+      ],
+      "docs": [
+        "spec/CONTEXT.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Stakeholder",
+          "aliases": [],
+          "definition": "A party whose interests are relevant to the work or its consequences, including people outside the Space; not a permission or membership.",
+          "example": "A personal assistant retains its home while working in a family Space.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Заинтересованная или затронутая сторона",
+          "aliases": [],
+          "definition": "Сторона, чьи интересы относятся к работе или её последствиям, включая людей вне Space; запись не предоставляет полномочий или членства.",
+          "example": "Личный помощник сохраняет свой дом, работая в семейном Space.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "concern",
+      "group": "core",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "Space"
+      ],
+      "seeAlso": [
+        "digital-employee"
+      ],
+      "docs": [
+        "spec/CONTEXT.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Concern",
+          "aliases": [],
+          "definition": "A sourced concern attributed to a stakeholder, with claim status and explicit handling; an inference is not consent.",
+          "example": "A personal assistant retains its home while working in a family Space.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Значимый интерес или вопрос",
+          "aliases": [],
+          "definition": "Значимый для стороны интерес или вопрос с источником, статусом утверждения и способом рассмотрения; предположение не является согласием.",
+          "example": "Личный помощник сохраняет свой дом, работая в семейном Space.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
     }
   ]
 }

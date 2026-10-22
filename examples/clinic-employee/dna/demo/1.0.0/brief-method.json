@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.1.0-draft",
+  "schemaVersion": "0.3.0-draft",
   "id": "urn:dep:demo:brief-method",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "kind": "Work",
   "layer": "dna",
   "title": "Brief Method",
@@ -21,33 +21,33 @@
     "acceptanceRefs": [
       {
         "objectId": "urn:dep:demo:check-performance",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       {
         "objectId": "urn:dep:demo:check-reliability",
-        "version": "1.0.0"
+        "version": "2.0.0"
       },
       {
         "objectId": "urn:dep:demo:check-alignment",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "skillRefs": [
       {
         "objectId": "urn:dep:demo:brief-skill",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "toolRefs": [
       {
         "objectId": "urn:dep:demo:read-records",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "policyRefs": [
       {
         "objectId": "urn:dep:demo:review-policy",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "stopConditions": [
@@ -70,7 +70,7 @@
             "skillRefs": [
               {
                 "objectId": "urn:dep:demo:brief-skill",
-                "version": "1.0.0"
+                "version": "2.0.0"
               }
             ]
           }

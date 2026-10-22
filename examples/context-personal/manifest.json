@@ -1,0 +1,111 @@
+{
+  "format": "digital-employee-package",
+  "specVersion": "0.3.0-draft",
+  "id": "urn:ode:example:context-personal:package",
+  "version": "1.0.0",
+  "profile": "client",
+  "title": "Synthetic personal agent context",
+  "entrypoints": {
+    "agents": [
+      {
+        "objectId": "urn:ode:example:context-personal:assistant-personal",
+        "version": "1.0.0"
+      }
+    ],
+    "environments": [
+      {
+        "objectId": "urn:ode:example:context-personal:environment",
+        "version": "1.0.0"
+      }
+    ],
+    "spaces": [
+      {
+        "objectId": "urn:ode:example:context-personal:space-marina",
+        "version": "1.0.0"
+      }
+    ],
+    "dna": [
+      {
+        "objectId": "urn:ode:example:context-personal:dna",
+        "version": "1.0.0"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "id": "urn:ode:example:context-personal:marina",
+      "version": "1.0.0",
+      "kind": "Party",
+      "path": "objects/marina.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:ilya",
+      "version": "1.0.0",
+      "kind": "Party",
+      "path": "objects/ilya.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:dna",
+      "version": "1.0.0",
+      "kind": "AgentDNA",
+      "path": "objects/dna.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:environment",
+      "version": "1.0.0",
+      "kind": "Environment",
+      "path": "objects/environment.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:agent-personal",
+      "version": "1.0.0",
+      "kind": "AgentIdentity",
+      "path": "objects/agent-personal.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:space-marina",
+      "version": "1.0.0",
+      "kind": "Space",
+      "path": "objects/space-marina.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:policy",
+      "version": "1.0.0",
+      "kind": "Policy",
+      "path": "objects/policy.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:acceptance",
+      "version": "1.0.0",
+      "kind": "Check",
+      "path": "objects/acceptance.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:work",
+      "version": "1.0.0",
+      "kind": "Work",
+      "path": "objects/work.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:interaction",
+      "version": "1.0.0",
+      "kind": "InteractionContract",
+      "path": "objects/interaction.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:assistant-personal",
+      "version": "1.0.0",
+      "kind": "DigitalEmployee",
+      "path": "objects/assistant-personal.json"
+    }
+  ],
+  "resources": [
+    {
+      "path": "README.md",
+      "mediaType": "text/markdown",
+      "role": "attachment"
+    }
+  ],
+  "externalDependencies": [],
+  "standards": []
+}

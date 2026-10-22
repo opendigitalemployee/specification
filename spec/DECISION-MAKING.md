@@ -1,6 +1,6 @@
 # Decision-making in an imperfect world
 
-**Experimental contract 0.1.0 · package format 0.2.0-draft.** This opt-in extension describes professional judgment. It adds no mandatory core object kind and prescribes no universal decision algorithm. The requirements below apply to documents claiming this extension, not to every ODE package.
+**Experimental contract 0.1.0 · package format 0.3.0-draft.** This opt-in extension describes professional judgment. It adds no mandatory core object kind and prescribes no universal decision algorithm. The requirements below apply to documents claiming this extension, not to every ODE package.
 
 Digital employees are designed to achieve **agreed, measurable outcomes in an imperfect world**. Knowledge is incomplete, consequences are uncertain, interests can conflict, resources are finite, conditions change, and execution can fail. A description makes these conditions and responsibilities explicit; an implementation must actually respond to them. Neither a valid description nor a completed task proves the agreed outcome.
 
@@ -46,7 +46,7 @@ The catalog is shared vocabulary. A missing-data instance belongs to a particula
 
 Both autonomous and paired employees need to recognize whether they may act, need a person, or must stop. A human request distinguishes **information, expert assessment, priorities, conflicting interests, resources and authorization**. It includes a focused question, options, recommendation, consequences, deadline and permitted behavior while waiting. Silence MUST NOT count as approval. Actions already within mandate do not require repetitive confirmation.
 
-Use the existing `Skill` with `skillKind: meta-skill`, `InteractionContract`, `Policy` and the concrete `ClientAgent` relationship. The human role MUST be explicit even when a step is executed autonomously. A schema checks the record; the deployed runtime must enforce the boundary.
+Use the existing `Skill` with `skillKind: meta-skill`, `InteractionContract`, `Policy` and the concrete `DigitalEmployee` relationship. The human role MUST be explicit even when a step is executed autonomously. A schema checks the record; the deployed runtime must enforce the boundary.
 
 ## 6. Forecast, commitment and review
 
@@ -58,14 +58,14 @@ Keep the forecast made before an action. Compare it with later observations, rec
 
 | File in the example | Content | Status / ODE connection |
 |---|---|---|
-| `manifest.json`, `objects/*.json`, `package.lock.json` | Employee, parties, environment, work, skill, policies and references | Current ODE 0.2 package contracts |
+| `manifest.json`, `objects/*.json`, `package.lock.json` | Employee, parties, environment, work, skill, policies and references | Current ODE 0.3 package contracts |
 | `decision-making.json` | Versioned method, applicability, profile and two synthetic episodes | New experimental ODE extension |
 | `objects/style.json` | DecisionStyle with namespaced extension pointing to the decision document | Current core object plus opt-in resource binding |
 | `native/skills/human-decision-brief/SKILL.md` | Human cooperation instructions | Agent Skills native form; ODE defines participation and responsibilities |
 | `inputs/*.json` | Dated synthetic context evidence | Package resources, not live connections |
 | `README.md` | What is illustrated, how to inspect it and what remains untested | Explanatory example documentation |
 
-Logic maps to `DecisionStyle`, `Work`, `Skill` and `Check`; context to `GoalMap`, `ClientAgent`, `WorldModel` and dated resources; responsibility to `Policy` and `InteractionContract`; observations may also connect to `Run`, `Decision`, `Evidence` and `ChangeSet`. This extension is a resource, not a substitute core kind. Its nested references are opaque to generic package validators; use the extension checker as well.
+Logic maps to `DecisionStyle`, `Work`, `Skill` and `Check`; context to `GoalMap`, `DigitalEmployee`, `WorldModel` and dated resources; responsibility to `Policy` and `InteractionContract`; observations may also connect to `Run`, `Decision`, `Evidence` and `ChangeSet`. This extension is a resource, not a substitute core kind. Its nested references are opaque to generic package validators; use the extension checker as well.
 
 All referenced local artifacts MUST be package resources with integrity pins. Consumers that preserve the optional extension may round-trip it without understanding it. A consumer must understand and enforce it before claiming decision-making support. If required for a deployment, declare it in `requiredExtensions`; unsupported consumers then block admission under the core specification. Describing it alone never starts an execution.
 
