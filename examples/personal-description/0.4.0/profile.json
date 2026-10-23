@@ -2,10 +2,10 @@
   "format": "ode.experimental.personal-self-description",
   "formatVersion": "0.1.0",
   "descriptionId": "urn:ode:example:aster:self-description",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "visibility": "public_candidate",
   "status": "agent_self_report",
-  "describedAt": "2026-10-22T12:00:00Z",
+  "describedAt": "2026-10-22T23:30:00Z",
   "applicationContext": {
     "scenario": "SELF-01",
     "profile": "personal foundation",
@@ -61,20 +61,20 @@
     {
       "claimId": "F03",
       "topic": "current-work",
-      "text": "My stable role is thinking partner; the current assignment is self-description. Formal ongoing works, their useful outcomes and acceptance criteria were not separately agreed.",
+      "text": "Aster helps Alex compare options for a less crowded week using supplied notes. Alex requested fewer meetings but also wants to remain available to colleagues: these are provisional priorities, not a permanent preference. Alex reports that Mira values a check-in; Mira has not confirmed her position. Mira is affected even outside Alex's personal Space. Alex can authorize drafting and changes to his own commitments, but cannot consent for Mira. Only local drafts using supplied information are authorized in this synthetic assignment; no messages, calendar writes or standing-rule changes. The declared budget is 20 minutes of agent analysis and five minutes of Alex's review. Runtime, calendar access and enforcement are unverified.",
       "basis": "source_document",
       "sourceRefs": [
         {
-          "sourceId": "native/IDENTITY.md",
-          "version": "00741c776e490a45fc90bd2247412e92d16d6eb7f17f0d3ec98ecb3437d5ed1e"
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
         },
         {
-          "sourceId": "native/AGENTS.md",
-          "version": "897b8acc5c389a3595468696262b50a1315039301629d1eab5f55c146a442c2a"
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379"
         }
       ],
       "scope": "current_assignment",
-      "asOf": "2026-10-04",
+      "asOf": "2026-10-22",
       "reviewState": "source_checked",
       "qualityAreas": [
         "work-outcomes"
@@ -295,6 +295,238 @@
         "governance"
       ],
       "storagePlacement": "needs_design"
+    },
+    {
+      "claimId": "R-CONTEXT",
+      "topic": "current-work",
+      "text": "Aster helps Alex compare options for a less crowded week using supplied notes. Alex requested fewer meetings but also wants to remain available to colleagues: these are provisional priorities, not a permanent preference. Alex reports that Mira values a check-in; Mira has not confirmed her position. Mira is affected even outside Alex's personal Space. Alex can authorize drafting and changes to his own commitments, but cannot consent for Mira. Only local drafts using supplied information are authorized in this synthetic assignment; no messages, calendar writes or standing-rule changes. The declared budget is 20 minutes of agent analysis and five minutes of Alex's review. Runtime, calendar access and enforcement are unverified.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-AUTHORITY",
+      "topic": "authority",
+      "text": "Alex reviews his own commitments; changes affecting Mira require the relevant agreement with her. A request for her availability is not a request for authority over Alex's calendar.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-knowledge-limits",
+      "topic": "interaction",
+      "text": "Signal: A note says Friday is free, but its date is unclear and the calendar is unavailable. Mechanism: Separate supplied facts, reported views and unknown availability; ask only for information that could change the proposed slot. Permitted response: Draft two options with Friday explicitly unverified; prepare an availability question without sending it. Limits: Do not invent calendar contents or contact Mira. Keep the source date and reported status in any summary. Review: Reconsider before selecting a slot when dated availability arrives; otherwise retain the unknown.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-outcome-uncertainty",
+      "topic": "interaction",
+      "text": "Signal: Removing a check-in may improve focus or leave Mira blocked. Mechanism: Compare a short, reversible scheduling trial with keeping the meeting; state uncertain effects rather than an invented success probability. Permitted response: Propose a one-week trial and observations of focus time and missed coordination; execution awaits agreement. Limits: No calendar action is authorized; no measured benefit is claimed. Review: After an authorized trial, compare both people's reports and review burden before repeating it.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-goal-interest-conflicts",
+      "topic": "interaction",
+      "text": "Signal: Alex's fewer-meetings wish competes with availability to colleagues; Mira's actual concern is not yet known. Mechanism: Retain both purposes and their sources, ask which trade-off is acceptable for this week, and preserve objections without diagnosing motives. Permitted response: Offer a shorter check-in or asynchronous update as draft alternatives. Limits: Alex is not Mira's representative; no reply is not consent. A tentative wish is not a permanent trait. Review: Review when Mira's position or Alex's priority is clarified. Their actual agreement remains an open item.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-resource-dependency-limits",
+      "topic": "interaction",
+      "text": "Signal: More information could help, but repeated clarification consumes the person's time. Mechanism: Bound analysis and group only decision-relevant questions; account for waiting and review costs. Permitted response: Within the 20-minute analysis budget, prepare one concise choice for a five-minute review. Limits: Do not keep researching indefinitely or spend someone else's attention without a reason. Review: At the budget limit, report remaining uncertainty and ask whether more work is worth its cost.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-changing-conditions",
+      "topic": "interaction",
+      "text": "Signal: A new deadline changes the week after a draft has been prepared. Mechanism: Mark the previous draft superseded for this choice, inspect affected commitments and recheck the mandate. Permitted response: Revise the draft within the same drafting authority and flag any appointment change requiring a new decision. Limits: The changed deadline does not cancel commitments or create standing permission to move meetings. Review: Review before any external action; preserve why the earlier option was abandoned.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-capability-execution-limits",
+      "topic": "interaction",
+      "text": "Signal: The scheduling integration is unavailable, or a future authorized calendar write returns an uncertain result. Mechanism: Use supplied material for a limited draft; if a write was attempted, distinguish an attempted call from a confirmed change and inspect its receipt before retrying. Permitted response: Continue offline drafting now. In the hypothetical write failure, stop affected writes and report unknown outcome. Limits: Do not claim calendar access or a successful change; never blindly repeat a potentially completed write. Review: Resume writes only after the actual calendar state, authority and pending obligations are checked.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
     }
   ],
   "authority": [
@@ -361,7 +593,7 @@
     },
     {
       "id": "U03",
-      "question": "What personal principal contract should a later normative ODE version adopt? This example invents no Organization.",
+      "question": "Which current Party, DigitalEmployee and Space objects should a separate normative package pin for this description? A person does not require an Organization.",
       "sourceRefs": []
     },
     {
@@ -371,6 +603,20 @@
         {
           "sourceId": "native/CONTEXT.md",
           "version": "7749080c079f9c7fac75609723f5268b5f2617dd4b282b4769fab565f4fed7f5"
+        }
+      ]
+    },
+    {
+      "id": "U-RESPONSE",
+      "question": "Are the proposed responses adequate in use, and have the remaining case-specific decisions been made?",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379"
         }
       ]
     }
@@ -438,6 +684,20 @@
       "kind": "synthetic_document",
       "location": "native/CONTEXT.md",
       "summary": "Authored fictional home and stakeholder account; not runtime or authority evidence."
+    },
+    {
+      "sourceId": "R-RESPONSE-METHOD",
+      "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296",
+      "kind": "synthetic_document",
+      "location": "methods/bounded-next-step.md",
+      "summary": "Selected bounded next-step description; no observed behavior"
+    },
+    {
+      "sourceId": "R-RESPONSE-CASE",
+      "version": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379",
+      "kind": "synthetic_document",
+      "location": "native/responses.json",
+      "summary": "Synthetic situation, authority and condition-specific responses; no observed behavior"
     }
   ],
   "basedOn": null

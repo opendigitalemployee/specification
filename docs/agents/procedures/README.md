@@ -6,9 +6,9 @@
 
 | ID / version | When to use | Prerequisites | Result / completion |
 |---|---|---|---|
-| [SELF-01 / 0.4.0](self-description.md) | Describe an existing agent, its purpose, composition and gaps | An explicit purpose and authorized sources; unknown facts may remain unknown | Profile, composition, linked 30+15 assessment and pinned index; structural check passes; unfilled items have next steps. Experimental; independent repetition and behavior remain unverified. |
+| [SELF-01 / 0.5.0](self-description.md) | Describe an existing agent, its purpose, composition and gaps | An explicit purpose and authorized sources; unknown facts may remain unknown | Profile, composition, linked 30+15 assessment and pinned index; structural check passes; unfilled items have next steps. Experimental; independent repetition and behavior remain unverified. |
 | [AFFILIATION-01 / 0.2.0](affiliation.md) | Create a normative package for a personal or collective agent | Known served party and environment controller; exact objects or explicit external dependencies | 0.3 DigitalEmployee/Environment relationships and package pass structural validation. No Organization required for a person, family or team. |
-| [DECISION-01 / 0.1.0](decision-making.md) | Describe next-step judgment in an imperfect world | Proposed outcome, selected domain method, authorized context and explicit responsibility | Method logic, applicability, contextual profile and contrasting episodes; structural checks pass and unknowns have next steps. Experimental; professional review and runtime trials remain separate. |
+| [DECISION-01 / 0.2.0](decision-making.md) | Describe next-step judgment in an imperfect world | Proposed outcome, selected domain method, authorized context and explicit responsibility | Method logic, applicability, contextual profile and contrasting episodes; structural checks pass and unknowns have next steps. Experimental; professional review and runtime trials remain separate. |
 
 Composition, self-diagnosis and collection checking are stages of SELF-01, supported by the [composition guide](../component-description.md), [checklist](../self-diagnosis.md) and [collection contract](../self-description-contract.md). They do not require separately completing other application scenarios.
 
@@ -43,6 +43,10 @@ Suggested profiles remain personal foundation (SELF/USER/MEMORY), team coordinat
 ## Maintenance
 
 Keep each maintained procedure here with an ID, version, prerequisites, result, completion check and evidence limits. Changes to steps or meaning increment its procedure version; output schema and normative package versions change only when their own contracts change. Record additions and moves in the release changelog. Preserve old paths as pointers when published examples use them. Add proposed scenarios to this index with their status before presenting them as available procedures. The website should consume this entrypoint from a pinned public release.
+
+## Responses to imperfect-world conditions
+
+SELF-01 includes a [six-condition pass](../imperfect-world.md) linked to the existing decision-making contract. Personal, family/team and corporate examples show different authority boundaries. The assessment adds six coverage records to its 30 design and 15 quality records; no runtime trial is implied.
 
 ---
 Copyright 2026 Taras Pustovoy and contributors. Licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).

@@ -69,6 +69,16 @@ Logic maps to `DecisionStyle`, `Work`, `Skill` and `Check`; context to `GoalMap`
 
 All referenced local artifacts MUST be package resources with integrity pins. Consumers that preserve the optional extension may round-trip it without understanding it. A consumer must understand and enforce it before claiming decision-making support. If required for a deployment, declare it in `requiredExtensions`; unsupported consumers then block admission under the core specification. Describing it alone never starts an execution.
 
+## 7.1. Link to self-description and shared context
+
+SELF-01 uses the same conditions catalog to describe how a particular employee recognizes and responds to difficulty. Its assessment links profile claims to selected composition methods, or records a gap or a scope-specific non-applicability reason. See the [response pass and three worked descriptions](../docs/agents/imperfect-world.md). The five design conditions and three quality pillars retain their separate purposes.
+
+A response account identifies a signal, method/source, permitted action, limits and stop/review conditions. Use Skill and DecisionStyle for reusable methods, DigitalEmployee for their selection, Space concerns and GoalMap for affected interests, WorldModel and sources for situation knowledge, and Policy/InteractionContract for responsibility. A selected method is not evidence of execution. A response account is a reusable description; an episode records a particular application. Completing SELF-01 does not require a DECISION-01 collection, and completing DECISION-01 does not require SELF-01.
+
+In applying the existing contract, preserve differing interpretations of goals, provisional wishes and unresolved objections. Check representation separately from membership or influence; consider affected parties outside the immediate goal. During a summary, memory update or handoff, retain source status, unknowns, limits, objections and review triggers. Review includes costs to others and coordination costs. Correcting a fact does not itself amend a commitment, goal, permission or standing method. Record such changes for the appropriate decision-maker. These prompts elaborate the existing method/authority/review fields; they add no new core kinds or decision-extension fields.
+
+An observed failure may require a separate Run/Evidence incident record. The current extension checker has known limitations for information requests to a different recipient ([#22](https://github.com/opendigitalemployee/specification/issues/22)) and unexpected execution ([#24](https://github.com/opendigitalemployee/specification/issues/24)); do not rewrite an incident into an admissible plan to make a check pass.
+
 ## 8. Validation and limits
 
 The [public checker](../.github/checks/decision_making.py) checks the schema, object kinds and versions, condition coverage, applicability, source hashes and freshness, candidate references, resource budgets, authority status, human requests, forecast chronology and decision/action separation. Contrastive tests are published beside it. Static checks cannot establish that an assertion is true, a method is professionally sound or a runtime enforces permissions.

@@ -1,6 +1,6 @@
 # Experimental self-description collection
 
-**Contract 0.1.0 · 4 October 2026.** This application contract connects a reflective profile, composition and self-diagnosis. A collection's `version` is independent of its `formatVersion`. Changing published collection bytes requires a new collection version.
+**Contract 0.2.0 · 22 October 2026.** This application contract connects a reflective profile, composition and self-diagnosis. A collection's `version` is independent of its `formatVersion`. Changing published collection bytes requires a new collection version.
 
 ## Files and references
 
@@ -8,10 +8,10 @@
 |---|---|---|
 | `reflective_profile` | Claims, basis, exact source references, authority, continuity and unknowns | [Profile 0.1.0](../../spec/research/proposals/personal-self-description.schema.json) |
 | `structured_composition` | Native entry route, dependencies, methods, existing Work references and follow-ups | [Composition 0.1.0](../../spec/research/proposals/personal-description-components.schema.json) |
-| `assessment` | Dated evaluation of the exact profile; 30 design and 15 quality records | [Assessment 0.1.0](../../spec/research/proposals/personal-self-diagnosis.schema.json) |
+| `assessment` | Dated evaluation of the exact profile; 30 design, 15 quality and six operating-condition records | [Assessment 0.2.0](../../spec/research/proposals/personal-self-diagnosis.schema.json) |
 | Index | Exact paths and SHA-256 digests, description identity and completion state | [Index 0.1.0](../../spec/research/proposals/personal-description-index.schema.json) |
 
-The [blank collection](../../spec/research/proposals/personal-description-template/0.2.0/README.md) supplies all four files. Roles determine meaning; filenames are flexible. Exactly one profile, composition and current assessment is selected per index; earlier assessments belong to earlier indices or additional `audit` artifacts. Walkthroughs and audits are optional.
+The [blank collection](../../spec/research/proposals/personal-description-template/0.3.0/README.md) supplies all four files. Roles determine meaning; filenames are flexible. Exactly one profile, composition and current assessment is selected per index; earlier assessments belong to earlier indices or additional `audit` artifacts. Walkthroughs and audits are optional.
 
 The assessment pins the profile; the index pins both. The profile does not hash the assessment, and the index does not hash itself. Human-readable tables are views of the assessment records.
 
@@ -39,12 +39,20 @@ Use the [checklist meanings](self-diagnosis.md). Each record has claim reference
 
 A draft can have missing identity/date. For author completion, use `agent_self_report` in profile/index, supply identity/date, assess every item and route gaps. `owner_reviewed` requires actual responsible-party review; the checker cannot authenticate it. Passing does not require every answer to be filled.
 
+## Operating-condition coverage
+
+Assessment format 0.2.0 adds `operatingConditions`. Each record uses `conditionCode` from the pinned checklist’s operating-conditions catalog, existing assessment status/claim/evidence/follow-up fields, and `methodRefs` resolving to composition method IDs. Every catalog code occurs once. Filled answers require claims and a selected method; partial/missing answers require a routed follow-up; non-applicable answers require a scope-specific reason. A partial account may lack a selected method. Existing profile and composition formats remain 0.1.0.
+
+The claims describe recognition, method/source, permitted response, limits and review; see the [guide](imperfect-world.md). The checker verifies coverage and reference integrity, not the substantive adequacy of the account. Agreement and behavior have their own evidence references. A native instruction, synthetic continuation or installed method does not establish observed behavior. Conditions are a view across existing design/quality records; they do not contribute to those completion counts or a maturity score.
+
+Checklist 0.3.0 and assessment format 0.2.0 are the active application versions. Older published descriptions remain historical snapshots; make a new collection version to assess them with the new checklist. Do not replace previously published bytes or fabricate answers during an update.
+
 ## Reproduce structural checks
 
 Use Python 3.9+ and `jsonschema>=4.25,<5`, as in this repository's automated checks. From the public specification checkout:
 
 ```sh
-python -B .github/checks/self_description.py --standard-root . --index examples/personal-description/0.3.0/index.json
+python -B .github/checks/self_description.py --standard-root . --index examples/personal-description/0.4.0/index.json
 python -B .github/checks/self_description.py --standard-root . --index /path/to/private/description/index.json
 ```
 

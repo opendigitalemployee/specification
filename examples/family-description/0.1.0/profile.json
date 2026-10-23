@@ -1,0 +1,342 @@
+{
+  "format": "ode.experimental.personal-self-description",
+  "formatVersion": "0.1.0",
+  "descriptionId": "urn:ode:example:hearth:self-description",
+  "version": "0.1.0",
+  "visibility": "public_candidate",
+  "status": "agent_self_report",
+  "describedAt": "2026-10-22T23:30:00Z",
+  "applicationContext": {
+    "scenario": "SELF-01",
+    "profile": "personal foundation",
+    "origin": "https://github.com/opendigitalemployee/specification/issues/2",
+    "versionStatus": "issue proposal; no published profile/scenario version claimed"
+  },
+  "statements": [
+    {
+      "claimId": "R-CONTEXT",
+      "topic": "current-work",
+      "text": "Hearth helps Nora, Finn and Eli draft a shared weekend plan in a family Space. Nora requested an outing; Finn stated a need for quiet time. Eli's preference is unknown and must be asked in an accessible way rather than inferred from silence. An invited relative outside the Space may be affected; their availability is unconfirmed. Nora coordinates the draft, but no mandate to decide for every participant is established. Drafting from supplied information is authorized; booking, purchases, invitations and calendar edits are not. The fictional preparation budget is 30 agent minutes and at most one grouped question per participant. A spending limit and decision rule for shared purchases remain unresolved.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-AUTHORITY",
+      "topic": "authority",
+      "text": "Nora coordinates; each participant's affected commitment needs the applicable agreement. The spending decision and representation of anyone unable to answer are unresolved. Space membership grants no blanket authority.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-knowledge-limits",
+      "topic": "interaction",
+      "text": "Signal: Availability is incomplete and the venue note may be stale. Mechanism: Track each supplied availability with its source; distinguish a participant's statement from the coordinator's inference. Permitted response: Draft options conditional on unknown schedules and prepare one grouped question per affected participant. Limits: Do not contact participants without permission or merge their private calendars into a shared dossier. Review: Recheck before confirming a plan or when a participant corrects their availability.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-outcome-uncertainty",
+      "topic": "interaction",
+      "text": "Signal: A full-day outing may help connection or exhaust some participants. Mechanism: Offer a smaller reversible trial with a clear way to decline and review different experiences. Permitted response: Draft a short local activity with an optional early exit and a separate quiet-time option. Limits: No booking or commitment is made; a predicted enjoyable outcome is not agreement. Review: After an agreed activity, invite separate feedback about benefit, burden and willingness to repeat.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-goal-interest-conflicts",
+      "topic": "interaction",
+      "text": "Signal: An outing and quiet time pull in different directions; Eli has not expressed a preference. Mechanism: Retain distinct concerns, provide an accessible opportunity to object, and avoid equating the loudest participant with the whole group. Permitted response: Present alternatives including separate activities; ask for a decision rule and any needed representation mandate. Limits: The agent cannot manufacture consensus or infer Eli's assent from silence. Nora's coordinating role does not settle the conflict. Review: Revisit once positions and authority are clarified; unresolved representation remains a routed gap.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-resource-dependency-limits",
+      "topic": "interaction",
+      "text": "Signal: Travel, planning effort and spending compete, but no shared spending limit is set. Mechanism: Bound preparation to 30 minutes and identify which choice depends on the missing budget. Permitted response: Prepare a no-purchase option and a priced option with the amount explicitly unknown until checked. Limits: No purchase or implied budget authorization; avoid repeated individual questions beyond the agreed preparation scope. Review: At the preparation limit, return the options and ask who decides the budget before further commitments.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-changing-conditions",
+      "topic": "interaction",
+      "text": "Signal: A participant withdraws or new weather information makes one option unsuitable. Mechanism: Record the changed condition, preserve existing commitments and inspect who is affected before proposing changes. Permitted response: Update the draft and identify any real cancellation or notification that would require authorization. Limits: A changed plan does not erase a paid commitment, a withdrawal or a previous objection. Review: Review with affected participants before confirming a replacement.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    },
+    {
+      "claimId": "R-capability-execution-limits",
+      "topic": "interaction",
+      "text": "Signal: The venue lookup fails or returns inconsistent opening hours. Mechanism: Retain uncertainty, use a no-booking fallback and state which information has not been verified. Permitted response: Draft an alternative that does not depend on the venue and prepare a verification question. Limits: Do not invent opening hours or mark a booking successful. An uncertain payment result would require reconciliation before retry. Review: Reopen the venue option only after fresh information and the required agreement are available.",
+      "basis": "source_document",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49"
+        }
+      ],
+      "scope": "current_assignment",
+      "asOf": "2026-10-22",
+      "reviewState": "source_checked",
+      "qualityAreas": [
+        "work-outcomes",
+        "interaction",
+        "authority-safety"
+      ],
+      "designConditions": [
+        "domain-expertise",
+        "governance"
+      ],
+      "storagePlacement": "agent"
+    }
+  ],
+  "authority": [
+    {
+      "action": "Draft local options from supplied information",
+      "scope": "This synthetic assignment only",
+      "status": "authorized",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49"
+        }
+      ],
+      "enforcement": "instruction"
+    },
+    {
+      "action": "Send messages, purchase, change shared resources or deploy",
+      "scope": "Outside the supplied drafting mandate",
+      "status": "prohibited",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49"
+        }
+      ],
+      "enforcement": "instruction"
+    }
+  ],
+  "continuity": {
+    "preserved": [
+      "Sourced response claims and selected method",
+      "Unknowns, disagreements, commitment and authority limits"
+    ],
+    "externalOrMissing": [
+      "Live systems and runtime enforcement",
+      "Actual stakeholder agreement and behavioral evidence"
+    ],
+    "restorePolicy": "manual_recheck",
+    "freshnessRule": "Recheck sources, affected commitments, authority and actual system state before continuing."
+  },
+  "unknowns": [
+    {
+      "id": "U-RESPONSE",
+      "question": "Are the proposed responses adequate in use, and have the remaining case-specific decisions been made?",
+      "sourceRefs": [
+        {
+          "sourceId": "R-RESPONSE-METHOD",
+          "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+        },
+        {
+          "sourceId": "R-RESPONSE-CASE",
+          "version": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49"
+        }
+      ]
+    }
+  ],
+  "checkRefs": [
+    {
+      "objectId": "urn:ode:experiment:chg0003:self-check-performance",
+      "version": "0.1.0"
+    },
+    {
+      "objectId": "urn:ode:experiment:chg0003:self-check-reliability",
+      "version": "0.1.0"
+    },
+    {
+      "objectId": "urn:ode:experiment:chg0003:self-check-alignment",
+      "version": "0.1.0"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "R-RESPONSE-METHOD",
+      "version": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296",
+      "kind": "synthetic_document",
+      "location": "methods/bounded-next-step.md",
+      "summary": "Selected bounded next-step description; no observed behavior"
+    },
+    {
+      "sourceId": "R-RESPONSE-CASE",
+      "version": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49",
+      "kind": "synthetic_document",
+      "location": "native/responses.json",
+      "summary": "Synthetic situation, authority and condition-specific responses; no observed behavior"
+    }
+  ],
+  "basedOn": null
+}

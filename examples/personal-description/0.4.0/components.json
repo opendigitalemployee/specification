@@ -1,14 +1,16 @@
 {
   "format": "ode.experimental.personal-description-components",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "agentDescriptionId": "urn:ode:example:aster:self-description",
   "synthetic": true,
-  "scope": "Existing described agent and explicit dependencies; no backup plan or full environment description",
+  "scope": "Personal agent — weekly planning; scoped response description, no live deployment or complete environment inventory",
   "entryRoute": [
     "R02",
     "R01",
     "R04",
-    "R03"
+    "R03",
+    "R-RESPONSE-METHOD",
+    "R-RESPONSE-CASE"
   ],
   "dependencies": [
     {
@@ -156,6 +158,38 @@
       "descriptionInclusion": "included_file",
       "captureSelection": "not_selected",
       "basis": "authored_synthetic_definition"
+    },
+    {
+      "dependencyId": "R-RESPONSE-METHOD",
+      "relationship": "shared_basis",
+      "purpose": "Selected bounded next-step description",
+      "locator": {
+        "path": "methods/bounded-next-step.md"
+      },
+      "revision": {
+        "status": "known",
+        "value": "0.1.0"
+      },
+      "sha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296",
+      "descriptionInclusion": "included_file",
+      "captureSelection": "not_selected",
+      "basis": "authored_synthetic_definition"
+    },
+    {
+      "dependencyId": "R-RESPONSE-CASE",
+      "relationship": "agent_component",
+      "purpose": "Synthetic situation, authority and condition-specific responses",
+      "locator": {
+        "path": "native/responses.json"
+      },
+      "revision": {
+        "status": "known",
+        "value": "0.1.0"
+      },
+      "sha256": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379",
+      "descriptionInclusion": "included_file",
+      "captureSelection": "not_selected",
+      "basis": "authored_synthetic_definition"
     }
   ],
   "methods": [
@@ -178,6 +212,17 @@
       "availability": "reported_available",
       "selected": false,
       "applicationStatus": "not_selected",
+      "capabilityEvidence": []
+    },
+    {
+      "methodId": "bounded-next-step",
+      "dependencyRefs": [
+        "R-RESPONSE-METHOD",
+        "R-RESPONSE-CASE"
+      ],
+      "availability": "included_native_files",
+      "selected": true,
+      "applicationStatus": "not_run",
       "capabilityEvidence": []
     }
   ],
@@ -203,12 +248,17 @@
     {
       "id": "FUP03",
       "route": "standard_design",
-      "question": "Personal principal remains a proposal; gather experience with this experimental output contract"
+      "question": "Review the mapping to current Party/DigitalEmployee/Space contracts if a normative package is needed; retain this self-description as a separate collection."
     },
     {
       "id": "FUP-CONTEXT",
       "route": "owner_conversation",
       "question": "Review the home, stakeholder coverage, representation and remaining conflicts; do not infer permission from a list."
+    },
+    {
+      "id": "FUP-RESPONSE-REVIEW",
+      "route": "owner_conversation",
+      "question": "Resolve the case-specific interests, mandate, acceptance thresholds and resources still marked partial; review the proposed method before any real-world trial."
     }
   ],
   "formatVersion": "0.1.0"

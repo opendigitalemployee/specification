@@ -1,7 +1,7 @@
 {
   "format": "ode.experimental.personal-description-index",
   "formatVersion": "0.1.0",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "descriptionId": "urn:ode:example:aster:self-description",
   "synthetic": true,
   "status": "agent_self_report",
@@ -10,27 +10,27 @@
     {
       "role": "reflective_profile",
       "path": "profile.json",
-      "sha256": "bb78e6ab8cdfc3a000216b4c5b52f5d3d5780f9abc704fb01c73ecff2adb3f0a"
+      "sha256": "6b88e726bb237b1f13cd247ae23c11feac5559fcac1d8b26925c037265787a85"
     },
     {
       "role": "structured_composition",
       "path": "components.json",
-      "sha256": "5f7cc95c9e518ec1b1065a5f896d52727cecae5ff00f591f82de74433095e88d"
+      "sha256": "67f0e4eaee5b495f0ccfd213c8c538133d2ce1515e88f50ee382b9d211d3c4dc"
     },
     {
       "role": "assessment",
       "path": "assessment.json",
-      "sha256": "24ef294008221bb227226a438a246525523dc21316ab203f94abf2171e5c586a"
+      "sha256": "42984e3651f024655b11f0e5e7589c05e88cc545003215ab74dbb86519b5b04e"
     },
     {
       "role": "walkthrough",
       "path": "README.md",
-      "sha256": "bc11f31a6cbc1cb81df4640630942258bdd10ea4670efa4f38b90e28834f0ede"
+      "sha256": "be4e7937a72563b7ddd72c2d655737d1749285fe3741f7b532f74a6dd226b303"
     },
     {
       "role": "walkthrough",
       "path": "README.ru.md",
-      "sha256": "3caa24d4a5fa9bb10a2fe3010188e3091b41eddf8b5619d1c777fcbbbabb3959"
+      "sha256": "97fbe35eac12bbe78cd4c78a43963f18774d81660eeab2810443d72e300d5334"
     }
   ],
   "resources": [
@@ -74,6 +74,18 @@
       "id": "R-CONTEXT",
       "path": "native/CONTEXT.md",
       "sha256": "7749080c079f9c7fac75609723f5268b5f2617dd4b282b4769fab565f4fed7f5",
+      "relationship": "agent_component"
+    },
+    {
+      "id": "R-RESPONSE-METHOD",
+      "path": "methods/bounded-next-step.md",
+      "sha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296",
+      "relationship": "shared_basis"
+    },
+    {
+      "id": "R-RESPONSE-CASE",
+      "path": "native/responses.json",
+      "sha256": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379",
       "relationship": "agent_component"
     }
   ],

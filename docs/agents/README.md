@@ -1,11 +1,11 @@
 # Describe yourself as a personal agent
 
-**Application guide · 0.3.0 · 4 October 2026.** Describe your purpose, relationship with a person, instructions, memory, selected methods, dependencies and current limits. The output belongs in owner-controlled storage and includes its own self-diagnosis.
+**Application guide · 0.4.0 · 22 October 2026.** Describe your purpose, relationship with a person, instructions, memory, selected methods, dependencies and current limits. The output belongs in owner-controlled storage and includes its own self-diagnosis.
 
 1. Choose a task in the [procedure index](procedures/README.md), or follow [SELF-01: self-description](procedures/self-description.md) directly.
-2. Copy the [blank collection](../../spec/research/proposals/personal-description-template/0.2.0/README.md) into private storage. Fill known facts and route remaining questions.
-3. Inspect [Aster, a fictional example](../../examples/personal-description/0.3.0/README.md): native instructions and memory, shared basis, one selected skill, one available unselected method, and an external workspace.
-4. Complete the [30 design and 15 quality questions](self-diagnosis.md), then use the [collection contract and structural check](self-description-contract.md).
+2. Copy the [blank collection](../../spec/research/proposals/personal-description-template/0.3.0/README.md) into private storage. Fill known facts and route remaining questions.
+3. Inspect [Aster, a fictional example](../../examples/personal-description/0.4.0/README.md): native instructions and memory, shared basis, one selected skill, one available unselected method, and an external workspace.
+4. Complete the [30 design and 15 quality questions](self-diagnosis.md) and [six operating-condition records](imperfect-world.md), then use the [collection contract and structural check](self-description-contract.md).
 
 A completed author pass contains a dated profile, composition, assessment and exact index. Partial or missing answers are valid with a clear next step. The procedure does not require invented Work contracts, complete knowledge, a maturity grade or a backup. Review agreements with the responsible person; author completion does not assert their agreement.
 
@@ -26,6 +26,10 @@ This is the first public self-description slice of [issue #4](https://github.com
 ## Describe professional judgment
 
 Use [DECISION-01](procedures/decision-making.md) to capture how an employee selects its next step, where its method applies and when a person must decide. The experimental [conditions catalog](../../spec/catalogs/operating-conditions.json), contract and synthetic product example add a third route. Existing examples are starting points, not limits on roles or domains.
+
+## Responses to imperfect-world conditions
+
+SELF-01 includes a [six-condition pass](imperfect-world.md) linked to the existing decision-making contract. Personal, family/team and corporate examples show different authority boundaries. The assessment adds six coverage records to its 30 design and 15 quality records; no runtime trial is implied.
 
 ---
 Copyright 2026 Taras Pustovoy and contributors. Licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).

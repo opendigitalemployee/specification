@@ -42,21 +42,21 @@
       "license": "Apache-2.0",
       "sha256": "c16cce57572ddc9f9a3ccfd71dcaecaa2a2290eada0cdd0beec691b0df43af82",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     ".github/ISSUE_TEMPLATE/02-problem.yml": {
       "adapted": true,
       "license": "Apache-2.0",
       "sha256": "e6c7042b7799ebf317c95c08d3f8c9fdd37ad96344ffc1cb03b5d98a1c3268b0",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     ".github/ISSUE_TEMPLATE/config.yml": {
       "adapted": true,
       "license": "Apache-2.0",
       "sha256": "814f4d43c2c84e0e545924ea093852909e3180edcf3a71fe709ef32ca7efa829",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     ".github/checks/decision_making.py": {
       "adapted": false,
@@ -75,9 +75,9 @@
     ".github/checks/self_description.py": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "78ff9da0d6eb4a439e7ba1f02611c1dc4267c33ef288ddb5c03e09fe5e2eea26",
+      "sha256": "f0a311af8814705196d01b5ec4968435cbbbfaeafe53dab6d0e8aea11ab8a685",
       "source": ".github/checks/self_description.py",
-      "sourceSha256": "78ff9da0d6eb4a439e7ba1f02611c1dc4267c33ef288ddb5c03e09fe5e2eea26"
+      "sourceSha256": "f0a311af8814705196d01b5ec4968435cbbbfaeafe53dab6d0e8aea11ab8a685"
     },
     ".github/checks/test_context.py": {
       "adapted": false,
@@ -93,6 +93,13 @@
       "source": ".github/checks/test_decision_making.py",
       "sourceSha256": "25e51ad7aee1e51bcb0484bc04ae0708111c563f50ea4f30a9d6a02bbb220894"
     },
+    ".github/checks/test_operating_conditions.py": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "eddde6cfaa20e3eda2f633a72a9a1931c57e61aea88b42b86c4870eb25b4de2a",
+      "source": ".github/checks/test_operating_conditions.py",
+      "sourceSha256": "eddde6cfaa20e3eda2f633a72a9a1931c57e61aea88b42b86c4870eb25b4de2a"
+    },
     ".github/checks/test_package_contract.py": {
       "adapted": false,
       "license": "Apache-2.0",
@@ -103,51 +110,51 @@
     ".github/checks/test_self_description.py": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "8c8fa5707cb2917327eb8631b3158aec033d9ef6c8eec2c990c5ba0418dc08e5",
+      "sha256": "9f00d1a65aa2c97c9205906ae3e82a6c7a934925ebbc7024154f1076522f5cf6",
       "source": ".github/checks/test_self_description.py",
-      "sourceSha256": "8c8fa5707cb2917327eb8631b3158aec033d9ef6c8eec2c990c5ba0418dc08e5"
+      "sourceSha256": "9f00d1a65aa2c97c9205906ae3e82a6c7a934925ebbc7024154f1076522f5cf6"
     },
     ".github/workflows/check.yml": {
       "adapted": true,
       "license": "Apache-2.0",
-      "sha256": "b28eb8b4663ebb66fa374601a233bd321f85280ba4d93116ef2016ff714de959",
+      "sha256": "8a62061064c6c82f717779a3ceb86f639c2339c27957d517584a8b7b30326d17",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     ".gitignore": {
       "adapted": true,
       "license": "Apache-2.0",
       "sha256": "daa1621cef56cfbce76f76b5a024ad3c94c5057fcaebcb4bd31996ea592cd403",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     "AGENTS.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
       "sha256": "ac3dc33218a9269d503e66770697994e326f00a9a4da4c806235c7c5ff466818",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     "CHANGELOG.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "9f0c1b05b1f96fbdd4989486e26e2092a9aed34fc37b8b57104cacca482a5a50",
+      "sha256": "b27f8df8d158345738a695d062a62e5fee6ac286847eff31085ccf77510c0780",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     "CONTRIBUTING.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
       "sha256": "f00b3192503ace5a0991bdb2858046cb66d1513c5dd045dfee796e09d2d8e97b",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     "CONTRIBUTORS.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
       "sha256": "8683e3393b0223bb324908ae5ac7ffacdbc94ff97dde5da86f77b685a049ad1a",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     "LICENSE": {
       "adapted": false,
@@ -168,56 +175,56 @@
       "license": "CC-BY-4.0",
       "sha256": "678caaaddf86febf1d29d9a9ba2cc6f150a482d952ed2e3642496721f463e4a4",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     "NOTICE": {
       "adapted": true,
       "license": "Apache-2.0",
       "sha256": "3a552cc2f12ce3bf8f7262bdd8ab289d56be43c8836cf32d49a7c0288a727151",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     "README.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "a7d27cfcb0ce89f819946519a2aca0cacd18fe240f081a58df8b7bf35e67874a",
+      "sha256": "e3e986f35e57c9cf2f3e03d262732baba7bf8253467ed28f23a81f36fc9cf7dc",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     "STATUS.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "952e61aebc39cca99038d465295cc50b2ec2b120e23dac241334a29dc4ad5e2d",
+      "sha256": "eb1b3e8079429a8087f20136d45f82202f1b37c11bb86ff63adae32da6146775",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     "docs/BRAND.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
       "sha256": "d89b382c0edd1eb8460e74f8445d587e566292e511de57793d502eee9ddad7c1",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     "docs/OVERVIEW.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
       "sha256": "c60616cd70ee58a17e49332693eef1968623533e11cc93330e1e633400bbac13",
       "source": "spec/public-export.json",
-      "sourceSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b"
+      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
     },
     "docs/agents/README.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "74af94309c790802c9496b51c9f4064998720671c34c1780db7897a03fecbaf2",
+      "sha256": "4e43691b1fd872ad3fd99fd319552342d2b9362782741e94af7aaf81c3f3fca6",
       "source": "docs/agents/README.md",
-      "sourceSha256": "6f98094560061f9dfee651f665cd22834dcab0cc3adf579700411fcd5ef2e0ab"
+      "sourceSha256": "6dfec941eeaa1d2fdc07fba907a15e6585ea87f64981752b831b6268a99453d4"
     },
     "docs/agents/aster-self-diagnosis.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "b1041ca1f902da4a958806607fbefa40394b16fd4e7de357c1dd208a10d37c71",
+      "sha256": "7c6c3f77ba5499b31252621648b99381ebb05e70ec92e1ce84ed477084d8e5be",
       "source": "docs/agents/aster-self-diagnosis.md",
-      "sourceSha256": "d77b331209e198c631ba06a05ddda2f0fc241def57d813c2267376291277c2f3"
+      "sourceSha256": "264a5bf8c26162e8b844a1056fd452747efec14dea3fe35b9baf14e478c776dc"
     },
     "docs/agents/component-description.md": {
       "adapted": true,
@@ -229,16 +236,30 @@
     "docs/agents/description-and-restoration.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "8ee6a7cef12a21d10be01644e7e6d35b96e46721f481be038715c058ae472c1e",
+      "sha256": "851d388b28b6018c746e3a295ef61070c4f07e622c4e6fdcd4844777f512de73",
       "source": "docs/agents/description-and-restoration.md",
-      "sourceSha256": "a68bb6e0911832e83621af4c4b4bbfa63886d539cda4c8c9dd5486d79c51b208"
+      "sourceSha256": "5e0edc9e46bee201dcb51f68b80d5636e224fc197d338ad65e5fdbf0ffecf191"
+    },
+    "docs/agents/imperfect-world.md": {
+      "adapted": true,
+      "license": "CC-BY-4.0",
+      "sha256": "9e8c0d9110c6d6f503751c660ebc29f095431a45209a3be85a5f98a3488ddeba",
+      "source": "docs/agents/imperfect-world.md",
+      "sourceSha256": "064b56f53f358710fc5d192700b9a6abd0062f45d57a86cb02b41554e192b703"
+    },
+    "docs/agents/imperfect-world.ru.md": {
+      "adapted": true,
+      "license": "CC-BY-4.0",
+      "sha256": "3b0f613677c0ac87d760fe5bcc9388ad43a348d3a031527beb037ff24b76b042",
+      "source": "docs/agents/imperfect-world.ru.md",
+      "sourceSha256": "23eb637374c382e45f94c80366cd47bbca8bdfd2f08c3afa17355484c5b95d6b"
     },
     "docs/agents/procedures/README.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "4fb922ba776e679b1a4464d9763397a4364bc53f32f5850577db43b81b754d0a",
+      "sha256": "8af829fe6dd48889a4aa85d797aa5087b1a6d41d3ebc4ab2dcf17371f63c8110",
       "source": "docs/agents/procedures/README.md",
-      "sourceSha256": "3842be4c65257e19a5eb2ce352b2421c1236ca124aa50eac678b144b3c7645bb"
+      "sourceSha256": "a103cb6e938795fad5a00a2bb6459d716d9f849ac681401426069686359298c9"
     },
     "docs/agents/procedures/affiliation.md": {
       "adapted": true,
@@ -250,44 +271,44 @@
     "docs/agents/procedures/decision-making.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "1dd21c6cb47568313245b88e804fea85cda55ccd978259a8fac0a0129b1e99cb",
+      "sha256": "7cda41903ecd1ac8659608b4183317864e5cb416afe217407583df95ea28e8da",
       "source": "docs/agents/procedures/decision-making.md",
-      "sourceSha256": "0a7737cfecf41ead66d0801fca08367dd1b1ef5039cd8a094f7f2f67363a575d"
+      "sourceSha256": "21e08995999800469ece48b76b8a817cc0b2d585e4d21ae4b6523c797eefa096"
     },
     "docs/agents/procedures/self-description.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "35b8e0807640cd898eacd2969443c8ff9e8498b29682d03116cc24b2aa23e52a",
+      "sha256": "c08a3244ffb93c87ca439c0fb1c580ea6109d85ade03c294d378bb475a33e319",
       "source": "docs/agents/procedures/self-description.md",
-      "sourceSha256": "7faaefd4fcb155803206dbd271d9119c3bf746dba10963b0aa0e1d1f7c1c9897"
+      "sourceSha256": "3fa9ae3aeae20b49178a074a0443a1ed158b5ce78d0d96bbd569fa8df6c5c9d6"
     },
     "docs/agents/procedures/stakeholders.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "717ef5695e9f3e57037b2150665ac751e5e96e514c19725337bc529a5e635703",
+      "sha256": "b3a71a4dfefc9aaab070cbc01a05e7d4f48a4f200316f6ca436e6a1c24595494",
       "source": "docs/agents/procedures/stakeholders.md",
-      "sourceSha256": "da1347280f4bfe28ddafd39bafc93bc75dc762437b648a506a97df9380b2fc1c"
+      "sourceSha256": "f5d669956d82537b7409135eb0cd1de1e5dd11403a978b821e8577d38dd64132"
     },
     "docs/agents/self-description-contract.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "7fb6b43de9800e8e5dac302fe9395db931040141896ae98d521c9f4ce109d434",
+      "sha256": "848d98d5a790f58da6282733c2912888ea1abb480b32fa381c617c5e58bac9bd",
       "source": "docs/agents/self-description-contract.md",
-      "sourceSha256": "d448fa145599913bbac086901b8156263f18feaa00bf058f4ff8fb8e108fab30"
+      "sourceSha256": "9130a89a6b23fdeb57eff2353e5072e39a08bb31b63bf316a580455c9d966f0a"
     },
     "docs/agents/self-diagnosis.checklist.json": {
       "adapted": false,
       "license": "CC-BY-4.0",
-      "sha256": "a027b78fefec2ae975db5cf116165cc2005d18e0ef7e23ba79cf728f01dc5c18",
+      "sha256": "1564fff674ca906c6e79df1b57cb08f56ad8c2b1dc6cbf8544d16e36da1e30b3",
       "source": "docs/agents/self-diagnosis.checklist.json",
-      "sourceSha256": "a027b78fefec2ae975db5cf116165cc2005d18e0ef7e23ba79cf728f01dc5c18"
+      "sourceSha256": "1564fff674ca906c6e79df1b57cb08f56ad8c2b1dc6cbf8544d16e36da1e30b3"
     },
     "docs/agents/self-diagnosis.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "b4e50d28e0e7796009f73db05a3b23f78e77eaf03b3245b0eb2ac42e6b89b65e",
+      "sha256": "b91b82e330b17b7288fcc3f2bf27f14404e0fd9f5b9f69abfe7aaf6825a53a61",
       "source": "docs/agents/self-diagnosis.md",
-      "sourceSha256": "29144350b3b91d53b4786f54e11af2a76c8ea1840d56507970ea86bca7486864"
+      "sourceSha256": "f65e5092e4e5fb3cc1510d30f56b6aaeeaa1bd09ea65e79d0ace6db99766369f"
     },
     "docs/assets/github-banner.png": {
       "adapted": false,
@@ -372,6 +393,20 @@
       "sha256": "907682f6dfbffa49f475cdd999ee2f65ca58352b7e1edf96c6b8c222c1966a13",
       "source": "docs/releases/0.3.0-draft.1.ru.md",
       "sourceSha256": "768b559fcda8432b43612a1f9521fbdce6cd91e76a675713853b2b6ec99af362"
+    },
+    "docs/releases/0.3.0-draft.2.md": {
+      "adapted": true,
+      "license": "CC-BY-4.0",
+      "sha256": "7da29fc54c344579a619c5f11d77e3b8c31c5b7c6856385f21057a4fd07834f6",
+      "source": "docs/releases/0.3.0-draft.2.md",
+      "sourceSha256": "e79ff95d6407e0c8a96821ff865e441365b8429e8e6936278133c4f93b4f5c95"
+    },
+    "docs/releases/0.3.0-draft.2.ru.md": {
+      "adapted": true,
+      "license": "CC-BY-4.0",
+      "sha256": "ec96929a6a2c02b25dcf8e2942ac84552999fb04b49660e1fbbe2025003a2f70",
+      "source": "docs/releases/0.3.0-draft.2.ru.md",
+      "sourceSha256": "c3aa2119619c6bf45f9f94b1bfb5913e30ccaa6f1b12121b156016e733aacd38"
     },
     "examples/clinic-backup/agents/demo/1.0.0/activation.json": {
       "adapted": false,
@@ -1108,6 +1143,62 @@
       "source": "examples/company-agent/package.lock.json",
       "sourceSha256": "518ce9818c9091756256e1fc7b86d1a314ff7cdbd2999ee2295096fe36b51319"
     },
+    "examples/company-description/0.1.0/README.md": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "390b26213caabfced604083206e58e78370a5449653b168963a443fb0df3dab3",
+      "source": "examples/company-description/0.1.0/README.md",
+      "sourceSha256": "390b26213caabfced604083206e58e78370a5449653b168963a443fb0df3dab3"
+    },
+    "examples/company-description/0.1.0/README.ru.md": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "5d0e302915dff55fc96dbccff9cdaffb4f1b60c05093534d61f5f352c52ee653",
+      "source": "examples/company-description/0.1.0/README.ru.md",
+      "sourceSha256": "5d0e302915dff55fc96dbccff9cdaffb4f1b60c05093534d61f5f352c52ee653"
+    },
+    "examples/company-description/0.1.0/assessment.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "11e9ee7551d56680301461cfa1643f89a489c85a0c18fa2cc573d2e6e0c91105",
+      "source": "examples/company-description/0.1.0/assessment.json",
+      "sourceSha256": "11e9ee7551d56680301461cfa1643f89a489c85a0c18fa2cc573d2e6e0c91105"
+    },
+    "examples/company-description/0.1.0/components.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "f08fae4fe1673ed72a75f8ba3349ace1a1af5091250f2a62b19aa9aa4708062c",
+      "source": "examples/company-description/0.1.0/components.json",
+      "sourceSha256": "f08fae4fe1673ed72a75f8ba3349ace1a1af5091250f2a62b19aa9aa4708062c"
+    },
+    "examples/company-description/0.1.0/index.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "d66ff80a007d92cd391f43ecc66d2a5af68ce5cc9917c50360c794b51a66b535",
+      "source": "examples/company-description/0.1.0/index.json",
+      "sourceSha256": "d66ff80a007d92cd391f43ecc66d2a5af68ce5cc9917c50360c794b51a66b535"
+    },
+    "examples/company-description/0.1.0/methods/bounded-next-step.md": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296",
+      "source": "examples/company-description/0.1.0/methods/bounded-next-step.md",
+      "sourceSha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+    },
+    "examples/company-description/0.1.0/native/responses.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "8d3dc55f50ab7e580c17b8f18ce5e8b4de3fdfb45b03fda416f062781dd69363",
+      "source": "examples/company-description/0.1.0/native/responses.json",
+      "sourceSha256": "8d3dc55f50ab7e580c17b8f18ce5e8b4de3fdfb45b03fda416f062781dd69363"
+    },
+    "examples/company-description/0.1.0/profile.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "2178018594780280c29f5e225410e9951e75c5150b91ff75fe46de636e980b0f",
+      "source": "examples/company-description/0.1.0/profile.json",
+      "sourceSha256": "2178018594780280c29f5e225410e9951e75c5150b91ff75fe46de636e980b0f"
+    },
     "examples/context-company/README.md": {
       "adapted": false,
       "license": "Apache-2.0",
@@ -1486,6 +1577,62 @@
       "source": "examples/family-agent/package.lock.json",
       "sourceSha256": "809dcbf834e489f00cfbb3ada72ea5dcc47a2c25afbb19e481146f396c15de41"
     },
+    "examples/family-description/0.1.0/README.md": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "f916dd0a26da127b5c6cfd7438826f798c013904f6a0111ee4c1bdd1f1635a6d",
+      "source": "examples/family-description/0.1.0/README.md",
+      "sourceSha256": "f916dd0a26da127b5c6cfd7438826f798c013904f6a0111ee4c1bdd1f1635a6d"
+    },
+    "examples/family-description/0.1.0/README.ru.md": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "4a9a34a687c532f0ee97af74c13ed304c1c0383a58582147b5b7e2206860bc97",
+      "source": "examples/family-description/0.1.0/README.ru.md",
+      "sourceSha256": "4a9a34a687c532f0ee97af74c13ed304c1c0383a58582147b5b7e2206860bc97"
+    },
+    "examples/family-description/0.1.0/assessment.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "e848efa3d246bd77d85386d34be6f07a6d5eaef54d2e7af8d49936656bfc2cc9",
+      "source": "examples/family-description/0.1.0/assessment.json",
+      "sourceSha256": "e848efa3d246bd77d85386d34be6f07a6d5eaef54d2e7af8d49936656bfc2cc9"
+    },
+    "examples/family-description/0.1.0/components.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "1b617cc508dd6dbb70c1d0480b17cc64b406dd9d3e51402606601ede8b3b9581",
+      "source": "examples/family-description/0.1.0/components.json",
+      "sourceSha256": "1b617cc508dd6dbb70c1d0480b17cc64b406dd9d3e51402606601ede8b3b9581"
+    },
+    "examples/family-description/0.1.0/index.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "b73a38703e01ecefe4fa4f6a9f6e411195edf7e817de299b017b9c4871bd3093",
+      "source": "examples/family-description/0.1.0/index.json",
+      "sourceSha256": "b73a38703e01ecefe4fa4f6a9f6e411195edf7e817de299b017b9c4871bd3093"
+    },
+    "examples/family-description/0.1.0/methods/bounded-next-step.md": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296",
+      "source": "examples/family-description/0.1.0/methods/bounded-next-step.md",
+      "sourceSha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+    },
+    "examples/family-description/0.1.0/native/responses.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49",
+      "source": "examples/family-description/0.1.0/native/responses.json",
+      "sourceSha256": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49"
+    },
+    "examples/family-description/0.1.0/profile.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "fd2a9783e2f3c96917d8df50f111fcd2a9d3386397e939acbda9fe096cdbaf17",
+      "source": "examples/family-description/0.1.0/profile.json",
+      "sourceSha256": "fd2a9783e2f3c96917d8df50f111fcd2a9d3386397e939acbda9fe096cdbaf17"
+    },
     "examples/personal-agent/manifest.json": {
       "adapted": false,
       "license": "Apache-2.0",
@@ -1556,96 +1703,110 @@
       "source": "examples/personal-agent/package.lock.json",
       "sourceSha256": "49bfb0a1fc9c6d575cf807f897752e417360f2a1f78b6dba1d45373f01b6ad66"
     },
-    "examples/personal-description/0.3.0/README.md": {
+    "examples/personal-description/0.4.0/README.md": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "bc11f31a6cbc1cb81df4640630942258bdd10ea4670efa4f38b90e28834f0ede",
-      "source": "examples/personal-description/0.3.0/README.md",
-      "sourceSha256": "bc11f31a6cbc1cb81df4640630942258bdd10ea4670efa4f38b90e28834f0ede"
+      "sha256": "be4e7937a72563b7ddd72c2d655737d1749285fe3741f7b532f74a6dd226b303",
+      "source": "examples/personal-description/0.4.0/README.md",
+      "sourceSha256": "be4e7937a72563b7ddd72c2d655737d1749285fe3741f7b532f74a6dd226b303"
     },
-    "examples/personal-description/0.3.0/README.ru.md": {
+    "examples/personal-description/0.4.0/README.ru.md": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "3caa24d4a5fa9bb10a2fe3010188e3091b41eddf8b5619d1c777fcbbbabb3959",
-      "source": "examples/personal-description/0.3.0/README.ru.md",
-      "sourceSha256": "3caa24d4a5fa9bb10a2fe3010188e3091b41eddf8b5619d1c777fcbbbabb3959"
+      "sha256": "97fbe35eac12bbe78cd4c78a43963f18774d81660eeab2810443d72e300d5334",
+      "source": "examples/personal-description/0.4.0/README.ru.md",
+      "sourceSha256": "97fbe35eac12bbe78cd4c78a43963f18774d81660eeab2810443d72e300d5334"
     },
-    "examples/personal-description/0.3.0/assessment.json": {
+    "examples/personal-description/0.4.0/assessment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "24ef294008221bb227226a438a246525523dc21316ab203f94abf2171e5c586a",
-      "source": "examples/personal-description/0.3.0/assessment.json",
-      "sourceSha256": "24ef294008221bb227226a438a246525523dc21316ab203f94abf2171e5c586a"
+      "sha256": "42984e3651f024655b11f0e5e7589c05e88cc545003215ab74dbb86519b5b04e",
+      "source": "examples/personal-description/0.4.0/assessment.json",
+      "sourceSha256": "42984e3651f024655b11f0e5e7589c05e88cc545003215ab74dbb86519b5b04e"
     },
-    "examples/personal-description/0.3.0/basis/principles.md": {
+    "examples/personal-description/0.4.0/basis/principles.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "b14aeb496eda88f6b81d78043b7f1501576b76c891668a3359a75c06f9a0d70b",
-      "source": "examples/personal-description/0.3.0/basis/principles.md",
+      "source": "examples/personal-description/0.4.0/basis/principles.md",
       "sourceSha256": "b14aeb496eda88f6b81d78043b7f1501576b76c891668a3359a75c06f9a0d70b"
     },
-    "examples/personal-description/0.3.0/components.json": {
+    "examples/personal-description/0.4.0/components.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "5f7cc95c9e518ec1b1065a5f896d52727cecae5ff00f591f82de74433095e88d",
-      "source": "examples/personal-description/0.3.0/components.json",
-      "sourceSha256": "5f7cc95c9e518ec1b1065a5f896d52727cecae5ff00f591f82de74433095e88d"
+      "sha256": "67f0e4eaee5b495f0ccfd213c8c538133d2ce1515e88f50ee382b9d211d3c4dc",
+      "source": "examples/personal-description/0.4.0/components.json",
+      "sourceSha256": "67f0e4eaee5b495f0ccfd213c8c538133d2ce1515e88f50ee382b9d211d3c4dc"
     },
-    "examples/personal-description/0.3.0/index.json": {
+    "examples/personal-description/0.4.0/index.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b3de88638adad2691a8a808b2f63d08d1f51c1065d906377d7d1e22b0b735f9e",
-      "source": "examples/personal-description/0.3.0/index.json",
-      "sourceSha256": "b3de88638adad2691a8a808b2f63d08d1f51c1065d906377d7d1e22b0b735f9e"
+      "sha256": "96cdaffab8cf7a694f16f9726a165009892839132162b19c3058a996244b3826",
+      "source": "examples/personal-description/0.4.0/index.json",
+      "sourceSha256": "96cdaffab8cf7a694f16f9726a165009892839132162b19c3058a996244b3826"
     },
-    "examples/personal-description/0.3.0/native/AGENTS.md": {
+    "examples/personal-description/0.4.0/methods/bounded-next-step.md": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296",
+      "source": "examples/personal-description/0.4.0/methods/bounded-next-step.md",
+      "sourceSha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
+    },
+    "examples/personal-description/0.4.0/native/AGENTS.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "897b8acc5c389a3595468696262b50a1315039301629d1eab5f55c146a442c2a",
-      "source": "examples/personal-description/0.3.0/native/AGENTS.md",
+      "source": "examples/personal-description/0.4.0/native/AGENTS.md",
       "sourceSha256": "897b8acc5c389a3595468696262b50a1315039301629d1eab5f55c146a442c2a"
     },
-    "examples/personal-description/0.3.0/native/CONTEXT.md": {
+    "examples/personal-description/0.4.0/native/CONTEXT.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "7749080c079f9c7fac75609723f5268b5f2617dd4b282b4769fab565f4fed7f5",
-      "source": "examples/personal-description/0.3.0/native/CONTEXT.md",
+      "source": "examples/personal-description/0.4.0/native/CONTEXT.md",
       "sourceSha256": "7749080c079f9c7fac75609723f5268b5f2617dd4b282b4769fab565f4fed7f5"
     },
-    "examples/personal-description/0.3.0/native/IDENTITY.md": {
+    "examples/personal-description/0.4.0/native/IDENTITY.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "00741c776e490a45fc90bd2247412e92d16d6eb7f17f0d3ec98ecb3437d5ed1e",
-      "source": "examples/personal-description/0.3.0/native/IDENTITY.md",
+      "source": "examples/personal-description/0.4.0/native/IDENTITY.md",
       "sourceSha256": "00741c776e490a45fc90bd2247412e92d16d6eb7f17f0d3ec98ecb3437d5ed1e"
     },
-    "examples/personal-description/0.3.0/native/memory/PINNED.md": {
+    "examples/personal-description/0.4.0/native/memory/PINNED.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "570b30ed88d180056a8db46f68df340dc6ba23d072753d387b8d4cb448b070cc",
-      "source": "examples/personal-description/0.3.0/native/memory/PINNED.md",
+      "source": "examples/personal-description/0.4.0/native/memory/PINNED.md",
       "sourceSha256": "570b30ed88d180056a8db46f68df340dc6ba23d072753d387b8d4cb448b070cc"
     },
-    "examples/personal-description/0.3.0/native/skills/draft-note/SKILL.md": {
+    "examples/personal-description/0.4.0/native/responses.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379",
+      "source": "examples/personal-description/0.4.0/native/responses.json",
+      "sourceSha256": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379"
+    },
+    "examples/personal-description/0.4.0/native/skills/draft-note/SKILL.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "f8b7d1a4d8c86acec418f358a71ccf0aacfc488176ef34532b65352feea30238",
-      "source": "examples/personal-description/0.3.0/native/skills/draft-note/SKILL.md",
+      "source": "examples/personal-description/0.4.0/native/skills/draft-note/SKILL.md",
       "sourceSha256": "f8b7d1a4d8c86acec418f358a71ccf0aacfc488176ef34532b65352feea30238"
     },
-    "examples/personal-description/0.3.0/native/skills/draft-note/references/quality.md": {
+    "examples/personal-description/0.4.0/native/skills/draft-note/references/quality.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "0cef6f27f41c538c63b2dad3ba816a40d1b92c42c466c42ece7c143c295a6c22",
-      "source": "examples/personal-description/0.3.0/native/skills/draft-note/references/quality.md",
+      "source": "examples/personal-description/0.4.0/native/skills/draft-note/references/quality.md",
       "sourceSha256": "0cef6f27f41c538c63b2dad3ba816a40d1b92c42c466c42ece7c143c295a6c22"
     },
-    "examples/personal-description/0.3.0/profile.json": {
+    "examples/personal-description/0.4.0/profile.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "bb78e6ab8cdfc3a000216b4c5b52f5d3d5780f9abc704fb01c73ecff2adb3f0a",
-      "source": "examples/personal-description/0.3.0/profile.json",
-      "sourceSha256": "bb78e6ab8cdfc3a000216b4c5b52f5d3d5780f9abc704fb01c73ecff2adb3f0a"
+      "sha256": "6b88e726bb237b1f13cd247ae23c11feac5559fcac1d8b26925c037265787a85",
+      "source": "examples/personal-description/0.4.0/profile.json",
+      "sourceSha256": "6b88e726bb237b1f13cd247ae23c11feac5559fcac1d8b26925c037265787a85"
     },
     "examples/product-employee/README.md": {
       "adapted": false,
@@ -1902,16 +2063,16 @@
     "spec/DECISION-MAKING.md": {
       "adapted": true,
       "license": "Apache-2.0",
-      "sha256": "2fbc5279358b42d4c3a409814fb65c35afa3afc003618328edf135b8f28d4355",
+      "sha256": "561fd2a10551d4629e3d9397c9a2a4baf82465fab01229d05bbcbb2f87ebc9f7",
       "source": "spec/DECISION-MAKING.md",
-      "sourceSha256": "72feac5f764d415d0deb3db33ff9a4e01c6e144450ecda82cc499ca2989eebcd"
+      "sourceSha256": "dd2a4bd64aff415dd7e62b1d7d011216af7bc9cffb1c5136fbd54c2a2839da4e"
     },
     "spec/SPECIFICATION.md": {
       "adapted": true,
       "license": "Apache-2.0",
-      "sha256": "13ab3d17f69312f29f6e50ba7d61a261d6d0812f1bb8c8020b3c09b43d5b3f99",
+      "sha256": "7b8e12752a5e4343388b02feddc32ee4c9deb98b7fc9a8467543b8c91872f36f",
       "source": "spec/SPECIFICATION.md",
-      "sourceSha256": "d64364ccb23481bf0b5d36ad796bc5761594109904b9c70c0957c132455deafc"
+      "sourceSha256": "b5146d4c76ab7fe9a1feadae27a8f2ae0ee90f5f5a994b5ed1a3622bfb042225"
     },
     "spec/catalogs/operating-conditions.json": {
       "adapted": false,
@@ -1948,40 +2109,40 @@
       "source": "spec/research/proposals/personal-description-index.schema.json",
       "sourceSha256": "480de2f3a617756f8b2e0644b5867ac2ace0b2ddc491c75a4cf935792ac49721"
     },
-    "spec/research/proposals/personal-description-template/0.2.0/README.md": {
+    "spec/research/proposals/personal-description-template/0.3.0/README.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "1808d9099b36088318e8348f24d44fb1f4ab9bbbdd0d4ef9a85264f45131ab57",
-      "source": "spec/research/proposals/personal-description-template/0.2.0/README.md",
-      "sourceSha256": "30947c370fbe571f5344f00c149144d5a24f11488414aed3e2243c065f088844"
+      "sha256": "78bb7be3a37fa2fed7ede77437588819e05311ae2618adfcbb795bb3ad9a45de",
+      "source": "spec/research/proposals/personal-description-template/0.3.0/README.md",
+      "sourceSha256": "9339e2bf94ea56adfbc2b78888e7d79b6744b97c00ae505b300a68ff82642cae"
     },
-    "spec/research/proposals/personal-description-template/0.2.0/assessment.json": {
+    "spec/research/proposals/personal-description-template/0.3.0/assessment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "83f7ccc7f803857abaeae2546c147eb88c31f170a72f0e1257d7172891900f4f",
-      "source": "spec/research/proposals/personal-description-template/0.2.0/assessment.json",
-      "sourceSha256": "83f7ccc7f803857abaeae2546c147eb88c31f170a72f0e1257d7172891900f4f"
+      "sha256": "44cc4346d0c01857272903d4f70a44e34929c133b45cb72b6d04f60e94cff9e1",
+      "source": "spec/research/proposals/personal-description-template/0.3.0/assessment.json",
+      "sourceSha256": "44cc4346d0c01857272903d4f70a44e34929c133b45cb72b6d04f60e94cff9e1"
     },
-    "spec/research/proposals/personal-description-template/0.2.0/components.json": {
+    "spec/research/proposals/personal-description-template/0.3.0/components.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "fab91efc875b4ffbd30f3edea9e2f25d55d40d84a39090ac1653e4712fced3f1",
-      "source": "spec/research/proposals/personal-description-template/0.2.0/components.json",
-      "sourceSha256": "fab91efc875b4ffbd30f3edea9e2f25d55d40d84a39090ac1653e4712fced3f1"
+      "sha256": "5dbe9b16028ef9a8a248e850d490ec17d139103dc8a95e91eda086e4456628a9",
+      "source": "spec/research/proposals/personal-description-template/0.3.0/components.json",
+      "sourceSha256": "5dbe9b16028ef9a8a248e850d490ec17d139103dc8a95e91eda086e4456628a9"
     },
-    "spec/research/proposals/personal-description-template/0.2.0/index.json": {
+    "spec/research/proposals/personal-description-template/0.3.0/index.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "6bfc58fa8ee494472e2937f62f8fb0382ca803ea7b1c731f6ae0d1059313bb56",
-      "source": "spec/research/proposals/personal-description-template/0.2.0/index.json",
-      "sourceSha256": "6bfc58fa8ee494472e2937f62f8fb0382ca803ea7b1c731f6ae0d1059313bb56"
+      "sha256": "4b6f01b0bd6bb0260a1bef1aa8d2398b01ce7306fdb151cc81f05ee5d8b795a9",
+      "source": "spec/research/proposals/personal-description-template/0.3.0/index.json",
+      "sourceSha256": "4b6f01b0bd6bb0260a1bef1aa8d2398b01ce7306fdb151cc81f05ee5d8b795a9"
     },
-    "spec/research/proposals/personal-description-template/0.2.0/profile.json": {
+    "spec/research/proposals/personal-description-template/0.3.0/profile.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "262a035585315b05b84386cca4f6d702db357b90efd5743b1d39edf63218681b",
-      "source": "spec/research/proposals/personal-description-template/0.2.0/profile.json",
-      "sourceSha256": "262a035585315b05b84386cca4f6d702db357b90efd5743b1d39edf63218681b"
+      "sha256": "c976523a339e5877289b8ab61f7d65b445985d9a68138d1598a38afb4e967126",
+      "source": "spec/research/proposals/personal-description-template/0.3.0/profile.json",
+      "sourceSha256": "c976523a339e5877289b8ab61f7d65b445985d9a68138d1598a38afb4e967126"
     },
     "spec/research/proposals/personal-self-description.checks.json": {
       "adapted": false,
@@ -2000,9 +2161,9 @@
     "spec/research/proposals/personal-self-diagnosis.schema.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "0b62dcae40d6efc3574a4d03e2e652fa780cc24a2298e8ab72ba0bef97450fa5",
+      "sha256": "2a1652e92216f68946d0840d1c50dd32467005c32c1b6fa0ea93f0e99afc3dd8",
       "source": "spec/research/proposals/personal-self-diagnosis.schema.json",
-      "sourceSha256": "0b62dcae40d6efc3574a4d03e2e652fa780cc24a2298e8ab72ba0bef97450fa5"
+      "sourceSha256": "2a1652e92216f68946d0840d1c50dd32467005c32c1b6fa0ea93f0e99afc3dd8"
     },
     "spec/research/proposals/personal-starter-slice.md": {
       "adapted": true,
@@ -2084,10 +2245,10 @@
     ]
   },
   "publication": "local-candidate; no repository created or pushed",
-  "releaseVersion": "0.3.0-draft.1",
+  "releaseVersion": "0.3.0-draft.2",
   "rightsHolder": "Taras Pustovoy and contributors",
   "sourcePlan": "spec/public-export.json",
-  "sourcePlanSha256": "71bccd18de01c0b568d3968600030393b9d8a5725171f5ec728d5bb2fc8acb5b",
+  "sourcePlanSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00",
   "specVersion": "0.3.0-draft",
   "verificationSources": {
     "tools/dep.py": "7a7fc884ed85624b46e1e8e22b32db3e97b33ad23b432e790f223e2360e85c0d",

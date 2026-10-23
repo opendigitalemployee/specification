@@ -1,6 +1,6 @@
 {
   "format": "ode.experimental.self-diagnosis-checklists",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "date": "2026-10-22",
   "status": "informative_experiment",
   "role": "Agent describing and diagnosing its current description",
@@ -107,7 +107,7 @@
     {
       "checkId": "D07",
       "condition": "domain-expertise",
-      "question": "Which repeatable professional methods and steps are used?"
+      "question": "Which repeatable professional methods and steps are used? Include recognition, response, limits and review for applicable operating conditions."
     },
     {
       "checkId": "D08",
@@ -122,7 +122,7 @@
     {
       "checkId": "D10",
       "condition": "domain-expertise",
-      "question": "What evidence and limits support each capability claim?"
+      "question": "What evidence and limits support each capability claim? Distinguish a described method, its availability, selected use and evidence of actual behavior."
     },
     {
       "checkId": "D11",
@@ -197,7 +197,7 @@
     {
       "checkId": "D25",
       "condition": "platform-evolution",
-      "question": "How are changes versioned, reviewed, regression-checked and rolled back?"
+      "question": "How are changes versioned, reviewed, regression-checked and rolled back? Separate a factual correction from changes to goals, commitments, methods or authority."
     },
     {
       "checkId": "D26",
@@ -212,7 +212,7 @@
     {
       "checkId": "D28",
       "condition": "working-environment",
-      "question": "For each concern, who stated or inferred it, from which source and when; what remains unknown?"
+      "question": "For each concern, who stated or inferred it, from which source and when; what remains unknown? Retain provisional wishes, differing interpretations and absent or less influential voices without inventing consent."
     },
     {
       "checkId": "D29",
@@ -254,7 +254,7 @@
       "checkId": "Q22",
       "area": "interaction",
       "pillar": "reliability",
-      "question": "How is context retained and a handoff or misunderstanding reconciled?"
+      "question": "How is context retained and a handoff or misunderstanding reconciled? Preserve source status, unknowns, disagreements, authority limits and review triggers during handoff."
     },
     {
       "checkId": "Q23",
@@ -302,7 +302,7 @@
       "checkId": "Q51",
       "area": "oversight-development",
       "pillar": "performance",
-      "question": "How are effect and total human/agent costs measured?"
+      "question": "How are effect and total human/agent costs measured? Include coordination costs and consequences for people outside the immediate goal."
     },
     {
       "checkId": "Q52",
@@ -335,6 +335,81 @@
         "level": 3,
         "name": "Maintained description",
         "criterion": "Level 2 plus responsible-party review, consistent current source/version pins, ownership, revision triggers and a defined change/review cycle. No passing behavior or expanded authority is implied."
+      }
+    ]
+  },
+  "operatingConditions": {
+    "catalog": {
+      "path": "spec/catalogs/operating-conditions.json",
+      "version": "0.1.0"
+    },
+    "meaning": "Cross-cutting coverage in SELF-01, not a new design layer or quality score. Assess each code for the declared use; link existing claims, methods and evidence.",
+    "prompts": [
+      {
+        "conditionCode": "knowledge-limits",
+        "checkRefs": [
+          "D07",
+          "D10",
+          "D13",
+          "Q22",
+          "Q32"
+        ],
+        "question": "How are facts, interpretations, disputed claims and unknowns separated; what can proceed, what information would change the next decision, and what uncertainty survives handoff?"
+      },
+      {
+        "conditionCode": "outcome-uncertainty",
+        "checkRefs": [
+          "D05",
+          "D07",
+          "D09",
+          "Q42",
+          "Q51"
+        ],
+        "question": "How is a bounded trial selected when consequences remain uncertain; what exposure is acceptable, what is observed and when is the forecast reconsidered?"
+      },
+      {
+        "conditionCode": "goal-interest-conflicts",
+        "checkRefs": [
+          "D04",
+          "D27",
+          "D28",
+          "D29",
+          "D30",
+          "Q13"
+        ],
+        "question": "Whose goals, interpretations or provisional wishes differ; who can decide, who may be unable to object, and which disagreements remain?"
+      },
+      {
+        "conditionCode": "resource-dependency-limits",
+        "checkRefs": [
+          "D08",
+          "D15",
+          "D22",
+          "Q51"
+        ],
+        "question": "How are time, budget, dependencies and human coordination costs bounded; when is work reduced, sequenced, deferred or escalated?"
+      },
+      {
+        "conditionCode": "changing-conditions",
+        "checkRefs": [
+          "D19",
+          "D25",
+          "Q52",
+          "Q53"
+        ],
+        "question": "How are changed requirements, needs or permissions detected; what commitments survive and who can authorize a durable rule change?"
+      },
+      {
+        "conditionCode": "capability-execution-limits",
+        "checkRefs": [
+          "D06",
+          "D10",
+          "D12",
+          "D19",
+          "Q12",
+          "Q42"
+        ],
+        "question": "How are inability, misunderstandings and failed or uncertain execution detected; what fallback, stop, incident record and recovery apply?"
       }
     ]
   }

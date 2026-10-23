@@ -21,7 +21,7 @@ class DescriptionTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory(prefix='ode-description-check-')
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name) / 'description'
-        shutil.copytree(ROOT / 'examples/personal-description/0.3.0', self.root)
+        shutil.copytree(ROOT / 'examples/personal-description/0.4.0', self.root)
 
     def edit(self, filename, change, repin=True):
         path = self.root / filename
@@ -52,19 +52,19 @@ class DescriptionTests(unittest.TestCase):
         self.assertEqual(result['externalResourcesRead'], 0)
 
     def test_blank_template_is_only_a_draft(self):
-        path = ROOT / 'spec/research/proposals/personal-description-template/0.2.0/index.json'
+        path = ROOT / 'spec/research/proposals/personal-description-template/0.3.0/index.json'
         self.assertEqual(check.validate(path, ROOT, True)['status'], 'valid_draft')
         with self.assertRaisesRegex(ValueError, 'Draft is not'):
             check.validate(path, ROOT)
 
     def test_new_index_can_pin_existing_component_version(self):
         self.edit('index.json', lambda x: x.update(version='0.4.0'))
-        self.assertEqual(self.validate()['profileVersion'], '0.3.0')
+        self.assertEqual(self.validate()['profileVersion'], '0.4.0')
 
     def test_other_agent_with_different_paths_and_no_selected_skills(self):
         # Independently assembled author fixture, not a name/count mutation of Aster.
         other = Path(self.temp.name) / 'other'
-        shutil.copytree(ROOT / 'spec/research/proposals/personal-description-template/0.2.0', other)
+        shutil.copytree(ROOT / 'spec/research/proposals/personal-description-template/0.3.0', other)
         p = check.load(other / 'profile.json')
         p.update(descriptionId='urn:example:quiet-reader', status='agent_self_report', describedAt='2026-10-04T12:00:00Z')
         p['statements'] = [{'claimId': 'PURPOSE', 'topic': 'purpose', 'text': 'Help a person examine a supplied note; scope still needs agreement.',

@@ -1,5 +1,9 @@
 # Change history
 
+## 0.3.0-draft.2 — 22 October 2026
+
+Linked SELF-01 to responses under six operating conditions; added sourced method/claim coverage, explicit gaps and separate behavior evidence. Three synthetic personal, family/team and corporate descriptions. Assessment format 0.2.0, checklist 0.3.0; core format and kinds unchanged. [Release notes](docs/releases/0.3.0-draft.2.md).
+
 ## 0.3.0-draft.1 — 22 October 2026
 
 DigitalEmployee naming; AgentIdentity, Space and HomeSpace; sourced stakeholder concerns; typed human participation; stakeholder self-diagnosis with 30+15 questions; three synthetic context packages. The active format is only 0.3, without legacy compatibility. Project/Workflow remain deferred. [Release notes](docs/releases/0.3.0-draft.1.md).

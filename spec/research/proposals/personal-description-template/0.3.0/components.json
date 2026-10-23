@@ -1,6 +1,6 @@
 {
   "format": "ode.experimental.personal-description-components",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "agentDescriptionId": null,
   "synthetic": false,
   "scope": "Existing described agent and explicit dependencies; no backup plan or full environment description",
@@ -25,6 +25,11 @@
       "id": "FUP-CONTEXT",
       "route": "owner_conversation",
       "question": "Review the home, stakeholder coverage, representation and remaining conflicts; do not infer permission from a list."
+    },
+    {
+      "id": "FUP-RESPONSE",
+      "route": "source_analysis",
+      "question": "Describe recognition, available methods, permitted response, limits, review and evidence for every applicable operating condition."
     }
   ],
   "formatVersion": "0.1.0"

@@ -10,7 +10,7 @@ The model has three design layers: **Agent DNA + contextual goals + working envi
 
 ### Informative: professional judgment in the real world
 
-A digital employee is designed to achieve agreed, measurable outcomes despite incomplete knowledge, uncertain consequences, conflicting interests, limited resources and changing conditions. Domain expertise includes how to do work and how to select a justified next step. The optional [decision-making extension](DECISION-MAKING.md) describes logic, applicability and application history, with a versioned [conditions catalog](catalogs/operating-conditions.json). It is experimental and adds no mandatory core kinds or runtime claims.
+A digital employee is designed to achieve agreed, measurable outcomes despite incomplete knowledge, uncertain consequences, conflicting interests, limited resources and changing conditions. Domain expertise includes how to do work and how to select a justified next step. The optional [decision-making extension](DECISION-MAKING.md) describes logic, applicability and application history, with a versioned [conditions catalog](catalogs/operating-conditions.json). It is experimental and adds no mandatory core kinds or runtime claims. The [SELF-01 operating-condition pass](../docs/agents/imperfect-world.md) links these conditions to an employee’s described methods, authority boundaries and evidence. A complete self-description assesses each condition or routes its gap; it does not establish successful behavior. This is application-level coverage, not a new mandatory core object or universal algorithm.
 
 ## 1. Three design layers
 
@@ -126,7 +126,7 @@ The schemas specify a typed minimum contract for 36 object kinds. Several domain
 
 The active contract and tools accept only `0.3.0-draft`. Earlier drafts are superseded; no compatibility schemas or automatic upgrade are shipped. Included objects, locks and bundles MUST agree with the manifest's specification version. Existing synthetic package examples were refreshed to new object/package versions and pins. Historical published tags remain historical snapshots.
 
-The experimental self-description collection is independently versioned: the file contract remains `0.1`, the checklist is `0.2.0`, the template is `0.2.0` and the Aster example is `0.3.0`. It is not a DEP package. Its current checker uses only the current checklist.
+The experimental self-description collection is independently versioned: profile/composition/index formats remain `0.1.0`, assessment format is `0.2.0`, the checklist is `0.3.0`, the template is `0.3.0` and the Aster example is `0.4.0`. It is not a DEP package. Its current checker uses only the current checklist.
 
 ---
 Copyright 2026 Taras Pustovoy and contributors. Licensed under [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0).

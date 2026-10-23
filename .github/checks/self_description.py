@@ -150,7 +150,7 @@ def validate(index_path, standard_root, allow_draft=False):
         visit(rid, set())
 
     evidence = {rid for rid, dep in dependencies.items() if dep['relationship'] == 'evidence'}
-    unique(comp['methods'], 'methodId', 'method ID')
+    methods = unique(comp['methods'], 'methodId', 'method ID')
     for method in comp['methods']:
         require(set(method['dependencyRefs']) <= set(dependencies), 'Unresolved method dependency')
         require(set(method['capabilityEvidence']) <= evidence, 'Unresolved capability evidence')
@@ -174,10 +174,26 @@ def validate(index_path, standard_root, allow_draft=False):
     require(digest(cp) == checklist['sha256'], 'Checklist digest mismatch')
     catalog = load(cp)
     require(catalog['version'] == checklist['version'], 'Checklist version mismatch')
-    for group, count_key in [('designChecklist', 'design'), ('qualityChecklist', 'quality')]:
-        entries = unique(assessment[group], 'checkId', 'assessment check ID')
-        require(set(entries) == {e['checkId'] for e in catalog[group]}, 'Incomplete checklist coverage')
+    condition_pin = catalog['operatingConditions']['catalog']
+    require(condition_pin['path'] == 'spec/catalogs/operating-conditions.json', 'Unsupported conditions catalog')
+    conditions = load(contained(standard_root, condition_pin['path']))
+    require(conditions['version'] == condition_pin['version'], 'Conditions catalog version mismatch')
+    codes = {c['code'] for c in conditions['conditions']}
+    prompts = unique(catalog['operatingConditions']['prompts'], 'conditionCode', 'condition prompt')
+    require(set(prompts) == codes, 'Incomplete condition prompt coverage')
+    check_ids = {c['checkId'] for g in ['designChecklist', 'qualityChecklist'] for c in catalog[g]}
+    require(all(set(p['checkRefs']) <= check_ids for p in prompts.values()), 'Unresolved condition prompt check')
+    for group, count_key in [('designChecklist', 'design'), ('qualityChecklist', 'quality'), ('operatingConditions', None)]:
+        field = 'conditionCode' if count_key is None else 'checkId'
+        entries = unique(assessment[group], field, 'assessment check ID')
+        expected = codes if count_key is None else {e['checkId'] for e in catalog[group]}
+        require(set(entries) == expected, 'Incomplete operating-condition coverage' if count_key is None else 'Incomplete checklist coverage')
         for item in entries.values():
+            if count_key is None:
+                require(set(item['methodRefs']) <= set(methods), 'Unresolved response method')
+                if item['fillStatus'] == 'filled':
+                    require(item['methodRefs'], 'Filled response requires a selected method')
+                    require(all(methods[m]['selected'] for m in item['methodRefs']), 'Filled response refers to an unselected method')
             require(set(item['profileRefs']) <= set(claims), 'Unresolved assessment claim')
             if item['fillStatus'] in ['filled', 'partial']:
                 require(item['profileRefs'], 'Filled/partial answer requires claims')
@@ -190,9 +206,10 @@ def validate(index_path, standard_root, allow_draft=False):
                 require(item['agreementRefs'], 'Agreement needs an evidence reference')
             if item['behaviorEvidence'] != 'not_evaluated':
                 require(item['behaviorEvidenceRefs'], 'Behavior claim needs an evidence reference')
-        actual = Counter(e['fillStatus'] for e in entries.values())
-        reported = {k: v for k, v in assessment['completionCounts'][count_key].items() if v}
-        require(dict(actual) == reported, 'Assessment counts mismatch')
+        if count_key is not None:
+            actual = Counter(e['fillStatus'] for e in entries.values())
+            reported = {k: v for k, v in assessment['completionCounts'][count_key].items() if v}
+            require(dict(actual) == reported, 'Assessment counts mismatch')
 
     definitions = load(contained(standard_root, PROPOSALS + 'personal-self-description.checks.json'))['objects']
     known_checks = {(o['id'], o['version']) for o in definitions if o['kind'] == 'Check'}
@@ -203,6 +220,7 @@ def validate(index_path, standard_root, allow_draft=False):
             'descriptionId': profile['descriptionId'], 'profileVersion': profile['version'],
             'indexedFiles': len(paths), 'dependencies': len(dependencies),
             'assessmentCounts': assessment['completionCounts'],
+            'operatingConditionCounts': dict(Counter(e['fillStatus'] for e in assessment['operatingConditions'])),
             'substantiveReview': 'not_performed_by_this_check', 'independentAgentRepetition': 'not_performed',
             'behaviorTested': False, 'backupCreated': False, 'externalResourcesRead': 0}
 

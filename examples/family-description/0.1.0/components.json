@@ -1,0 +1,89 @@
+{
+  "format": "ode.experimental.personal-description-components",
+  "version": "0.1.0",
+  "agentDescriptionId": "urn:ode:example:hearth:self-description",
+  "synthetic": true,
+  "scope": "Family or team agent — shared weekend; scoped response description, no live deployment or complete environment inventory",
+  "entryRoute": [
+    "R-RESPONSE-METHOD",
+    "R-RESPONSE-CASE"
+  ],
+  "dependencies": [
+    {
+      "dependencyId": "R-RESPONSE-METHOD",
+      "relationship": "shared_basis",
+      "purpose": "Selected bounded next-step description",
+      "locator": {
+        "path": "methods/bounded-next-step.md"
+      },
+      "revision": {
+        "status": "known",
+        "value": "0.1.0"
+      },
+      "sha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296",
+      "descriptionInclusion": "included_file",
+      "captureSelection": "not_selected",
+      "basis": "authored_synthetic_definition"
+    },
+    {
+      "dependencyId": "R-RESPONSE-CASE",
+      "relationship": "agent_component",
+      "purpose": "Synthetic situation, authority and condition-specific responses",
+      "locator": {
+        "path": "native/responses.json"
+      },
+      "revision": {
+        "status": "known",
+        "value": "0.1.0"
+      },
+      "sha256": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49",
+      "descriptionInclusion": "included_file",
+      "captureSelection": "not_selected",
+      "basis": "authored_synthetic_definition"
+    }
+  ],
+  "methods": [
+    {
+      "methodId": "bounded-next-step",
+      "dependencyRefs": [
+        "R-RESPONSE-METHOD",
+        "R-RESPONSE-CASE"
+      ],
+      "availability": "included_native_files",
+      "selected": true,
+      "applicationStatus": "not_run",
+      "capabilityEvidence": []
+    }
+  ],
+  "formalWorks": [],
+  "formalWorkStatus": "not_defined",
+  "preservation": {
+    "descriptionOnly": true,
+    "backupCreated": false,
+    "capturePlan": null,
+    "restoreStatus": "not_assessed"
+  },
+  "followUps": [
+    {
+      "id": "DESCRIBE",
+      "route": "source_analysis",
+      "question": "Read authorized sources, supply known answers and route each remaining question."
+    },
+    {
+      "id": "FUP-CONTEXT",
+      "route": "owner_conversation",
+      "question": "Review the home, stakeholder coverage, representation and remaining conflicts; do not infer permission from a list."
+    },
+    {
+      "id": "FUP-RESPONSE",
+      "route": "source_analysis",
+      "question": "Describe recognition, available methods, permitted response, limits, review and evidence for every applicable operating condition."
+    },
+    {
+      "id": "FUP-RESPONSE-REVIEW",
+      "route": "owner_conversation",
+      "question": "Resolve the case-specific interests, mandate, acceptance thresholds and resources still marked partial; review the proposed method before any real-world trial."
+    }
+  ],
+  "formatVersion": "0.1.0"
+}

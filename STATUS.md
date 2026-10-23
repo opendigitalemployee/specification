@@ -1,6 +1,6 @@
 # Status and scope
 
-Draft release **0.3.0-draft.1**, package format **0.3.0-draft**. The format describes a digital employee; it is not a runtime, marketplace, certification system, or guarantee of business outcomes.
+Draft release **0.3.0-draft.2**, package format **0.3.0-draft**. The format describes a digital employee; it is not a runtime, marketplace, certification system, or guarantee of business outcomes.
 
 ## Current contract
 
@@ -10,7 +10,7 @@ Export is checked internally using a private reference toolchain: package valida
 
 ## Experimental personal self-description
 
-[Agent entry](docs/agents/README.md): versioned profile, composition, assessment and index; 30 design questions and 15 quality questions; a blank collection and the fictional Aster 0.3.0 example. Experimental contracts are under `spec/research/proposals/`, separate from normative object schemas. The description can finish with routed unknowns and partial answers. An assessment is part of the collection and pins the evaluated profile.
+[Agent entry](docs/agents/README.md): versioned profile, composition, assessment and index; 30 design questions, 15 quality questions and six operating-condition records; a blank collection and the fictional Aster 0.4.0 example. Experimental contracts are under `spec/research/proposals/`, separate from normative object schemas. The description can finish with routed unknowns and partial answers. An assessment is part of the collection and pins the evaluated profile.
 
 Public checks cover file structure, references, hashes and boundary regression cases. They do not establish truth, independent adoption, owner agreement, agent behavior or runtime compatibility. No private real-agent files are included. The broader [issue #4](https://github.com/opendigitalemployee/specification/issues/4) remains open. Backup traversal/cuts and migration assessment remain separate. Normative 0.3 affiliation is now available through Party and explicit service, authority and environment-control references; it does not model legal ownership or the full proposed Person/Consent system. See the [procedure index](docs/agents/procedures/README.md) and [three worked affiliation cases](docs/agents/procedures/affiliation.md).
 
@@ -38,6 +38,10 @@ The selected license split is Apache-2.0 for the normative specification, schema
 ## Identity and shared context
 
 [DigitalEmployee, AgentIdentity and Space](spec/CONTEXT.md) are current kinds. HomeSpace is a relation, and stakeholders and concerns are typed records inside Space. Old package drafts are unsupported.
+
+## Response self-diagnosis
+
+[SELF-01 condition coverage](docs/agents/imperfect-world.md) links each condition to response claims and selected methods or explicit gaps. Aster, Hearth and Meridian are authored personal, family/team and corporate examples. Assessment format 0.2.0 is distinct from the unchanged normative package format; behavior and agreement remain unverified.
 
 ---
 Copyright 2026 Taras Pustovoy and contributors. Licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
