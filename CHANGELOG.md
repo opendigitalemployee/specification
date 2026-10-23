@@ -1,5 +1,9 @@
 # Change history
 
+## 0.4.0-draft.2 — English release communication
+
+Removed Russian release-note copies and their links from the current public tree. English notes remain; historical tags are preserved. Core format, schemas, examples and checks are unchanged from 0.4.0-draft.1. [Release notes](docs/releases/0.4.0-draft.2.md).
+
 ## 0.4.0-draft.1 — Agent, Identity and independent requests
 
 - Addresses and scoped contacts: Agent, Identity, Assignment, contextual Role and Space directory, including temporal routing and explicit unknowns (#27).
@@ -8,7 +12,7 @@
 - COMM-01, updated SELF-01 and checklist, three context graphs, bilingual extensible glossary, migration guide and release notes.
 - No delivery, live-agent migration or runtime certification follows from structural validation.
 
-See [release notes](docs/releases/0.4.0-draft.1.md), [объяснение по-русски](docs/releases/0.4.0-draft.1.ru.md), and [migration](docs/migration-0.4.md).
+See [release notes](docs/releases/0.4.0-draft.1.md) and [migration](docs/migration-0.4.md).
 
 ## 0.3.0-draft.2 — 22 October 2026
 
