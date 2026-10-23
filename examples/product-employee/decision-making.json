@@ -1,9 +1,9 @@
 {
   "format": "ode-decision-making",
-  "extensionVersion": "0.1.0",
+  "extensionVersion": "0.2.0",
   "status": "experimental",
   "id": "urn:ode:example:product-employee:decision-description",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "catalog": {
     "id": "org.opendigitalemployee.operating-conditions",
     "version": "0.1.0"
@@ -70,69 +70,6 @@
       "fallback": "Describe the gap; request domain advice or a human decision. Do not execute an out-of-scope recommendation."
     }
   },
-  "profile": {
-    "id": "fictional-product-team",
-    "version": "0.1.0",
-    "domain": "Product development",
-    "outcome": {
-      "measure": "Seven-day team activation without increasing support hours per activated team",
-      "baseline": "Illustrative 40%; cohort coverage is an explicit open item",
-      "target": "Illustrative 50%",
-      "horizon": "Quarter end",
-      "commitmentStatus": "proposed",
-      "changeAuthority": "Product owner; forecast updates do not amend the agreement"
-    },
-    "limits": {
-      "hoursPerStep": 4,
-      "budgetPerStep": 100,
-      "currency": "USD"
-    },
-    "bindings": {
-      "agentRef": {
-        "objectId": "urn:ode:example:product-employee:agent",
-        "version": "2.0.0"
-      },
-      "goalRef": {
-        "objectId": "urn:ode:example:product-employee:goal",
-        "version": "2.0.0"
-      },
-      "environmentRef": {
-        "objectId": "urn:ode:example:product-employee:environment",
-        "version": "2.0.0"
-      },
-      "workRef": {
-        "objectId": "urn:ode:example:product-employee:work",
-        "version": "2.0.0"
-      },
-      "styleRef": {
-        "objectId": "urn:ode:example:product-employee:style",
-        "version": "2.0.0"
-      },
-      "policyRefs": [
-        {
-          "objectId": "urn:ode:example:product-employee:read-policy",
-          "version": "2.0.0"
-        },
-        {
-          "objectId": "urn:ode:example:product-employee:contact-policy",
-          "version": "2.0.0"
-        }
-      ],
-      "interactionRef": {
-        "objectId": "urn:ode:example:product-employee:interaction",
-        "version": "2.0.0"
-      },
-      "metaSkillRef": {
-        "objectId": "urn:ode:example:product-employee:human-skill",
-        "version": "2.0.0"
-      }
-    },
-    "unknowns": [
-      "Confirm the baseline and cohort before any offer",
-      "Method has no independent domain review or runtime trial"
-    ],
-    "reviewStatus": "pending"
-  },
   "episodes": [
     {
       "id": "step-1",
@@ -141,10 +78,9 @@
       "previousEpisodeId": null,
       "decidedAt": "2026-10-01T09:00:00Z",
       "methodVersion": "0.1.0",
-      "profileVersion": "0.1.0",
       "responsibleActorRef": {
         "objectId": "urn:ode:example:product-employee:agent",
-        "version": "2.0.0"
+        "version": "3.0.0"
       },
       "inputs": [
         {
@@ -233,7 +169,7 @@
           "action": "Review local cohort coverage",
           "workRef": {
             "objectId": "urn:ode:example:product-employee:work",
-            "version": "2.0.0"
+            "version": "3.0.0"
           },
           "expectedContribution": "Clarify whether the activation baseline can support an experiment",
           "cost": {
@@ -248,7 +184,7 @@
           "action": "Invite customers to interviews",
           "workRef": {
             "objectId": "urn:ode:example:product-employee:work",
-            "version": "2.0.0"
+            "version": "3.0.0"
           },
           "expectedContribution": "Learn about an activation barrier",
           "cost": {
@@ -292,11 +228,11 @@
         "status": "within-mandate",
         "responsibleRef": {
           "objectId": "urn:ode:example:product-employee:reviewer",
-          "version": "2.0.0"
+          "version": "3.0.0"
         },
         "policyRef": {
           "objectId": "urn:ode:example:product-employee:read-policy",
-          "version": "2.0.0"
+          "version": "3.0.0"
         },
         "basis": "Synthetic policy allows only selected local read and draft actions",
         "recordedAt": "2026-10-01T09:00:00Z"
@@ -318,7 +254,9 @@
         "forecastComparison": "Feasibility remains unknown; the next evidence need is more specific",
         "methodLearning": "Require cohort coverage checks before proposing a growth commitment",
         "nextAction": "Ask the product owner to authorize a bounded customer study"
-      }
+      },
+      "methodContextVersion": "0.2.0",
+      "requests": []
     },
     {
       "id": "step-2",
@@ -327,10 +265,9 @@
       "previousEpisodeId": "step-1",
       "decidedAt": "2026-10-01T13:00:00Z",
       "methodVersion": "0.1.0",
-      "profileVersion": "0.1.0",
       "responsibleActorRef": {
         "objectId": "urn:ode:example:product-employee:agent",
-        "version": "2.0.0"
+        "version": "3.0.0"
       },
       "inputs": [
         {
@@ -431,7 +368,7 @@
           "action": "Review local cohort coverage",
           "workRef": {
             "objectId": "urn:ode:example:product-employee:work",
-            "version": "2.0.0"
+            "version": "3.0.0"
           },
           "expectedContribution": "Clarify whether the activation baseline can support an experiment",
           "cost": {
@@ -446,7 +383,7 @@
           "action": "Invite customers to interviews",
           "workRef": {
             "objectId": "urn:ode:example:product-employee:work",
-            "version": "2.0.0"
+            "version": "3.0.0"
           },
           "expectedContribution": "Learn about an activation barrier",
           "cost": {
@@ -491,14 +428,15 @@
         "status": "pending",
         "responsibleRef": {
           "objectId": "urn:ode:example:product-employee:reviewer",
-          "version": "2.0.0"
+          "version": "3.0.0"
         },
         "policyRef": {
           "objectId": "urn:ode:example:product-employee:contact-policy",
-          "version": "2.0.0"
+          "version": "3.0.0"
         },
         "basis": "No product-owner authorization recorded",
-        "recordedAt": "2026-10-01T13:00:00Z"
+        "recordedAt": "2026-10-01T13:00:00Z",
+        "requestId": "step-2-approval"
       },
       "execution": {
         "status": "not-started",
@@ -509,23 +447,140 @@
         "dueAt": "2026-10-02T09:00:00Z",
         "nextAction": "Recheck authority and freshness before action"
       },
-      "humanRequest": {
-        "type": "authorization",
-        "recipientRef": {
-          "objectId": "urn:ode:example:product-employee:reviewer",
-          "version": "2.0.0"
+      "methodContextVersion": "0.2.0",
+      "requests": [
+        {
+          "type": "authorization",
+          "recipientRef": {
+            "objectId": "urn:ode:example:product-employee:reviewer",
+            "version": "3.0.0"
+          },
+          "question": "May we invite customers to a bounded study of the onboarding barrier?",
+          "options": [
+            "Authorize the study within 3 hours and 50 USD",
+            "Keep to local evidence",
+            "Defer pending baseline clarification"
+          ],
+          "recommendation": "Authorize only the scoped study; do not promise growth yet",
+          "consequences": "Customer attention and staff time are used; the study may disconfirm the hypothesis",
+          "deadline": "2026-10-02T09:00:00Z",
+          "whileWaiting": "Prepare an internal draft only; do not contact customers. Silence is not approval.",
+          "id": "step-2-approval",
+          "interactionRef": {
+            "objectId": "urn:ode:example:product-employee:interaction",
+            "version": "3.0.0"
+          },
+          "policyRefs": [
+            {
+              "objectId": "urn:ode:example:product-employee:read-policy",
+              "version": "3.0.0"
+            }
+          ],
+          "disclosureRefs": [],
+          "admission": "declared-permitted",
+          "candidateIds": [
+            "interviews"
+          ]
         },
-        "question": "May we invite customers to a bounded study of the onboarding barrier?",
-        "options": [
-          "Authorize the study within 3 hours and 50 USD",
-          "Keep to local evidence",
-          "Defer pending baseline clarification"
-        ],
-        "recommendation": "Authorize only the scoped study; do not promise growth yet",
-        "consequences": "Customer attention and staff time are used; the study may disconfirm the hypothesis",
-        "deadline": "2026-10-02T09:00:00Z",
-        "whileWaiting": "Prepare an internal draft only; do not contact customers. Silence is not approval."
-      }
+        {
+          "type": "information",
+          "recipientRef": {
+            "objectId": "urn:ode:example:product-employee:analyst",
+            "version": "1.0.0"
+          },
+          "question": "Which cohorts are included in the activation baseline?",
+          "options": [
+            "Provide the cohort breakdown",
+            "State the missing coverage"
+          ],
+          "recommendation": "Use a documented breakdown before discussing the offer",
+          "consequences": "Changes confidence in the forecast, not the agreed goal or spending authority",
+          "deadline": "2026-10-02T09:00:00Z",
+          "whileWaiting": "Keep the baseline uncertain; preserve the independent authorization request",
+          "id": "step-2-baseline",
+          "interactionRef": {
+            "objectId": "urn:ode:example:product-employee:analysis-interaction",
+            "version": "1.0.0"
+          },
+          "policyRefs": [
+            {
+              "objectId": "urn:ode:example:product-employee:read-policy",
+              "version": "3.0.0"
+            }
+          ],
+          "disclosureRefs": [],
+          "admission": "declared-permitted"
+        }
+      ]
     }
-  ]
+  ],
+  "methodContext": {
+    "id": "fictional-product-team",
+    "version": "0.2.0",
+    "domain": "Product development",
+    "outcome": {
+      "measure": "Seven-day team activation without increasing support hours per activated team",
+      "baseline": "Illustrative 40%; cohort coverage is an explicit open item",
+      "target": "Illustrative 50%",
+      "horizon": "Quarter end",
+      "commitmentStatus": "proposed",
+      "changeAuthority": "Product owner; forecast updates do not amend the agreement"
+    },
+    "limits": {
+      "hoursPerStep": 4,
+      "budgetPerStep": 100,
+      "currency": "USD"
+    },
+    "bindings": {
+      "employeeRef": {
+        "objectId": "urn:ode:example:product-employee:agent",
+        "version": "3.0.0"
+      },
+      "goalRef": {
+        "objectId": "urn:ode:example:product-employee:goal",
+        "version": "3.0.0"
+      },
+      "environmentRef": {
+        "objectId": "urn:ode:example:product-employee:environment",
+        "version": "3.0.0"
+      },
+      "workRef": {
+        "objectId": "urn:ode:example:product-employee:work",
+        "version": "3.0.0"
+      },
+      "styleRef": {
+        "objectId": "urn:ode:example:product-employee:style",
+        "version": "3.0.0"
+      },
+      "policyRefs": [
+        {
+          "objectId": "urn:ode:example:product-employee:read-policy",
+          "version": "3.0.0"
+        },
+        {
+          "objectId": "urn:ode:example:product-employee:contact-policy",
+          "version": "3.0.0"
+        }
+      ],
+      "metaSkillRef": {
+        "objectId": "urn:ode:example:product-employee:human-skill",
+        "version": "3.0.0"
+      },
+      "interactionRefs": [
+        {
+          "objectId": "urn:ode:example:product-employee:interaction",
+          "version": "3.0.0"
+        },
+        {
+          "objectId": "urn:ode:example:product-employee:analysis-interaction",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    "unknowns": [
+      "Confirm the baseline and cohort before any offer",
+      "Method has no independent domain review or runtime trial"
+    ],
+    "reviewStatus": "pending"
+  }
 }

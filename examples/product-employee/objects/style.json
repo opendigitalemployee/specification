@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "DecisionStyle",
   "layer": "agent",
   "id": "urn:ode:example:product-employee:style",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "title": "Product next-step judgment",
   "status": "draft",
   "provenance": {
@@ -26,7 +26,7 @@
   },
   "extensions": {
     "org.opendigitalemployee.decision-making": {
-      "version": "0.1.0",
+      "version": "0.2.0",
       "artifact": "decision-making.json"
     }
   }

@@ -12,7 +12,7 @@ from functools import lru_cache
 from pathlib import Path
 from jsonschema import Draft202012Validator, FormatChecker
 
-CURRENT_VERSION = '0.3.0-draft'
+CURRENT_VERSION = '0.4.0-draft'
 SUPPORTED_VERSIONS = (CURRENT_VERSION,)
 
 
@@ -31,7 +31,7 @@ def format_checker():
 
 
 def entrypoint_kinds(version):
-    return [('dna', 'AgentDNA'), ('environments', 'Environment'), ('agents', 'DigitalEmployee'), ('spaces', 'Space')]
+    return [('dna', 'AgentDNA'), ('environments', 'Environment'), ('employees', 'DigitalEmployee'), ('spaces', 'Space')]
 
 
 def schema_directory(root, version):
@@ -60,6 +60,8 @@ def validate_relationships(objects, version):
             if env and identity(env['spec']['controllerRef']) != identity(spec['servesRef']) and not spec.get('policyRefs'):
                 raise ValueError('Cross-boundary agent requires explicit policyRefs: '+obj['id'])
     validate_context(objects)
+    from communication import validate
+    validate(objects)
 
 
 def validate_context(objects):
@@ -88,14 +90,14 @@ def validate_context(objects):
                 for ref in c.get('conflictsWith', []):
                     if ref not in ids or ref == c['id']:
                         raise ValueError('Invalid concern conflict reference')
-        elif obj['kind'] == 'AgentIdentity':
+        elif obj['kind'] == 'Agent':
             home = target(spec['homeSpaceRef'])
             if home and not member(home, {'objectId': obj['id'], 'version': obj['version']}):
-                raise ValueError('HomeSpace requires active membership of AgentIdentity')
-        elif obj['kind'] == 'DigitalEmployee' and 'identityRef' in spec:
+                raise ValueError('HomeSpace requires active membership of Agent')
+        elif obj['kind'] == 'DigitalEmployee' and 'agentRef' in spec:
             space = target(spec['spaceRef'])
-            if space and not member(space, spec['identityRef']):
-                raise ValueError('Working Space requires active membership of AgentIdentity')
+            if space and not member(space, spec['agentRef']):
+                raise ValueError('Working Space requires active membership of Agent')
         elif obj['kind'] == 'Work':
             unique(spec['steps'], lambda x:x['id'], 'work step id')
             for step in spec['steps']:
@@ -190,8 +192,8 @@ def check(package, standard_root):
     for group, kind in entrypoint_kinds(version):
         for ref in manifest['entrypoints'].get(group,[]):
             if objects.get(identity(ref),{}).get('kind')!=kind: raise ValueError('Invalid included entrypoint: '+group)
-    required={'dna':'dna','environment':'environments','client':'agents','backup':'agents'}[manifest['profile']]
-    space_root = manifest['profile']=='environment' and manifest['entrypoints'].get('spaces')
+    required={'dna':'dna','environment':'environments','employee':'employees','backup':'employees'}[manifest['packageType']]
+    space_root = manifest['packageType']=='environment' and manifest['entrypoints'].get('spaces')
     if not manifest['entrypoints'].get(required) and not space_root: raise ValueError('Missing required package root')
     validate_relationships(objects,version)
     lock=read(local(package,'package.lock.json'))

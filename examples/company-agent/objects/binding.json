@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "ToolBinding",
   "layer": "agent",
   "id": "urn:ode:example:company-agent:binding",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "title": "binding",
   "status": "draft",
   "provenance": {
@@ -12,15 +12,15 @@
   "spec": {
     "toolRef": {
       "objectId": "urn:ode:example:company-agent:tool",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "controllerRef": {
       "objectId": "urn:ode:example:company-agent:party",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "environmentRef": {
       "objectId": "urn:ode:example:company-agent:environment",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "config": {
       "status": "not configured"
@@ -31,7 +31,7 @@
     "policyRefs": [
       {
         "objectId": "urn:ode:example:company-agent:read-policy",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ]
   }

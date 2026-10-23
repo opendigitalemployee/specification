@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "0.4.0-draft",
+  "kind": "Role",
+  "layer": "environment",
+  "id": "urn:ode:example:context-company:coordinator",
+  "version": "1.0.0",
+  "title": "coordinator",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true
+  },
+  "spec": {
+    "purpose": "Coordinate bounded requests in this context",
+    "responsibilityBounds": [
+      "No implied permission to spend or represent all participants"
+    ],
+    "spaceRef": {
+      "objectId": "urn:ode:example:context-company:space-support",
+      "version": "2.0.0"
+    },
+    "accountableToRef": {
+      "objectId": "urn:ode:example:context-company:operator",
+      "version": "2.0.0"
+    }
+  }
+}

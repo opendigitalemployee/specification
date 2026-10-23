@@ -6,7 +6,7 @@
       "const": "ode-decision-making"
     },
     "extensionVersion": {
-      "const": "0.1.0"
+      "const": "0.2.0"
     },
     "status": {
       "const": "experimental"
@@ -221,7 +221,14 @@
         "applicability"
       ]
     },
-    "profile": {
+    "episodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/episode"
+      },
+      "minItems": 0
+    },
+    "methodContext": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
@@ -328,13 +335,6 @@
         "unknowns",
         "reviewStatus"
       ]
-    },
-    "episodes": {
-      "type": "array",
-      "items": {
-        "$ref": "#/$defs/episode"
-      },
-      "minItems": 0
     }
   },
   "required": [
@@ -345,7 +345,7 @@
     "version",
     "catalog",
     "method",
-    "profile",
+    "methodContext",
     "episodes"
   ],
   "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -391,7 +391,7 @@
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "agentRef": {
+        "employeeRef": {
           "$ref": "#/$defs/pin"
         },
         "goalRef": {
@@ -413,21 +413,26 @@
           },
           "minItems": 1
         },
-        "interactionRef": {
-          "$ref": "#/$defs/pin"
-        },
         "metaSkillRef": {
           "$ref": "#/$defs/pin"
+        },
+        "interactionRefs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/pin"
+          }
         }
       },
       "required": [
-        "agentRef",
+        "employeeRef",
         "goalRef",
         "environmentRef",
         "workRef",
         "styleRef",
         "policyRefs",
-        "interactionRef",
+        "interactionRefs",
         "metaSkillRef"
       ]
     },
@@ -687,63 +692,6 @@
         }
       ]
     },
-    "humanRequest": {
-      "type": "object",
-      "additionalProperties": false,
-      "properties": {
-        "type": {
-          "enum": [
-            "information",
-            "expert-assessment",
-            "priorities",
-            "interest-reconciliation",
-            "resources",
-            "authorization"
-          ]
-        },
-        "recipientRef": {
-          "$ref": "#/$defs/pin"
-        },
-        "question": {
-          "type": "string",
-          "minLength": 1
-        },
-        "options": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "minLength": 1
-          },
-          "minItems": 1
-        },
-        "recommendation": {
-          "type": "string",
-          "minLength": 1
-        },
-        "consequences": {
-          "type": "string",
-          "minLength": 1
-        },
-        "deadline": {
-          "type": "string",
-          "format": "date-time"
-        },
-        "whileWaiting": {
-          "type": "string",
-          "minLength": 1
-        }
-      },
-      "required": [
-        "type",
-        "recipientRef",
-        "question",
-        "options",
-        "recommendation",
-        "consequences",
-        "deadline",
-        "whileWaiting"
-      ]
-    },
     "authorization": {
       "type": "object",
       "additionalProperties": false,
@@ -769,6 +717,10 @@
         "recordedAt": {
           "type": "string",
           "format": "date-time"
+        },
+        "requestId": {
+          "type": "string",
+          "minLength": 1
         }
       },
       "required": [
@@ -984,10 +936,6 @@
           "type": "string",
           "minLength": 1
         },
-        "profileVersion": {
-          "type": "string",
-          "minLength": 1
-        },
         "responsibleActorRef": {
           "$ref": "#/$defs/pin"
         },
@@ -1091,14 +1039,21 @@
         "authorization": {
           "$ref": "#/$defs/authorization"
         },
-        "humanRequest": {
-          "$ref": "#/$defs/humanRequest"
-        },
         "execution": {
           "$ref": "#/$defs/execution"
         },
         "review": {
           "$ref": "#/$defs/review"
+        },
+        "methodContextVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "requests": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/request"
+          }
         }
       },
       "required": [
@@ -1108,7 +1063,7 @@
         "previousEpisodeId",
         "decidedAt",
         "methodVersion",
-        "profileVersion",
+        "methodContextVersion",
         "responsibleActorRef",
         "inputs",
         "applicability",
@@ -1119,7 +1074,158 @@
         "forecast",
         "authorization",
         "execution",
-        "review"
+        "review",
+        "requests"
+      ]
+    },
+    "request": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "information",
+            "expert-assessment",
+            "priorities",
+            "interest-reconciliation",
+            "resources",
+            "authorization"
+          ]
+        },
+        "recipientRef": {
+          "$ref": "#/$defs/pin"
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "recommendation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "consequences": {
+          "type": "string",
+          "minLength": 1
+        },
+        "deadline": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "whileWaiting": {
+          "type": "string",
+          "minLength": 1
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "interactionRef": {
+          "$ref": "#/$defs/pin"
+        },
+        "policyRefs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/pin"
+          }
+        },
+        "disclosureRefs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/pin"
+          }
+        },
+        "admission": {
+          "enum": [
+            "declared-permitted",
+            "blocked",
+            "unresolved"
+          ]
+        },
+        "routingSpaceRef": {
+          "$ref": "#/$defs/pin"
+        },
+        "candidateIds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "initiatingRequest": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "authorityRef",
+            "contractRef",
+            "intent",
+            "source",
+            "recordedAt"
+          ],
+          "properties": {
+            "authorityRef": {
+              "$ref": "#/$defs/pin"
+            },
+            "contractRef": {
+              "$ref": "#/$defs/pin"
+            },
+            "intent": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "recordedAt": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        }
+      },
+      "required": [
+        "type",
+        "recipientRef",
+        "question",
+        "options",
+        "recommendation",
+        "consequences",
+        "deadline",
+        "whileWaiting",
+        "id",
+        "interactionRef",
+        "policyRefs",
+        "disclosureRefs",
+        "admission"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "authorization"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "candidateIds"
+            ]
+          }
+        }
       ]
     }
   },

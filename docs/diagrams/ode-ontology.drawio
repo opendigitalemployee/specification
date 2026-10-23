@@ -1,0 +1,940 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" agent="ODE architecture review" version="26.0.0" compressed="false">
+  <diagram id="hierarchy" name="1 · ODE 0.4 / Иерархии">
+    <mxGraphModel dx="1440" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1940" pageHeight="1940" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="h-title" value="ODE — от контекста к работе / From context to work" vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#344459;fontSize=32;">
+          <mxGeometry as="geometry" x="50" y="25" width="1840" height="55" />
+        </mxCell>
+        <mxCell id="h-subtitle" value="ODE 0.4: пространство и среда слева, идентичность и применение агента справа, совместная работа в центре.&lt;br&gt;HomeSpace = Agent.homeSpaceRef → Space. Членство и интересы не предоставляют полномочий." vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#344459;fontSize=19;">
+          <mxGeometry as="geometry" x="50" y="85" width="1820" height="70" />
+        </mxCell>
+        <object id="context-lane" label="&lt;b style=&quot;font-size:27px&quot;&gt;Space context&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Кто отвечает → где работаем → какие ресурсы&lt;/span&gt;" tooltip="Группа чтения. Вложенность карточек не означает физическое хранение или автоматическое наследование полномочий." semanticGroup="context">
+          <mxCell vertex="1" parent="1" style="swimlane;html=1;horizontal=1;startSize=100;rounded=1;arcSize=8;collapsible=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=20;fillColor=#f3effb;swimlaneFillColor=#ffffff;strokeColor=#9275b4;strokeWidth=1.8;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="50" y="190" width="520" height="1400">
+              <mxRectangle as="alternateBounds" x="50" y="190" width="520" height="100" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="work-lane" label="&lt;b style=&quot;font-size:27px&quot;&gt;Shared work&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Кто участвует → ради чего → что поручено&lt;/span&gt;" tooltip="Shared work — Кто участвует → ради чего → что поручено" semanticGroup="work">
+          <mxCell vertex="1" parent="1" style="swimlane;html=1;horizontal=1;startSize=100;rounded=1;arcSize=8;collapsible=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=20;fillColor=#fff3e8;swimlaneFillColor=#ffffff;strokeColor=#c68a55;strokeWidth=1.8;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="710" y="190" width="520" height="1400">
+              <mxRectangle as="alternateBounds" x="710" y="190" width="520" height="100" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="agent-lane" label="&lt;b style=&quot;font-size:27px&quot;&gt;Agent&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Кто это → что умеет → как применяется&lt;/span&gt;" tooltip="Agent — Кто это → что умеет → как применяется" semanticGroup="agent">
+          <mxCell vertex="1" parent="1" style="swimlane;html=1;horizontal=1;startSize=100;rounded=1;arcSize=8;collapsible=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=20;fillColor=#eaf1fb;swimlaneFillColor=#ffffff;strokeColor=#6c8ebf;strokeWidth=1.8;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1370" y="190" width="520" height="1400">
+              <mxRectangle as="alternateBounds" x="1370" y="190" width="520" height="100" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="h-owner" label="&lt;b style=&quot;font-size:25px&quot;&gt;Party / Organization&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Ответственная за Space сторона&lt;/span&gt;" tooltip="ODE 0.4. См. spec/CONTEXT.md. Запись не выдаёт доступа или полномочий." semanticGroup="people" definitionStatus="current">
+          <mxCell vertex="1" parent="context-lane" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#e4efff;strokeColor=#5275aa;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="40" y="130" width="440" height="110" />
+          </mxCell>
+        </object>
+        <object id="h-space" label="&lt;b style=&quot;font-size:27px&quot;&gt;Space&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Пространство общей деятельности&lt;/span&gt;" tooltip="ODE 0.4. См. spec/CONTEXT.md. Запись не выдаёт доступа или полномочий." semanticGroup="context" definitionStatus="current">
+          <mxCell vertex="1" parent="context-lane" style="swimlane;html=1;horizontal=1;startSize=90;rounded=1;arcSize=8;collapsible=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=20;fillColor=#f3effb;swimlaneFillColor=#ffffff;strokeColor=#9275b4;strokeWidth=1.8;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="60" y="350" width="400" height="190">
+              <mxRectangle as="alternateBounds" x="60" y="350" width="400" height="90" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="h-membership" label="&lt;b style=&quot;font-size:20px&quot;&gt;Membership&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Состав участников · запись в Space&lt;/span&gt;" tooltip="ODE 0.4. См. spec/CONTEXT.md. Запись не выдаёт доступа или полномочий." semanticGroup="context" definitionStatus="current">
+          <mxCell vertex="1" parent="h-space" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#f3effb;strokeColor=#9275b4;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="20" y="105" width="360" height="65" />
+          </mxCell>
+        </object>
+        <object id="h-environment" label="&lt;b style=&quot;font-size:27px&quot;&gt;Environment&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Связанная рабочая среда&lt;/span&gt;" tooltip="Space использует Environment. Среда может иметь другого контролёра и обслуживать несколько пространств." semanticGroup="environment">
+          <mxCell vertex="1" parent="context-lane" style="swimlane;html=1;horizontal=1;startSize=90;rounded=1;arcSize=8;collapsible=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=20;fillColor=#e2f3e9;swimlaneFillColor=#ffffff;strokeColor=#589c77;strokeWidth=1.8;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="40" y="660" width="440" height="480">
+              <mxRectangle as="alternateBounds" x="40" y="660" width="440" height="90" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="h-controller" label="&lt;b style=&quot;font-size:24px&quot;&gt;Party&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Контролёр этой среды&lt;/span&gt;" tooltip="Environment.controllerRef задаётся отдельно от владельца Space. Эти стороны могут совпадать или различаться." semanticGroup="people" definitionStatus="current">
+          <mxCell vertex="1" parent="h-environment" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#e4efff;strokeColor=#5275aa;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="30" y="115" width="380" height="80" />
+          </mxCell>
+        </object>
+        <object id="h-world" label="&lt;b style=&quot;font-size:22px&quot;&gt;WorldModel&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Знания и данные&lt;/span&gt;" tooltip="WorldModel — Знания и данные" semanticGroup="environment" definitionStatus="current">
+          <mxCell vertex="1" parent="h-environment" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#e2f3e9;strokeColor=#589c77;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="25" y="235" width="185" height="85" />
+          </mxCell>
+        </object>
+        <object id="h-storage" label="&lt;b style=&quot;font-size:22px&quot;&gt;Storage&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Хранилища&lt;/span&gt;" tooltip="Storage — Хранилища" semanticGroup="environment" definitionStatus="current">
+          <mxCell vertex="1" parent="h-environment" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#e2f3e9;strokeColor=#589c77;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="230" y="235" width="185" height="85" />
+          </mxCell>
+        </object>
+        <object id="h-connection" label="&lt;b style=&quot;font-size:22px&quot;&gt;Connection&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Подключения&lt;/span&gt;" tooltip="Connection — Подключения" semanticGroup="environment" definitionStatus="current">
+          <mxCell vertex="1" parent="h-environment" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#e2f3e9;strokeColor=#589c77;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="25" y="345" width="185" height="85" />
+          </mxCell>
+        </object>
+        <object id="h-tool" label="&lt;b style=&quot;font-size:22px&quot;&gt;ToolBinding&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Доступ к инструментам&lt;/span&gt;" tooltip="ToolBinding — Доступ к инструментам" semanticGroup="environment" definitionStatus="current">
+          <mxCell vertex="1" parent="h-environment" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#e2f3e9;strokeColor=#589c77;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="230" y="345" width="185" height="85" />
+          </mxCell>
+        </object>
+        <object id="h-private" label="&lt;b style=&quot;font-size:25px&quot;&gt;Stakeholder review&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Область проверки и открытые вопросы&lt;/span&gt;" tooltip="Space.stakeholderReview: статус, область и ограничения проверки." semanticGroup="context" definitionStatus="current">
+          <mxCell vertex="1" parent="context-lane" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#f3effb;strokeColor=#9275b4;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="40" y="1230" width="440" height="110" />
+          </mxCell>
+        </object>
+        <mxCell id="owns" edge="1" parent="context-lane" source="h-owner" target="h-space" value="responsiblePartyRef · отвечает" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#9275b4;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uses-env" edge="1" parent="context-lane" source="h-space" target="h-environment" value="использует среду" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#589c77;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <object id="h-identity" label="&lt;b style=&quot;font-size:27px&quot;&gt;Agent&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Постоянный агент&lt;/span&gt;" tooltip="Agent.homeSpaceRef выбирает основной HomeSpace; DigitalEmployee.agentRef выбирает постоянного агента." semanticGroup="people" definitionStatus="current">
+          <mxCell vertex="1" parent="agent-lane" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#e4efff;strokeColor=#5275aa;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="40" y="130" width="440" height="110" />
+          </mxCell>
+        </object>
+        <object id="h-dna" label="&lt;b style=&quot;font-size:27px&quot;&gt;AgentDNA&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Профессиональная основа&lt;/span&gt;" tooltip="AgentDNA — Профессиональная основа" semanticGroup="dna">
+          <mxCell vertex="1" parent="agent-lane" style="swimlane;html=1;horizontal=1;startSize=100;rounded=1;arcSize=8;collapsible=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=20;fillColor=#e0f4f6;swimlaneFillColor=#ffffff;strokeColor=#4e929b;strokeWidth=1.8;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="40" y="350" width="440" height="290">
+              <mxRectangle as="alternateBounds" x="40" y="350" width="440" height="100" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="h-skill" label="&lt;b style=&quot;font-size:23px&quot;&gt;Skill&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Навыки и методы&lt;/span&gt;" tooltip="Skill — Навыки и методы" semanticGroup="dna" definitionStatus="current">
+          <mxCell vertex="1" parent="h-dna" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#e0f4f6;strokeColor=#4e929b;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="25" y="135" width="185" height="95" />
+          </mxCell>
+        </object>
+        <object id="h-style" label="&lt;b style=&quot;font-size:22px&quot;&gt;DecisionStyle&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Правила решений&lt;/span&gt;" tooltip="DecisionStyle — Правила решений" semanticGroup="dna" definitionStatus="current">
+          <mxCell vertex="1" parent="h-dna" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#e0f4f6;strokeColor=#4e929b;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="230" y="135" width="185" height="95" />
+          </mxCell>
+        </object>
+        <object id="h-employee" label="&lt;b style=&quot;font-size:27px&quot;&gt;DigitalEmployee&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Цифровой сотрудник в этом контексте&lt;/span&gt;" tooltip="ODE 0.4. См. spec/CONTEXT.md. Запись не выдаёт доступа или полномочий." semanticGroup="employee" definitionStatus="current">
+          <mxCell vertex="1" parent="agent-lane" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#163e70;strokeColor=#163e70;strokeWidth=1.6;fontColor=#ffffff;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="50" y="900" width="420" height="140" />
+          </mxCell>
+        </object>
+        <object id="h-runtime" label="&lt;b style=&quot;font-size:27px&quot;&gt;Execution&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Развёртывание и конкретный запуск&lt;/span&gt;" tooltip="Execution — Развёртывание и конкретный запуск" semanticGroup="agent">
+          <mxCell vertex="1" parent="agent-lane" style="swimlane;html=1;horizontal=1;startSize=90;rounded=1;arcSize=8;collapsible=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=20;fillColor=#eaf1fb;swimlaneFillColor=#ffffff;strokeColor=#6c8ebf;strokeWidth=1.8;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="40" y="1150" width="440" height="210">
+              <mxRectangle as="alternateBounds" x="40" y="1150" width="440" height="90" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="h-deployment" label="&lt;b style=&quot;font-size:23px&quot;&gt;Deployment&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Развёртывание&lt;/span&gt;" tooltip="Deployment — Развёртывание" semanticGroup="agent" definitionStatus="current">
+          <mxCell vertex="1" parent="h-runtime" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#eaf1fb;strokeColor=#6c8ebf;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="20" y="110" width="190" height="80" />
+          </mxCell>
+        </object>
+        <object id="h-run" label="&lt;b style=&quot;font-size:23px&quot;&gt;Run&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Выполнение&lt;/span&gt;" tooltip="Run — Выполнение" semanticGroup="agent" definitionStatus="current">
+          <mxCell vertex="1" parent="h-runtime" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#eaf1fb;strokeColor=#6c8ebf;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="230" y="110" width="190" height="80" />
+          </mxCell>
+        </object>
+        <mxCell id="identity-application" edge="1" parent="agent-lane" source="h-identity" target="h-employee" value="применяется как" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#6c8ebf;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="500" y="185" />
+              <mxPoint x="500" y="970" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dna-application" edge="1" parent="agent-lane" source="h-dna" target="h-employee" value="выбранная основа" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#4e929b;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="application-runtime" edge="1" parent="agent-lane" source="h-employee" target="h-runtime" value="развёртывается и выполняется" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#6c8ebf;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <object id="h-human" label="&lt;b style=&quot;font-size:25px&quot;&gt;Party: person&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Человек — участник работы&lt;/span&gt;" tooltip="ODE 0.4. См. spec/CONTEXT.md. Запись не выдаёт доступа или полномочий." semanticGroup="people" definitionStatus="current">
+          <mxCell vertex="1" parent="work-lane" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#e4efff;strokeColor=#5275aa;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="40" y="130" width="440" height="110" />
+          </mxCell>
+        </object>
+        <object id="h-goals" label="&lt;b style=&quot;font-size:27px&quot;&gt;GoalMap&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Цели и критерии успеха&lt;/span&gt;" tooltip="GoalMap — Цели и критерии успеха" semanticGroup="context" definitionStatus="current">
+          <mxCell vertex="1" parent="work-lane" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#f3effb;strokeColor=#9275b4;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="60" y="390" width="400" height="110" />
+          </mxCell>
+        </object>
+        <object id="h-project" label="&lt;b style=&quot;font-size:25px&quot;&gt;Stakeholder&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Затронутая сторона · запись в Space&lt;/span&gt;" tooltip="ODE 0.4. См. spec/CONTEXT.md. Запись не выдаёт доступа или полномочий." semanticGroup="work" definitionStatus="current">
+          <mxCell vertex="1" parent="work-lane" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#fff3e8;strokeColor=#c68a55;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="25" y="660" width="215" height="100" />
+          </mxCell>
+        </object>
+        <object id="h-workflow" label="&lt;b style=&quot;font-size:25px&quot;&gt;Concern&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Интерес, источник и рассмотрение&lt;/span&gt;" tooltip="ODE 0.4. См. spec/CONTEXT.md. Запись не выдаёт доступа или полномочий." semanticGroup="work" definitionStatus="current">
+          <mxCell vertex="1" parent="work-lane" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#fff3e8;strokeColor=#c68a55;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="280" y="660" width="215" height="100" />
+          </mxCell>
+        </object>
+        <object id="h-work" label="&lt;b style=&quot;font-size:27px&quot;&gt;Work&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Поручение, результат и приёмка&lt;/span&gt;" tooltip="Work — Поручение, результат и приёмка" semanticGroup="work" definitionStatus="current">
+          <mxCell vertex="1" parent="work-lane" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#fff3e8;strokeColor=#c68a55;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="50" y="900" width="420" height="140" />
+          </mxCell>
+        </object>
+        <object id="h-policy" label="&lt;b style=&quot;font-size:24px&quot;&gt;InteractionContract / Policy&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Договорённости и полномочия&lt;/span&gt;" tooltip="Условия взаимодействия и полномочия. Consent и личные сведения показаны на листе 2." semanticGroup="governance" definitionStatus="current">
+          <mxCell vertex="1" parent="work-lane" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#fff0cb;strokeColor=#b28c39;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="40" y="1150" width="440" height="140" />
+          </mxCell>
+        </object>
+        <mxCell id="human-work" edge="1" parent="work-lane" source="h-human" target="h-work" value="участвует" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#5275aa;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.25;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="10" y="185" />
+              <mxPoint x="10" y="935" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="goals-work" edge="1" parent="work-lane" source="h-goals" target="h-work" value="критерии результата" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#9275b4;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" x="-0.55">
+            <Array as="points">
+              <mxPoint x="260" y="550" />
+              <mxPoint x="260" y="850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="policy-work" edge="1" parent="work-lane" source="h-policy" target="h-work" value="условия" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#b28c39;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;entryX=0.5;entryY=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="space-goals" edge="1" parent="1" source="h-space" target="h-goals" value="цели контекста" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#9275b4;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="employee-work" edge="1" parent="1" source="h-employee" target="h-work" value="выполняет" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#c68a55;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="employee-env" edge="1" parent="1" source="h-employee" target="h-environment" value="работает в среде" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#589c77;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=0.85;exitY=1;entryX=1;entryY=0.95;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1777" y="1310" />
+              <mxPoint x="610" y="1310" />
+              <mxPoint x="610" y="1306" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <object id="assurance-lane" label="&lt;b style=&quot;font-size:27px&quot;&gt;Assurance &amp;amp; evolution&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Общий результат работы: проверить → принять решение → изменить&lt;/span&gt;" tooltip="Assurance &amp; evolution — Общий результат работы: проверить → принять решение → изменить" semanticGroup="assurance">
+          <mxCell vertex="1" parent="1" style="swimlane;html=1;horizontal=1;startSize=75;rounded=1;arcSize=8;collapsible=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=20;fillColor=#f3e9e1;swimlaneFillColor=#ffffff;strokeColor=#a38168;strokeWidth=1.8;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="250" y="1680" width="1440" height="170">
+              <mxRectangle as="alternateBounds" x="250" y="1680" width="1440" height="75" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="h-check" label="&lt;b style=&quot;font-size:23px&quot;&gt;Check / Evidence&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Проверка и свидетельства&lt;/span&gt;" tooltip="Check / Evidence — Проверка и свидетельства" semanticGroup="assurance" definitionStatus="current">
+          <mxCell vertex="1" parent="assurance-lane" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#f3e9e1;strokeColor=#a38168;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="35" y="90" width="590" height="65" />
+          </mxCell>
+        </object>
+        <object id="h-change" label="&lt;b style=&quot;font-size:23px&quot;&gt;Decision / ChangeSet&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Решение и изменение&lt;/span&gt;" tooltip="Decision / ChangeSet — Решение и изменение" semanticGroup="assurance" definitionStatus="current">
+          <mxCell vertex="1" parent="assurance-lane" style="rounded=1;arcSize=10;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacing=20;fillColor=#f3e9e1;strokeColor=#a38168;strokeWidth=1.6;fontColor=#243248;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="815" y="90" width="590" height="65" />
+          </mxCell>
+        </object>
+        <mxCell id="evidence-change" edge="1" parent="assurance-lane" source="h-check" target="h-change" value="основания" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#a38168;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="work-acceptance" edge="1" parent="1" source="h-work" target="h-check" value="приёмка" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#a38168;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=0;exitY=0.8;entryX=0.3;entryY=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="680" y="1202" />
+              <mxPoint x="680" y="1625" />
+              <mxPoint x="462" y="1625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="run-evidence" edge="1" parent="1" source="h-run" target="h-check" value="результаты выполнения" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=20;html=1;endArrow=block;endFill=1;strokeColor=#a38168;strokeWidth=2;fontSize=16;fontColor=#3c4d62;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.8;entryY=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1735" y="1635" />
+              <mxPoint x="757" y="1635" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h-legend" value="Группы показывают смысл, а не наследование прав. Agent — постоянный агент; DigitalEmployee — рабочая конфигурация.&lt;br&gt;Identity и Assignment раскрыты на листе 5. Project и Workflow остаются исследованием на листах 2–3." vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontColor=#344459;fontSize=17;">
+          <mxGeometry as="geometry" x="50" y="1870" width="1840" height="70" />
+        </mxCell>
+        <object id="h-address" label="&lt;b style=&quot;font-size:25px&quot;&gt;Identity&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Представление и адреса на каналах&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="agent-lane" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dceef4;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="40" y="710" width="440" height="115" />
+          </mxCell>
+        </object>
+        <object id="h-assignment" label="&lt;b style=&quot;font-size:25px&quot;&gt;Role · Assignment&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Ответственность и её держатель&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="context-lane" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f9e8c7;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="40" y="550" width="440" height="85" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="target-ontology" name="2 · Полные связи / Full relationships · Research">
+    <mxGraphModel dx="1440" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2300" pageHeight="2670" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Исследование / Research · дополнительные предложения, не полный состав релиза 0.3" vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#233247;fontSize=32;fontFamily=Helvetica;">
+          <mxGeometry as="geometry" x="60" y="20" width="2140" height="55" />
+        </mxCell>
+        <mxCell id="scope" value="По исходной схеме / Based on the original map · 22.10.2026&lt;br&gt;DigitalEmployee — будущее имя типа; нормативные исходники 0.2 не изменены / Planned rename; current contracts unchanged." vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#233247;fontSize=18;fontFamily=Helvetica;">
+          <mxGeometry as="geometry" x="60" y="80" width="2140" height="80" />
+        </mxCell>
+        <mxCell id="participants" value="Участники / Participants" vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#233247;fontSize=23;fontFamily=Helvetica;">
+          <mxGeometry as="geometry" x="60" y="175" width="2150" height="45" />
+        </mxCell>
+        <object id="party" label="&lt;b style=&quot;font-size:28px&quot;&gt;Party / Organization&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Семья, команда или организация&lt;/span&gt;" tooltip="Семья · команда · организация / Family · team · organization. Party / Organization. Есть в 0.2 / Current" odeKinds="Party Organization" semanticGroup="people" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#e4efff;strokeColor=#5275aa;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="60" y="240" width="480" height="150" />
+          </mxCell>
+        </object>
+        <object id="identity" label="&lt;b style=&quot;font-size:28px&quot;&gt;Agent&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Постоянный агент&lt;/span&gt;" tooltip="Постоянный агент / Persistent agent. Agent. Проект контракта / Draft contract" odeKinds="" semanticGroup="people" definitionStatus="design">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#e4efff;strokeColor=#5275aa;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;dashed=1;dashPattern=6 4;">
+            <mxGeometry as="geometry" x="870" y="240" width="480" height="150" />
+          </mxCell>
+        </object>
+        <object id="human" label="&lt;b style=&quot;font-size:28px&quot;&gt;Party: person&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Человек&lt;/span&gt;" tooltip="Человек / Person. Party: person · Person — проект / proposed. Есть в 0.2 / Current" odeKinds="Party" semanticGroup="people" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#e4efff;strokeColor=#5275aa;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1680" y="240" width="480" height="150" />
+          </mxCell>
+        </object>
+        <object id="membership" label="&lt;b style=&quot;font-size:28px&quot;&gt;Membership &amp;amp; assignment&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Участие, роль и связь с домом&lt;/span&gt;" tooltip="Участие и назначение / Membership &amp; assignment. Role · связь дома / home relationship. Предложение / Proposed" odeKinds="Role" semanticGroup="context" definitionStatus="proposed">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#eee7fa;strokeColor=#8c71b1;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;dashed=1;dashPattern=6 4;">
+            <mxGeometry as="geometry" x="660" y="535" width="540" height="150" />
+          </mxCell>
+        </object>
+        <object id="personal" label="&lt;b style=&quot;font-size:28px&quot;&gt;Personal context&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Профиль, состояние и история человека&lt;/span&gt;" tooltip="Личный контур человека / Personal context. Профиль · состояние · история / Profile · state · history. Проект контракта / Draft contract" odeKinds="" semanticGroup="private" definitionStatus="design">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#fce7f0;strokeColor=#b6678a;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;dashed=1;dashPattern=6 4;">
+            <mxGeometry as="geometry" x="1680" y="535" width="480" height="150" />
+          </mxCell>
+        </object>
+        <object id="space" label="&lt;b style=&quot;font-size:28px&quot;&gt;Space&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Пространство общей деятельности&lt;/span&gt;" tooltip="Space — Пространство общей деятельности" odeKinds="" semanticGroup="context" definitionStatus="proposed">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#eee7fa;strokeColor=#8c71b1;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;dashed=1;dashPattern=6 4;">
+            <mxGeometry as="geometry" x="60" y="830" width="480" height="150" />
+          </mxCell>
+        </object>
+        <object id="dna" label="&lt;b style=&quot;font-size:28px&quot;&gt;AgentDNA&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Профессиональная основа&lt;/span&gt;" tooltip="Профессиональная основа / Professional foundation. AgentDNA · Skill · DecisionStyle. Есть в 0.2 / Current" odeKinds="AgentDNA Skill DecisionStyle" semanticGroup="foundation" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#def3f6;strokeColor=#4e929b;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="660" y="830" width="540" height="150" />
+          </mxCell>
+        </object>
+        <object id="agreements" label="&lt;b style=&quot;font-size:22px&quot;&gt;InteractionContract / Policy / Consent&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Договорённости и полномочия&lt;/span&gt;" tooltip="Договорённости и полномочия / Agreements &amp; authority. InteractionContract · Policy · Consent*. Существующее + проект / Current + proposed" odeKinds="InteractionContract Policy" semanticGroup="governance" definitionStatus="mixed">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#fff0cb;strokeColor=#b28c39;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1680" y="830" width="480" height="150" />
+          </mxCell>
+        </object>
+        <object id="goals" label="&lt;b style=&quot;font-size:28px&quot;&gt;GoalMap&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Цели и критерии успеха&lt;/span&gt;" tooltip="Цели и критерии успеха / Goals &amp; success criteria. GoalMap. Есть в 0.2 / Current" odeKinds="GoalMap" semanticGroup="context" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#eee7fa;strokeColor=#8c71b1;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="60" y="1125" width="480" height="150" />
+          </mxCell>
+        </object>
+        <object id="employee" label="&lt;b style=&quot;font-size:28px&quot;&gt;DigitalEmployee&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Цифровой сотрудник&lt;/span&gt;" tooltip="Цифровой сотрудник / Digital employee. DigitalEmployee. Целевое имя / Planned rename" odeKinds="DigitalEmployee" semanticGroup="employee" definitionStatus="rename">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#163e70;strokeColor=#163e70;strokeWidth=1.6;fontColor=#ffffff;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1020" y="1125" width="540" height="150" />
+          </mxCell>
+        </object>
+        <object id="human-worker" label="&lt;b style=&quot;font-size:28px&quot;&gt;Human employee&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Человек в рабочей роли&lt;/span&gt;" tooltip="Человеческий сотрудник / Human employee. Человек в рабочей роли / Person in a work role. Предложение / Proposed" odeKinds="" semanticGroup="people" definitionStatus="proposed">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#e4efff;strokeColor=#5275aa;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;dashed=1;dashPattern=6 4;">
+            <mxGeometry as="geometry" x="1680" y="1125" width="480" height="150" />
+          </mxCell>
+        </object>
+        <object id="project" label="&lt;b style=&quot;font-size:28px&quot;&gt;Project&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Проект с определённым результатом&lt;/span&gt;" tooltip="Проект / Project. Временный контекст результата / Temporary outcome context. Предложение / Proposed" odeKinds="" semanticGroup="work" definitionStatus="proposed">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#ffead9;strokeColor=#c68a55;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;dashed=1;dashPattern=6 4;">
+            <mxGeometry as="geometry" x="60" y="1420" width="480" height="150" />
+          </mxCell>
+        </object>
+        <object id="workflow" label="&lt;b style=&quot;font-size:28px&quot;&gt;Workflow / WorkflowBinding&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Процесс и порядок работы&lt;/span&gt;" tooltip="Процесс и порядок работы / Process &amp; workflow. Workflow · WorkflowBinding. Проект контракта / Draft contract" odeKinds="" semanticGroup="work" definitionStatus="design">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#ffead9;strokeColor=#c68a55;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;dashed=1;dashPattern=6 4;">
+            <mxGeometry as="geometry" x="660" y="1420" width="540" height="150" />
+          </mxCell>
+        </object>
+        <object id="work" label="&lt;b style=&quot;font-size:28px&quot;&gt;Work&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Работа и поручение&lt;/span&gt;" tooltip="Работа и поручение / Work &amp; assignment. Work · результат и приёмка / outcome &amp; acceptance. Есть в 0.2 / Current" odeKinds="Work" semanticGroup="work" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#ffead9;strokeColor=#c68a55;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1320" y="1420" width="540" height="150" />
+          </mxCell>
+        </object>
+        <object id="environment" label="&lt;b style=&quot;font-size:28px&quot;&gt;Environment&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Рабочая среда&lt;/span&gt;" tooltip="Рабочая среда / Working environment. Environment. Есть в 0.2 / Current" odeKinds="Environment" semanticGroup="environment" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#def3e7;strokeColor=#589c77;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="60" y="1740" width="480" height="150" />
+          </mxCell>
+        </object>
+        <object id="execution" label="&lt;b style=&quot;font-size:28px&quot;&gt;Deployment / Run&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Развёртывание и выполнение&lt;/span&gt;" tooltip="Исполнение / Execution. Deployment · Run. Есть в 0.2 / Current" odeKinds="Deployment Run" semanticGroup="execution" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#e7edf5;strokeColor=#70859f;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1320" y="1740" width="540" height="150" />
+          </mxCell>
+        </object>
+        <object id="knowledge" label="&lt;b style=&quot;font-size:28px&quot;&gt;WorldModel&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Знания и данные&lt;/span&gt;" tooltip="Знания и данные / Knowledge &amp; data. WorldModel · sources · facts · snapshots. Есть в 0.2 / Current" odeKinds="WorldModel EntityType EntityRecord MasterData Fact Source SourceReceipt Transformation DataProduct DataSnapshot CatalogIndex" semanticGroup="environment" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#def3e7;strokeColor=#589c77;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="60" y="2045" width="480" height="150" />
+          </mxCell>
+        </object>
+        <object id="tools" label="&lt;b style=&quot;font-size:22px&quot;&gt;ToolDefinition / Storage / Connection&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Инструменты, хранилища и каналы&lt;/span&gt;" tooltip="Инструменты, хранилища и каналы / Tools, storage &amp; channels. ToolDefinition · bindings · Storage · Connection. Есть в 0.2 / Current" odeKinds="ToolDefinition ToolBinding ActivationBinding Storage Connection" semanticGroup="environment" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#def3e7;strokeColor=#589c77;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="660" y="2045" width="540" height="170" />
+          </mxCell>
+        </object>
+        <object id="verification" label="&lt;b style=&quot;font-size:28px&quot;&gt;Check / Evidence&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Проверка и свидетельства&lt;/span&gt;" tooltip="Проверка и свидетельства / Verification &amp; evidence. Check · Evidence. Есть в 0.2 / Current" odeKinds="Check Evidence" semanticGroup="assurance" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#f2e5dc;strokeColor=#a38168;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1320" y="2045" width="540" height="150" />
+          </mxCell>
+        </object>
+        <object id="changes" label="&lt;b style=&quot;font-size:28px&quot;&gt;Decision / ChangeSet&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Решения и изменения&lt;/span&gt;" tooltip="Решения и изменения / Decisions &amp; changes. Decision · ChangeSet. Есть в 0.2 / Current" odeKinds="Decision ChangeSet" semanticGroup="assurance" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#f2e5dc;strokeColor=#a38168;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1320" y="2350" width="540" height="150" />
+          </mxCell>
+        </object>
+        <mxCell id="p-member" value="участвует&lt;br&gt;participates" edge="1" parent="1" source="party" target="membership" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#5275aa;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.8;exitY=1;entryX=0.15;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1">
+            <Array as="points">
+              <mxPoint x="444" y="465" />
+              <mxPoint x="741" y="465" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a-member" value="участвует&lt;br&gt;participates" edge="1" parent="1" source="identity" target="membership" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#5275aa;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1" />
+        </mxCell>
+        <mxCell id="h-member" value="участвует&lt;br&gt;participates" edge="1" parent="1" source="human" target="membership" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#5275aa;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" x="0.0" relative="1">
+            <Array as="points">
+              <mxPoint x="1515" y="315" />
+              <mxPoint x="1515" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-space" value="в контексте&lt;br&gt;in context" edge="1" parent="1" source="membership" target="space" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#8c71b1;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.2;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1">
+            <Array as="points">
+              <mxPoint x="768" y="755" />
+              <mxPoint x="300" y="755" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p-owner" value="владеет / поддерживает&lt;br&gt;owns / supports" edge="1" parent="1" source="party" target="space" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#8c71b1;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.3;">
+          <mxGeometry as="geometry" x="0.3" relative="1">
+            <Array as="points">
+              <mxPoint x="25" y="315" />
+              <mxPoint x="25" y="875" />
+            </Array>
+            <mxPoint as="offset" x="105" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h-owner" value="владеет / поддерживает&lt;br&gt;owns / supports" edge="1" parent="1" source="human" target="space" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#8c71b1;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.9;exitY=0;entryX=0;entryY=0.7;">
+          <mxGeometry as="geometry" x="0.0" relative="1">
+            <Array as="points">
+              <mxPoint x="2112" y="215" />
+              <mxPoint x="10" y="215" />
+              <mxPoint x="10" y="935" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h-private" value="личные сведения и согласия&lt;br&gt;personal information &amp;amp; consent" edge="1" parent="1" source="human" target="personal" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#b6678a;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1" />
+        </mxCell>
+        <mxCell id="private-terms" value="разрешённые сведения&lt;br&gt;permitted information" edge="1" parent="1" source="personal" target="agreements" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#b6678a;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1" />
+        </mxCell>
+        <mxCell id="p-terms" value="поручает и согласует&lt;br&gt;commissions &amp;amp; agrees" edge="1" parent="1" source="party" target="agreements" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#b28c39;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.4;exitY=1;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" x="0.55" relative="1">
+            <Array as="points">
+              <mxPoint x="252" y="430" />
+              <mxPoint x="580" y="430" />
+              <mxPoint x="580" y="780" />
+              <mxPoint x="1620" y="780" />
+              <mxPoint x="1620" y="905" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h-terms" value="поручает и согласует&lt;br&gt;commissions &amp;amp; agrees" edge="1" parent="1" source="human" target="agreements" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#b28c39;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" x="0.0" relative="1">
+            <Array as="points">
+              <mxPoint x="2220" y="315" />
+              <mxPoint x="2220" y="905" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="identity-config" value="применение агента&lt;br&gt;agent application" edge="1" parent="1" source="identity" target="employee" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#5275aa;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.9;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" x="0.15" relative="1">
+            <Array as="points">
+              <mxPoint x="1302" y="430" />
+              <mxPoint x="1450" y="430" />
+              <mxPoint x="1450" y="1060" />
+              <mxPoint x="1290" y="1060" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dna-employee" value="выбранная основа&lt;br&gt;selected foundation" edge="1" parent="1" source="dna" target="employee" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#4e929b;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.25;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1">
+            <Array as="points">
+              <mxPoint x="930" y="1060" />
+              <mxPoint x="1155" y="1060" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="terms-employee" value="условия работы&lt;br&gt;working conditions" edge="1" parent="1" source="agreements" target="employee" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#b28c39;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.25;exitY=1;entryX=0.8;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1">
+            <Array as="points">
+              <mxPoint x="1800" y="1040" />
+              <mxPoint x="1452" y="1040" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="human-role" value="рабочая роль&lt;br&gt;work role" edge="1" parent="1" source="human" target="human-worker" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#5275aa;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=1;exitY=0.8;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" x="0.65" relative="1">
+            <Array as="points">
+              <mxPoint x="2260" y="360" />
+              <mxPoint x="2260" y="1200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="space-goals" value="цели контекста&lt;br&gt;context goals" edge="1" parent="1" source="space" target="goals" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#8c71b1;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1" />
+        </mxCell>
+        <mxCell id="space-env" value="обслуживающая среда&lt;br&gt;supporting environment" edge="1" parent="1" source="space" target="environment" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#589c77;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0;exitY=0.8;entryX=0;entryY=0.4;">
+          <mxGeometry as="geometry" x="0.5" relative="1">
+            <Array as="points">
+              <mxPoint x="25" y="950" />
+              <mxPoint x="25" y="1800" />
+            </Array>
+            <mxPoint as="offset" x="105" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="space-project" value="контекст проекта&lt;br&gt;project context" edge="1" parent="1" source="space" target="project" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#8c71b1;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=1;exitY=0.7;entryX=1;entryY=0.3;">
+          <mxGeometry as="geometry" x="0.6" relative="1">
+            <Array as="points">
+              <mxPoint x="605" y="935" />
+              <mxPoint x="605" y="1465" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="employee-goals" value="выбирает цели&lt;br&gt;selects goals" edge="1" parent="1" source="employee" target="goals" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#8c71b1;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" x="0.0" relative="1" />
+        </mxCell>
+        <mxCell id="employee-work" value="выполняет&lt;br&gt;performs" edge="1" parent="1" source="employee" target="work" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#c68a55;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.65;exitY=1;entryX=0.25;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1" />
+        </mxCell>
+        <mxCell id="human-work" value="выполняет / принимает&lt;br&gt;performs / accepts" edge="1" parent="1" source="human-worker" target="work" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#c68a55;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.65;exitY=1;entryX=0.8;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1">
+            <Array as="points">
+              <mxPoint x="1992" y="1340" />
+              <mxPoint x="1752" y="1340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="goals-work" value="предполагаемый вклад&lt;br&gt;intended contribution" edge="1" parent="1" source="goals" target="work" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#8c71b1;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.8;exitY=1;entryX=0;entryY=0.15;">
+          <mxGeometry as="geometry" x="0.2" relative="1">
+            <Array as="points">
+              <mxPoint x="444" y="1320" />
+              <mxPoint x="1260" y="1320" />
+              <mxPoint x="1260" y="1442" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="project-flow" value="может использовать&lt;br&gt;may use" edge="1" parent="1" source="project" target="workflow" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#c68a55;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=1;exitY=0.65;entryX=0;entryY=0.65;">
+          <mxGeometry as="geometry" x="0.0" relative="1" />
+        </mxCell>
+        <mxCell id="flow-work" value="координирует&lt;br&gt;coordinates" edge="1" parent="1" source="workflow" target="work" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#c68a55;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=1;exitY=0.65;entryX=0;entryY=0.65;">
+          <mxGeometry as="geometry" x="0.0" relative="1" />
+        </mxCell>
+        <mxCell id="project-work" value="объём работ&lt;br&gt;scope of work" edge="1" parent="1" source="project" target="work" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#c68a55;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.7;exitY=1;entryX=0.15;entryY=1;">
+          <mxGeometry as="geometry" x="0.0" relative="1">
+            <Array as="points">
+              <mxPoint x="396" y="1635" />
+              <mxPoint x="1401" y="1635" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="employee-env" value="работает в&lt;br&gt;works in" edge="1" parent="1" source="employee" target="environment" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#589c77;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.1;exitY=1;entryX=1;entryY=0.4;">
+          <mxGeometry as="geometry" x="0.55" relative="1">
+            <Array as="points">
+              <mxPoint x="1074" y="1365" />
+              <mxPoint x="1235" y="1365" />
+              <mxPoint x="1235" y="1800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="env-knowledge" value="подключает&lt;br&gt;connects" edge="1" parent="1" source="environment" target="knowledge" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#589c77;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1" />
+        </mxCell>
+        <mxCell id="env-tools" value="предоставляет ресурсы&lt;br&gt;provides resources" edge="1" parent="1" source="environment" target="tools" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#589c77;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.8;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1">
+            <Array as="points">
+              <mxPoint x="444" y="1970" />
+              <mxPoint x="930" y="1970" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="employee-exec" value="развёртывается&lt;br&gt;is deployed" edge="1" parent="1" source="employee" target="execution" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#70859f;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.9;exitY=1;entryX=1;entryY=0.3;">
+          <mxGeometry as="geometry" x="0.55" relative="1">
+            <Array as="points">
+              <mxPoint x="1506" y="1305" />
+              <mxPoint x="2190" y="1305" />
+              <mxPoint x="2190" y="1785" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="work-exec" value="исполняется&lt;br&gt;is executed" edge="1" parent="1" source="work" target="execution" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#70859f;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1" />
+        </mxCell>
+        <mxCell id="work-check" value="условия приёмки&lt;br&gt;acceptance conditions" edge="1" parent="1" source="work" target="verification" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#a38168;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=1;exitY=0.55;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" x="0.0" relative="1">
+            <Array as="points">
+              <mxPoint x="1980" y="1502" />
+              <mxPoint x="1980" y="2120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="exec-check" value="наблюдаемый результат&lt;br&gt;observed outcome" edge="1" parent="1" source="execution" target="verification" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#a38168;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1" />
+        </mxCell>
+        <mxCell id="check-changes" value="основания пересмотра&lt;br&gt;grounds for revision" edge="1" parent="1" source="verification" target="changes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=28;html=1;endArrow=block;endFill=1;strokeColor=#a38168;strokeWidth=1.8;fontSize=14;fontColor=#344459;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" x="0.0" relative="1" />
+        </mxCell>
+        <mxCell id="legend-heading" value="Цвет — смысловая группа / Color — semantic group" vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#233247;fontSize=22;fontFamily=Helvetica;">
+          <mxGeometry as="geometry" x="60" y="2315" width="1120" height="45" />
+        </mxCell>
+        <mxCell id="legend-people" value="Участники / Participants" vertex="1" parent="1" style="rounded=1;fillColor=#e4efff;strokeColor=#5275aa;fontColor=#263445;fontSize=16;">
+          <mxGeometry as="geometry" x="60" y="2370" width="530" height="42" />
+        </mxCell>
+        <mxCell id="legend-context" value="Контекст и цели / Context &amp; goals" vertex="1" parent="1" style="rounded=1;fillColor=#eee7fa;strokeColor=#8c71b1;fontColor=#263445;fontSize=16;">
+          <mxGeometry as="geometry" x="630" y="2370" width="530" height="42" />
+        </mxCell>
+        <mxCell id="legend-private" value="Личный контур / Personal context" vertex="1" parent="1" style="rounded=1;fillColor=#fce7f0;strokeColor=#b6678a;fontColor=#263445;fontSize=16;">
+          <mxGeometry as="geometry" x="60" y="2428" width="530" height="42" />
+        </mxCell>
+        <mxCell id="legend-governance" value="Полномочия / Authority" vertex="1" parent="1" style="rounded=1;fillColor=#fff0cb;strokeColor=#b28c39;fontColor=#263445;fontSize=16;">
+          <mxGeometry as="geometry" x="630" y="2428" width="530" height="42" />
+        </mxCell>
+        <mxCell id="legend-foundation" value="Компетенции / Capabilities" vertex="1" parent="1" style="rounded=1;fillColor=#def3f6;strokeColor=#4e929b;fontColor=#263445;fontSize=16;">
+          <mxGeometry as="geometry" x="60" y="2486" width="530" height="42" />
+        </mxCell>
+        <mxCell id="legend-work" value="Работа / Work" vertex="1" parent="1" style="rounded=1;fillColor=#ffead9;strokeColor=#c68a55;fontColor=#263445;fontSize=16;">
+          <mxGeometry as="geometry" x="630" y="2486" width="530" height="42" />
+        </mxCell>
+        <mxCell id="legend-environment" value="Среда и знания / Environment &amp; knowledge" vertex="1" parent="1" style="rounded=1;fillColor=#def3e7;strokeColor=#589c77;fontColor=#263445;fontSize=16;">
+          <mxGeometry as="geometry" x="60" y="2544" width="530" height="42" />
+        </mxCell>
+        <mxCell id="legend-execution" value="Исполнение / Execution" vertex="1" parent="1" style="rounded=1;fillColor=#e7edf5;strokeColor=#70859f;fontColor=#263445;fontSize=16;">
+          <mxGeometry as="geometry" x="630" y="2544" width="530" height="42" />
+        </mxCell>
+        <mxCell id="legend-employee" value="Цифровой сотрудник / Digital employee" vertex="1" parent="1" style="rounded=1;fillColor=#163e70;strokeColor=#163e70;fontColor=#ffffff;fontSize=16;">
+          <mxGeometry as="geometry" x="60" y="2602" width="530" height="42" />
+        </mxCell>
+        <mxCell id="legend-assurance" value="Проверка и развитие / Verification &amp; evolution" vertex="1" parent="1" style="rounded=1;fillColor=#f2e5dc;strokeColor=#a38168;fontColor=#263445;fontSize=16;">
+          <mxGeometry as="geometry" x="630" y="2602" width="530" height="42" />
+        </mxCell>
+        <mxCell id="legend-state" value="Пунктир — предлагаемый контракт / Dashed — proposed contract&lt;br&gt;* Consent — проект / proposed. DigitalEmployee — целевое имя текущего DigitalEmployee.&lt;br&gt;Членство не выдаёт доступ / Membership does not grant access." vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontColor=#233247;fontSize=16;fontFamily=Helvetica;">
+          <mxGeometry as="geometry" x="1320" y="2540" width="860" height="100" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="collaboration" name="3 · Совместная работа / Collaboration · Research">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1740" pageHeight="1370" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Исследование / Research · дополнительные предложения, не полный состав релиза 0.3" vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;fontColor=#21382e;fontSize=30;fontFamily=Helvetica;spacing=0;">
+          <mxGeometry as="geometry" x="50" y="30" width="1650" height="55" />
+        </mxCell>
+        <mxCell id="subtitle" value="Учебный сценарий / Illustrative scenario · Не исполняемый BPMN / Not executable BPMN" vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;fontColor=#21382e;fontSize=17;fontFamily=Helvetica;spacing=0;">
+          <mxGeometry as="geometry" x="50" y="92" width="1640" height="40" />
+        </mxCell>
+        <object id="space" label="&lt;b style=&quot;font-size:28px&quot;&gt;Space&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Пространство стандарта&lt;/span&gt;" tooltip="Участники · знания · правила" odeKinds="" definitionStatus="proposed" semanticGroup="context">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#eee7fa;strokeColor=#8c71b1;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;dashed=1;dashPattern=6 4;">
+            <mxGeometry as="geometry" x="50" y="170" width="360" height="140" />
+          </mxCell>
+        </object>
+        <object id="project" label="&lt;b style=&quot;font-size:28px&quot;&gt;Project&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Выпуск следующей версии&lt;/span&gt;" tooltip="Проект временный и направлен на определённый уникальный результат. Цель есть также у процесса, поэтому наличие цели не отличает проект само по себе." odeKinds="" definitionStatus="proposed" semanticGroup="work">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#ffead9;strokeColor=#c68a55;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;dashed=1;dashPattern=6 4;">
+            <mxGeometry as="geometry" x="550" y="170" width="520" height="140" />
+          </mxCell>
+        </object>
+        <object id="process" label="&lt;b style=&quot;font-size:28px&quot;&gt;Workflow&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Процесс изменения стандарта&lt;/span&gt;" tooltip="Один процесс можно применять в разных проектах и текущей деятельности. Каждый проход имеет собственные входы, участников и результат." odeKinds="" definitionStatus="design" semanticGroup="work">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#ffead9;strokeColor=#c68a55;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;dashed=1;dashPattern=6 4;">
+            <mxGeometry as="geometry" x="1210" y="170" width="470" height="140" />
+          </mxCell>
+        </object>
+        <mxCell id="scope" value="контекст / context" edge="1" parent="1" source="space" target="project" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=24;html=1;endArrow=block;endFill=1;strokeColor=#789386;strokeWidth=1.6;fontSize=15;fontColor=#3f5d4e;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="uses" value="использует / uses" edge="1" parent="1" source="project" target="process" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=24;html=1;endArrow=block;endFill=1;strokeColor=#789386;strokeWidth=1.6;fontSize=15;fontColor=#3f5d4e;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="lane-human" value="Человеческий сотрудник / Human employee — роль и полномочия / role &amp;amp; authority" vertex="1" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=0;fillColor=#f5f8f4;swimlaneFillColor=#fcfdfb;strokeColor=#d4e1d7;fontColor=#476353;fontSize=17;fontStyle=1;align=left;spacingLeft=15;">
+          <mxGeometry as="geometry" x="50" y="420" width="1630" height="210" />
+        </mxCell>
+        <mxCell id="lane-agent" value="Цифровой сотрудник / Digital employee — DigitalEmployee (целевое имя / planned name)" vertex="1" parent="1" style="swimlane;html=1;startSize=38;horizontal=1;rounded=0;fillColor=#f5f8f4;swimlaneFillColor=#fcfdfb;strokeColor=#d4e1d7;fontColor=#476353;fontSize=17;fontStyle=1;align=left;spacingLeft=15;">
+          <mxGeometry as="geometry" x="50" y="670" width="1630" height="210" />
+        </mxCell>
+        <object id="h1" label="&lt;b style=&quot;font-size:23px&quot;&gt;Define outcome&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Определить результат&lt;/span&gt;" tooltip="Цель и границы поручения" odeKinds="" definitionStatus="plain" semanticGroup="people">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#e4efff;strokeColor=#5275aa;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="80" y="480" width="280" height="110" />
+          </mxCell>
+        </object>
+        <object id="a2" label="&lt;b style=&quot;font-size:23px&quot;&gt;Prepare proposal&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Подготовить предложение&lt;/span&gt;" tooltip="Источники · варианты · ограничения" odeKinds="" definitionStatus="plain" semanticGroup="employee">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#163e70;strokeColor=#163e70;strokeWidth=1.6;fontColor=#ffffff;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="420" y="730" width="300" height="110" />
+          </mxCell>
+        </object>
+        <object id="h3" label="&lt;b style=&quot;font-size:23px&quot;&gt;Make decision&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Принять решение&lt;/span&gt;" tooltip="Согласовать или вернуть на уточнение" odeKinds="" definitionStatus="plain" semanticGroup="people">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#e4efff;strokeColor=#5275aa;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="760" y="480" width="340" height="110" />
+          </mxCell>
+        </object>
+        <object id="a4" label="&lt;b style=&quot;font-size:23px&quot;&gt;Prepare change&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Подготовить изменение&lt;/span&gt;" tooltip="Согласованный объём и материалы" odeKinds="" definitionStatus="plain" semanticGroup="employee">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#163e70;strokeColor=#163e70;strokeWidth=1.6;fontColor=#ffffff;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1170" y="730" width="340" height="110" />
+          </mxCell>
+        </object>
+        <object id="h5" label="&lt;b style=&quot;font-size:23px&quot;&gt;Accept outcome&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Принять результат&lt;/span&gt;" tooltip="Проверить основания и критерии" odeKinds="" definitionStatus="plain" semanticGroup="people">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#e4efff;strokeColor=#5275aa;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1350" y="480" width="290" height="110" />
+          </mxCell>
+        </object>
+        <mxCell id="handoff1" value="поручение / assignment" edge="1" parent="1" source="h1" target="a2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=24;html=1;endArrow=block;endFill=1;strokeColor=#789386;strokeWidth=1.6;fontSize=15;fontColor=#3f5d4e;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="385" y="535" />
+              <mxPoint x="385" y="785" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="handoff2" value="результат и основания / outcome &amp;amp; evidence" edge="1" parent="1" source="a2" target="h3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=24;html=1;endArrow=block;endFill=1;strokeColor=#789386;strokeWidth=1.6;fontSize=15;fontColor=#3f5d4e;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="740" y="785" />
+              <mxPoint x="740" y="535" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="handoff3" value="решение и границы / decision &amp;amp; bounds" edge="1" parent="1" source="h3" target="a4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=24;html=1;endArrow=block;endFill=1;strokeColor=#789386;strokeWidth=1.6;fontSize=15;fontColor=#3f5d4e;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1135" y="535" />
+              <mxPoint x="1135" y="785" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="handoff4" value="изменение и проверка / change &amp;amp; check" edge="1" parent="1" source="a4" target="h5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=24;html=1;endArrow=block;endFill=1;strokeColor=#789386;strokeWidth=1.6;fontSize=15;fontColor=#3f5d4e;labelBackgroundColor=#ffffff;exitX=0.9;exitY=0;entryX=0.5;entryY=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1476" y="650" />
+              <mxPoint x="1495" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bridge" value="Передача / Handoff: от кого → кому / from → to · результат / outcome · полномочия / authority · приёмка / acceptance" vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;fontColor=#21382e;fontSize=20;fontFamily=Helvetica;spacing=0;">
+          <mxGeometry as="geometry" x="65" y="925" width="1600" height="65" />
+        </mxCell>
+        <object id="contract" label="&lt;b style=&quot;font-size:28px&quot;&gt;Work&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Контракт результата&lt;/span&gt;" tooltip="Что поручено и как принимаем" odeKinds="Work" definitionStatus="current" semanticGroup="work">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#ffead9;strokeColor=#c68a55;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="70" y="1030" width="470" height="135" />
+          </mxCell>
+        </object>
+        <object id="flow" label="&lt;b style=&quot;font-size:28px&quot;&gt;Workflow&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Определение порядка работы&lt;/span&gt;" tooltip="Порядок, развилки и ожидания" odeKinds="" definitionStatus="design" semanticGroup="work">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#ffead9;strokeColor=#c68a55;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;dashed=1;dashPattern=6 4;">
+            <mxGeometry as="geometry" x="630" y="1030" width="470" height="135" />
+          </mxCell>
+        </object>
+        <object id="run" label="&lt;b style=&quot;font-size:28px&quot;&gt;Run&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Конкретное выполнение&lt;/span&gt;" tooltip="Входы, исполнители, результат, состояние" odeKinds="Run" definitionStatus="current" semanticGroup="execution">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#e7edf5;strokeColor=#70859f;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1190" y="1030" width="470" height="135" />
+          </mxCell>
+        </object>
+        <mxCell id="tail" value="Роли — пример / Roles are illustrative. Человек может исполнять; агент — проверять в пределах поручения. / Humans may execute; agents may review within their mandate." vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;fontColor=#21382e;fontSize=18;fontFamily=Helvetica;spacing=0;">
+          <mxGeometry as="geometry" x="65" y="1230" width="1590" height="80" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="catalog" name="4 · Соответствие типов / Type mapping">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1740" pageHeight="1440" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Текущий стандарт → целевая модель / Current → target model" vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;fontColor=#21382e;fontSize=30;fontFamily=Helvetica;spacing=0;">
+          <mxGeometry as="geometry" x="50" y="30" width="1650" height="50" />
+        </mxCell>
+        <mxCell id="subtitle" value="38 текущих видов / 38 current kinds · ODE 0.4.0-draft · Agent, Identity и Assignment" vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;fontColor=#21382e;fontSize=17;fontFamily=Helvetica;spacing=0;">
+          <mxGeometry as="geometry" x="50" y="90" width="1630" height="40" />
+        </mxCell>
+        <object id="g0" label="&lt;b style=&quot;font-size:22px&quot;&gt;Party · Organization · Space&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Стороны и пространство&lt;/span&gt;" tooltip="Party / Organization / Space" odeKinds="Party Organization Space" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#e4efff;strokeColor=#5275aa;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="50" y="170" width="530" height="220" />
+          </mxCell>
+        </object>
+        <object id="g1" label="&lt;b style=&quot;font-size:22px&quot;&gt;AgentDNA · Skill&lt;br&gt;DecisionStyle&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Профессиональная основа&lt;/span&gt;" tooltip="AgentDNA&#10;Skill&#10;DecisionStyle" odeKinds="AgentDNA Skill DecisionStyle" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#def3f6;strokeColor=#4e929b;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="615" y="170" width="530" height="220" />
+          </mxCell>
+        </object>
+        <object id="g2" label="&lt;b style=&quot;font-size:22px&quot;&gt;Agent · DigitalEmployee&lt;br&gt;Identity · Role · Assignment&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Агент, представление и назначение&lt;/span&gt;" tooltip="Role / DigitalEmployee / Agent / Identity / Assignment" odeKinds="Role DigitalEmployee Agent Identity Assignment" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#e4efff;strokeColor=#5275aa;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1180" y="170" width="530" height="220" />
+          </mxCell>
+        </object>
+        <object id="g3" label="&lt;b style=&quot;font-size:22px&quot;&gt;GoalMap · Work&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Цели и работы&lt;/span&gt;" tooltip="GoalMap&#10;Work" odeKinds="GoalMap Work" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#ffead9;strokeColor=#c68a55;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="50" y="400" width="530" height="220" />
+          </mxCell>
+        </object>
+        <object id="g4" label="&lt;b style=&quot;font-size:22px&quot;&gt;InteractionContract · Policy&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Договорённости&lt;/span&gt;" tooltip="InteractionContract&#10;Policy" odeKinds="InteractionContract Policy" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#fff0cb;strokeColor=#b28c39;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="615" y="400" width="530" height="220" />
+          </mxCell>
+        </object>
+        <object id="g5" label="&lt;b style=&quot;font-size:22px&quot;&gt;Environment · Storage&lt;br&gt;Connection · ToolDefinition&lt;br&gt;ToolBinding · ActivationBinding&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Среда и ресурсы&lt;/span&gt;" tooltip="Environment&#10;Storage&#10;Connection&#10;ToolDefinition&#10;ToolBinding&#10;ActivationBinding" odeKinds="Environment Storage Connection ToolDefinition ToolBinding ActivationBinding" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#def3e7;strokeColor=#589c77;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1180" y="400" width="530" height="220" />
+          </mxCell>
+        </object>
+        <object id="g6" label="&lt;b style=&quot;font-size:22px&quot;&gt;WorldModel · EntityType&lt;br&gt;EntityRecord · MasterData · Fact&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Модель знаний&lt;/span&gt;" tooltip="WorldModel&#10;EntityType&#10;EntityRecord&#10;MasterData&#10;Fact" odeKinds="WorldModel EntityType EntityRecord MasterData Fact" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#def3e7;strokeColor=#589c77;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="50" y="630" width="530" height="220" />
+          </mxCell>
+        </object>
+        <object id="g7" label="&lt;b style=&quot;font-size:22px&quot;&gt;Source · SourceReceipt&lt;br&gt;Transformation · DataProduct&lt;br&gt;DataSnapshot · CatalogIndex&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Источники и данные&lt;/span&gt;" tooltip="Source&#10;SourceReceipt&#10;Transformation&#10;DataProduct&#10;DataSnapshot&#10;CatalogIndex" odeKinds="Source SourceReceipt Transformation DataProduct DataSnapshot CatalogIndex" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#def3e7;strokeColor=#589c77;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="615" y="630" width="530" height="220" />
+          </mxCell>
+        </object>
+        <object id="g8" label="&lt;b style=&quot;font-size:22px&quot;&gt;Deployment · Run&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Исполнение&lt;/span&gt;" tooltip="Deployment&#10;Run" odeKinds="Deployment Run" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#e7edf5;strokeColor=#70859f;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="1180" y="630" width="530" height="220" />
+          </mxCell>
+        </object>
+        <object id="g9" label="&lt;b style=&quot;font-size:22px&quot;&gt;Check · Evidence&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Проверка&lt;/span&gt;" tooltip="Check&#10;Evidence" odeKinds="Check Evidence" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#f2e5dc;strokeColor=#a38168;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="50" y="860" width="530" height="220" />
+          </mxCell>
+        </object>
+        <object id="g10" label="&lt;b style=&quot;font-size:22px&quot;&gt;ChangeSet · Decision&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:19px&quot;&gt;Решения и изменения&lt;/span&gt;" tooltip="ChangeSet&#10;Decision" odeKinds="ChangeSet Decision" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#f2e5dc;strokeColor=#a38168;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;">
+            <mxGeometry as="geometry" x="615" y="860" width="530" height="220" />
+          </mxCell>
+        </object>
+        <object id="gaps" label="&lt;b style=&quot;font-size:22px&quot;&gt;Project · Workflow&lt;br&gt;WorkflowBinding · Person · Consent&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;За пределами релиза / Deferred&lt;/span&gt;" tooltip="Список объединяет новые обсуждаемые понятия и ранее спроектированные виды. Это не список утверждённых новых kinds; часть потребности можно закрыть составными представлениями и отношениями." odeKinds="" definitionStatus="proposal">
+          <mxCell vertex="1" parent="1" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=17;fillColor=#eee7fa;strokeColor=#8c71b1;strokeWidth=1.6;fontColor=#1f2937;fontSize=17;fontFamily=Helvetica;dashed=1;dashPattern=6 4;">
+            <mxGeometry as="geometry" x="1180" y="860" width="530" height="220" />
+          </mxCell>
+        </object>
+        <mxCell id="changes" value="Границы текущего контракта / Current contract boundaries" vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;fontColor=#21382e;fontSize=25;fontFamily=Helvetica;spacing=0;">
+          <mxGeometry as="geometry" x="50" y="1140" width="1600" height="40" />
+        </mxCell>
+        <mxCell id="recommend" value="Agent — постоянный субъект; DigitalEmployee — рабочая конфигурация; Identity — адресуемое представление.&lt;br&gt;Assignment связывает держателя, Role, Space и период. Контакты проверяются отдельно.&lt;br&gt;Project, Workflow и глубокая модель человека остаются за пределами 0.4." vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;fontColor=#21382e;fontSize=20;fontFamily=Helvetica;spacing=0;">
+          <mxGeometry as="geometry" x="50" y="1200" width="1630" height="125" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="communication" name="5 · Адресация / Communication">
+    <mxGraphModel dx="1700" dy="1200" grid="1" gridSize="10" page="1" pageWidth="1800" pageHeight="1300">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <object id="c-title" label="&lt;b style=&quot;font-size:25px&quot;&gt;Communication and addressing&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Кто существует → как найти → допустим ли контакт&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8eef7;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="40" y="30" width="1660" height="100" />
+          </mxCell>
+        </object>
+        <object id="c-space" label="&lt;b style=&quot;font-size:25px&quot;&gt;Space&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Справочник и границы свежести&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8def6;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="40" y="200" width="350" height="145" />
+          </mxCell>
+        </object>
+        <object id="c-role" label="&lt;b style=&quot;font-size:25px&quot;&gt;Role&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Ответственность в пространстве&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f9e8c7;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="480" y="200" width="350" height="145" />
+          </mxCell>
+        </object>
+        <object id="c-assignment" label="&lt;b style=&quot;font-size:25px&quot;&gt;Assignment&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Держатель · период · основание&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f9e8c7;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="920" y="200" width="350" height="145" />
+          </mxCell>
+        </object>
+        <object id="c-subject" label="&lt;b style=&quot;font-size:25px&quot;&gt;Agent / Party&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Постоянный агент или сторона&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2eefe;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="1360" y="200" width="350" height="145" />
+          </mxCell>
+        </object>
+        <object id="c-identity" label="&lt;b style=&quot;font-size:25px&quot;&gt;Identity&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Личное представление или роль&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dceef4;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="40" y="500" width="350" height="145" />
+          </mxCell>
+        </object>
+        <object id="c-binding" label="&lt;b style=&quot;font-size:25px&quot;&gt;Binding&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Адрес · период · состояние&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dceef4;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="480" y="500" width="350" height="145" />
+          </mxCell>
+        </object>
+        <object id="c-channel" label="&lt;b style=&quot;font-size:25px&quot;&gt;Connection&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Канал связи и его назначение&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dceef4;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="920" y="500" width="350" height="145" />
+          </mxCell>
+        </object>
+        <object id="c-route" label="&lt;b style=&quot;font-size:25px&quot;&gt;Routing result&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Роль · держатель · адрес · время&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dceef4;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="1360" y="500" width="350" height="145" />
+          </mxCell>
+        </object>
+        <object id="c-book" label="&lt;b style=&quot;font-size:25px&quot;&gt;Personal address book&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Выбранные направленные контакты&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f9e8c7;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="40" y="820" width="350" height="145" />
+          </mxCell>
+        </object>
+        <object id="c-contact" label="&lt;b style=&quot;font-size:25px&quot;&gt;InteractionContract&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Кому · зачем · что раскрываем&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f9e8c7;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="480" y="820" width="350" height="145" />
+          </mxCell>
+        </object>
+        <object id="c-policy" label="&lt;b style=&quot;font-size:25px&quot;&gt;Policy&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Основание · ограничения · отзыв&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f9e8c7;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="920" y="820" width="350" height="145" />
+          </mxCell>
+        </object>
+        <object id="c-admission" label="&lt;b style=&quot;font-size:25px&quot;&gt;Contact admission&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Разрешено по описанию / пробел / запрет&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f9e8c7;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="1360" y="820" width="350" height="145" />
+          </mxCell>
+        </object>
+        <mxCell id="c-edge-a" source="c-space" target="c-role" parent="1" edge="1" value="roleRefs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#526783;fontColor=#25354b;fontSize=17;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c-edge-b" source="c-role" target="c-assignment" parent="1" edge="1" value="roleRef" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#526783;fontColor=#25354b;fontSize=17;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c-edge-c" source="c-assignment" target="c-subject" parent="1" edge="1" value="holderRef" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#526783;fontColor=#25354b;fontSize=17;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c-edge-d" source="c-space" target="c-identity" parent="1" edge="1" value="directory.identityRefs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#526783;fontColor=#25354b;fontSize=17;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c-edge-e" source="c-identity" target="c-binding" parent="1" edge="1" value="bindings" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#526783;fontColor=#25354b;fontSize=17;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c-edge-f" source="c-binding" target="c-channel" parent="1" edge="1" value="connectionRef" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#526783;fontColor=#25354b;fontSize=17;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c-edge-g" source="c-channel" target="c-route" parent="1" edge="1" value="asOf · pins" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#526783;fontColor=#25354b;fontSize=17;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c-edge-h" source="c-identity" target="c-book" parent="1" edge="1" value="addressBook" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#526783;fontColor=#25354b;fontSize=17;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c-edge-i" source="c-book" target="c-contact" parent="1" edge="1" value="contactRefs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#526783;fontColor=#25354b;fontSize=17;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c-edge-j" source="c-contact" target="c-policy" parent="1" edge="1" value="policyRefs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#526783;fontColor=#25354b;fontSize=17;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="c-edge-k" source="c-policy" target="c-admission" parent="1" edge="1" value="проверка / check" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#526783;fontColor=#25354b;fontSize=17;endArrow=block;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <object id="c-note" label="&lt;b style=&quot;font-size:25px&quot;&gt;Resolution ≠ permission&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:18px&quot;&gt;Маршрут не выдаёт прав. Назначение не переносит личный доступ. Неизвестные даты и держатели остаются явными.&lt;/span&gt;" definitionStatus="current">
+          <mxCell vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f4f4ee;strokeColor=#7b679d;fontColor=#25354b;align=left;spacingLeft=18;">
+            <mxGeometry as="geometry" x="40" y="1080" width="1660" height="110" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

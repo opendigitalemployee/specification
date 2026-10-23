@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "Party",
   "layer": "environment",
   "id": "urn:ode:example:context-company:operator",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "operator",
   "status": "draft",
   "provenance": {

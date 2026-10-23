@@ -1,7 +1,7 @@
 {
   "format": "ode-party-categories",
   "version": "0.2.0",
-  "specVersion": "0.3.0-draft",
+  "specVersion": "0.4.0-draft",
   "field": "Party.spec.category",
   "scope": "Categories of parties in service, authority and control relationships; not agent roles.",
   "categories": [

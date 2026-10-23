@@ -1,0 +1,52 @@
+{
+  "format": "ode.experimental.personal-description-index",
+  "formatVersion": "0.2.0",
+  "version": "0.2.0",
+  "descriptionId": "urn:ode:example:meridian:self-description",
+  "synthetic": true,
+  "status": "agent_self_report",
+  "completionMeaning": "Dated authored description, linked self-diagnosis and explicit dependencies with routed gaps; no backup or runtime claim.",
+  "artifacts": [
+    {
+      "role": "reflective_description",
+      "path": "self-description.json",
+      "sha256": "fe26a2b83c6fa771555850f41be6fe0a01c42dc9c83561e55a063746adc89c23"
+    },
+    {
+      "role": "structured_composition",
+      "path": "components.json",
+      "sha256": "c90a8a0701e0c17079cc3b8dfd6e7527116cb79f31d19b9c28bd7ee34fa4d4a5"
+    },
+    {
+      "role": "assessment",
+      "path": "assessment.json",
+      "sha256": "b94ffabcc91a98f57158832275188d3e7faf06f170545a91c3e828ad1b382242"
+    },
+    {
+      "role": "walkthrough",
+      "path": "README.md",
+      "sha256": "065bae9b3cc6cfe595a950dfb872684dd7313b8d3fe94ee6ba274cf19b3ce1ac"
+    },
+    {
+      "role": "walkthrough",
+      "path": "README.ru.md",
+      "sha256": "265e1d583d5787748ac6a7b75235725220c8853d104ffad4536a7f41bbe683c0"
+    }
+  ],
+  "resources": [
+    {
+      "id": "R-RESPONSE-METHOD",
+      "path": "methods/bounded-next-step.md",
+      "sha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296",
+      "relationship": "shared_basis"
+    },
+    {
+      "id": "R-RESPONSE-CASE",
+      "path": "native/responses.json",
+      "sha256": "8d3dc55f50ab7e580c17b8f18ce5e8b4de3fdfb45b03fda416f062781dd69363",
+      "relationship": "agent_component"
+    }
+  ],
+  "dependencyView": "components.json#/dependencies",
+  "backup": "not_created"
+}

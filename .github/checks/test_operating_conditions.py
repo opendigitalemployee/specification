@@ -14,7 +14,7 @@ class OperatingConditionTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.folder = Path(self.temp.name) / 'description'
-        shutil.copytree(ROOT / 'examples/personal-description/0.4.0', self.folder)
+        shutil.copytree(ROOT / 'examples/personal-description/0.5.0', self.folder)
 
     def edit(self, file, fn):
         path = self.folder / file
@@ -31,7 +31,7 @@ class OperatingConditionTests(unittest.TestCase):
             check.validate(self.folder / 'index.json', ROOT)
 
     def test_three_contexts_keep_gaps_and_no_behavior_claim(self):
-        for path, partial in [('personal-description/0.4.0', 1), ('family-description/0.1.0', 2), ('company-description/0.1.0', 2)]:
+        for path, partial in [('personal-description/0.5.0', 1), ('family-description/0.2.0', 2), ('company-description/0.2.0', 2)]:
             with self.subTest(context=path):
                 result = check.validate(ROOT / 'examples' / path / 'index.json', ROOT)
                 self.assertEqual(sum(result['operatingConditionCounts'].values()), 6)
@@ -62,10 +62,10 @@ class OperatingConditionTests(unittest.TestCase):
         self.rejected('assessment.json', lambda a: a['operatingConditions'][0].update(behaviorEvidence='tested_with_evidence',behaviorEvidenceRefs=['R-RESPONSE-METHOD']), 'Unresolved behavior evidence')
 
     def test_unresolved_claim_rejected(self):
-        self.rejected('assessment.json', lambda a: a['operatingConditions'][0].update(profileRefs=['invented']), 'Unresolved assessment claim')
+        self.rejected('assessment.json', lambda a: a['operatingConditions'][0].update(claimRefs=['invented']), 'Unresolved assessment claim')
 
     def test_missing_mechanism_can_remain_a_routed_gap(self):
-        self.edit('assessment.json', lambda a: a['operatingConditions'][0].update(fillStatus='missing',profileRefs=[],methodRefs=[],followUpRefs=['FUP-RESPONSE-REVIEW']))
+        self.edit('assessment.json', lambda a: a['operatingConditions'][0].update(fillStatus='missing',claimRefs=[],methodRefs=[],followUpRefs=['FUP-RESPONSE-REVIEW']))
         result = check.validate(self.folder / 'index.json', ROOT)
         self.assertEqual(result['operatingConditionCounts']['missing'], 1)
 

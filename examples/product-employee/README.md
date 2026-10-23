@@ -23,7 +23,7 @@ Synthetic observation       Pending: no contact made
 - [objects/goal.json](objects/goal.json): outcome, baseline, measure and guardrail.
 - [objects/work.json](objects/work.json): work as a contribution hypothesis and result contract.
 - [objects/style.json](objects/style.json): professional judgment and extension binding.
-- [decision-making.json](decision-making.json): method logic, applicability, contextual profile and two contrasting episodes.
+- [decision-making.json](decision-making.json): method logic, applicability, method context and two contrasting episodes.
 - [objects/human-skill.json](objects/human-skill.json) and [native skill](native/skills/human-decision-brief/SKILL.md): human cooperation meta-skill.
 - [objects/interaction.json](objects/interaction.json), [read policy](objects/read-policy.json) and [contact policy](objects/contact-policy.json): responsibilities and boundaries.
 - [inputs/funnel.json](inputs/funnel.json) and [inputs/review.json](inputs/review.json): dated, hash-pinned fictional evidence.
@@ -48,3 +48,5 @@ python -B -m unittest discover -s .github/checks -p test_decision_making.py
 ```
 
 Checks cover structure and declared relationships. Professional adequacy, independent repetition, actual permission enforcement and business effects remain untested. The [DECISION-01 procedure](../../docs/agents/procedures/decision-making.md) describes how to create a reviewed description for a different employee.
+
+The second episode keeps two requests: an analyst supplies baseline information while the product owner considers the separate authorization request. Only the linked authorization request can approve its listed actions; no request is sent by this fixture.

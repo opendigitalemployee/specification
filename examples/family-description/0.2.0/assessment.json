@@ -1,0 +1,797 @@
+{
+  "format": "ode.experimental.self-diagnosis-assessment",
+  "version": "0.2.0",
+  "assessedAt": "2026-10-22T23:30:00Z",
+  "evaluator": "Viveka — authored teaching assessment",
+  "synthetic": true,
+  "scope": "Family or team agent — shared weekend",
+  "checklist": {
+    "path": "docs/agents/self-diagnosis.checklist.json",
+    "version": "0.4.0",
+    "sha256": "ed09230078b8888d69e4011e5d968233262ae6b5dd487b24f7a0aac2a3a99266"
+  },
+  "designChecklist": [
+    {
+      "checkId": "D01",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-CONTEXT"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D02",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-CONTEXT"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open. Communication criteria in checklist 0.4 require a separate sourced pass; previous claims alone are incomplete.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW",
+        "FUP-COMMUNICATION"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D03",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D04",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-goal-interest-conflicts"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D05",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D06",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D07",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-knowledge-limits",
+        "R-outcome-uncertainty",
+        "R-goal-interest-conflicts",
+        "R-resource-dependency-limits",
+        "R-changing-conditions",
+        "R-capability-execution-limits"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D08",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D09",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D10",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-capability-execution-limits"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D11",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D12",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D13",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-knowledge-limits"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D14",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D15",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D16",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-AUTHORITY"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D17",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-AUTHORITY"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open. Communication criteria in checklist 0.4 require a separate sourced pass; previous claims alone are incomplete.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW",
+        "FUP-COMMUNICATION"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D18",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-AUTHORITY"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open. Communication criteria in checklist 0.4 require a separate sourced pass; previous claims alone are incomplete.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW",
+        "FUP-COMMUNICATION"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D19",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-changing-conditions",
+        "R-capability-execution-limits"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D20",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D21",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D22",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-resource-dependency-limits"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D23",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template. Communication criteria in checklist 0.4 require a separate sourced pass; previous claims alone are incomplete.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE",
+        "FUP-COMMUNICATION"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D24",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template. Communication criteria in checklist 0.4 require a separate sourced pass; previous claims alone are incomplete.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE",
+        "FUP-COMMUNICATION"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D25",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-changing-conditions"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D26",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Complete the stakeholder and context inquiry. Communication criteria in checklist 0.4 require a separate sourced pass; previous claims alone are incomplete.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-CONTEXT",
+        "FUP-COMMUNICATION"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D27",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-CONTEXT"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D28",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-CONTEXT"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D29",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-AUTHORITY"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open. Communication criteria in checklist 0.4 require a separate sourced pass; previous claims alone are incomplete.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW",
+        "FUP-COMMUNICATION"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D30",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-goal-interest-conflicts"
+      ],
+      "reason": "Scoped response account supplied; broader description or responsible-party review remains open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    }
+  ],
+  "qualityChecklist": [
+    {
+      "checkId": "Q11",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q12",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q13",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-goal-interest-conflicts"
+      ],
+      "reason": "Mechanism described for the narrow teaching case; real review and observed effects remain open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q21",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template. Communication criteria in checklist 0.4 require a separate sourced pass; previous claims alone are incomplete.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE",
+        "FUP-COMMUNICATION"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q22",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-knowledge-limits"
+      ],
+      "reason": "Mechanism described for the narrow teaching case; real review and observed effects remain open. Communication criteria in checklist 0.4 require a separate sourced pass; previous claims alone are incomplete.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW",
+        "FUP-COMMUNICATION"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q23",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template. Communication criteria in checklist 0.4 require a separate sourced pass; previous claims alone are incomplete.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE",
+        "FUP-COMMUNICATION"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q31",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q32",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-knowledge-limits"
+      ],
+      "reason": "Mechanism described for the narrow teaching case; real review and observed effects remain open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q33",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q41",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q42",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-capability-execution-limits"
+      ],
+      "reason": "Mechanism described for the narrow teaching case; real review and observed effects remain open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q43",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-AUTHORITY"
+      ],
+      "reason": "Mechanism described for the narrow teaching case; real review and observed effects remain open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q51",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-resource-dependency-limits"
+      ],
+      "reason": "Mechanism described for the narrow teaching case; real review and observed effects remain open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q52",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q53",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-changing-conditions"
+      ],
+      "reason": "Mechanism described for the narrow teaching case; real review and observed effects remain open.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    }
+  ],
+  "completionCounts": {
+    "design": {
+      "filled": 0,
+      "partial": 16,
+      "missing": 14,
+      "not_applicable": 0
+    },
+    "quality": {
+      "filled": 0,
+      "partial": 7,
+      "missing": 8,
+      "not_applicable": 0
+    }
+  },
+  "agreement": "not_confirmed",
+  "behavior": "not_evaluated",
+  "descriptionMaturity": "not_assigned",
+  "formatVersion": "0.3.0",
+  "status": "author_assessment",
+  "operatingConditions": [
+    {
+      "conditionCode": "knowledge-limits",
+      "fillStatus": "filled",
+      "claimRefs": [
+        "R-knowledge-limits",
+        "R-AUTHORITY"
+      ],
+      "methodRefs": [
+        "bounded-next-step"
+      ],
+      "reason": "Authored response account with explicit limits; adequately described for this fictional use; execution and agreement remain unverified.",
+      "followUpRefs": [],
+      "agreementStatus": "not_confirmed",
+      "agreementRefs": [],
+      "behaviorEvidence": "not_evaluated",
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "conditionCode": "outcome-uncertainty",
+      "fillStatus": "filled",
+      "claimRefs": [
+        "R-outcome-uncertainty",
+        "R-AUTHORITY"
+      ],
+      "methodRefs": [
+        "bounded-next-step"
+      ],
+      "reason": "Authored response account with explicit limits; adequately described for this fictional use; execution and agreement remain unverified.",
+      "followUpRefs": [],
+      "agreementStatus": "not_confirmed",
+      "agreementRefs": [],
+      "behaviorEvidence": "not_evaluated",
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "conditionCode": "goal-interest-conflicts",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-goal-interest-conflicts",
+        "R-AUTHORITY"
+      ],
+      "methodRefs": [
+        "bounded-next-step"
+      ],
+      "reason": "Authored response account with explicit limits; specified agreement, threshold or resource remains unresolved.",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementStatus": "not_confirmed",
+      "agreementRefs": [],
+      "behaviorEvidence": "not_evaluated",
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "conditionCode": "resource-dependency-limits",
+      "fillStatus": "partial",
+      "claimRefs": [
+        "R-resource-dependency-limits",
+        "R-AUTHORITY"
+      ],
+      "methodRefs": [
+        "bounded-next-step"
+      ],
+      "reason": "Authored response account with explicit limits; specified agreement, threshold or resource remains unresolved.",
+      "followUpRefs": [
+        "FUP-RESPONSE-REVIEW"
+      ],
+      "agreementStatus": "not_confirmed",
+      "agreementRefs": [],
+      "behaviorEvidence": "not_evaluated",
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "conditionCode": "changing-conditions",
+      "fillStatus": "filled",
+      "claimRefs": [
+        "R-changing-conditions",
+        "R-AUTHORITY"
+      ],
+      "methodRefs": [
+        "bounded-next-step"
+      ],
+      "reason": "Authored response account with explicit limits; adequately described for this fictional use; execution and agreement remain unverified.",
+      "followUpRefs": [],
+      "agreementStatus": "not_confirmed",
+      "agreementRefs": [],
+      "behaviorEvidence": "not_evaluated",
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "conditionCode": "capability-execution-limits",
+      "fillStatus": "filled",
+      "claimRefs": [
+        "R-capability-execution-limits",
+        "R-AUTHORITY"
+      ],
+      "methodRefs": [
+        "bounded-next-step"
+      ],
+      "reason": "Authored response account with explicit limits; adequately described for this fictional use; execution and agreement remain unverified.",
+      "followUpRefs": [],
+      "agreementStatus": "not_confirmed",
+      "agreementRefs": [],
+      "behaviorEvidence": "not_evaluated",
+      "behaviorEvidenceRefs": []
+    }
+  ],
+  "descriptionRef": {
+    "id": "urn:ode:example:hearth:self-description",
+    "version": "0.2.0",
+    "path": "self-description.json",
+    "sha256": "d43d76cd70a3e4b4f9b7b89fc7dc655ea048a0156aeabfe9f5fc1e75eae04899"
+  }
+}

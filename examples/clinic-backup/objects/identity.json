@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
-  "kind": "AgentIdentity",
+  "schemaVersion": "0.4.0-draft",
+  "kind": "Agent",
   "layer": "agent",
   "id": "urn:dep:demo:identity",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "title": "identity",
   "status": "draft",
   "provenance": {
@@ -12,7 +12,7 @@
   "spec": {
     "homeSpaceRef": {
       "objectId": "urn:dep:demo:space",
-      "version": "2.0.0"
+      "version": "3.0.0"
     }
   }
 }

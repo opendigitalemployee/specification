@@ -23,7 +23,7 @@ The map can be recorded in [Space.stakeholders](../../../spec/CONTEXT.md). A ref
 
 The [self-diagnosis checklist](../self-diagnosis.checklist.json) adds D26–D30: identity/HomeSpace, stakeholder coverage, concern sources, separate representation/authority, and conflicts. Mark each filled, partial, missing or not applicable with a reason. Filling a row is separate from agreement and behavioral evidence.
 
-Use the [fictional Aster description](../../../examples/personal-description/0.4.0/README.md) to inspect a completed assessment with remaining gaps. The [personal](../../../examples/context-personal/README.md), [family](../../../examples/context-family/README.md) and [company](../../../examples/context-company/README.md) packages demonstrate exact graph references.
+Use the [fictional Aster description](../../../examples/personal-description/0.5.0/README.md) to inspect a completed assessment with remaining gaps. The [personal](../../../examples/context-personal/README.md), [family](../../../examples/context-family/README.md) and [company](../../../examples/context-company/README.md) packages demonstrate exact graph references.
 
 ---
 Copyright 2026 Taras Pustovoy and contributors. Licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).

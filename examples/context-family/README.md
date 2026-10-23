@@ -1,6 +1,6 @@
 # Family context example
 
-Synthetic ODE 0.3 package. Start with [manifest.json](manifest.json), then the Space and its stakeholders. AgentIdentity selects a HomeSpace; DigitalEmployee selects its working Space and work.
+Synthetic ODE 0.4 package. Start with [manifest.json](manifest.json), then the Space and its stakeholders. Agent selects a HomeSpace; DigitalEmployee selects its working Space and work.
 
 A collective family and individual people retain separate interests. A named contact has no established mandate to agree for everyone.
 

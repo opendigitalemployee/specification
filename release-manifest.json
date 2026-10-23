@@ -24,10 +24,12 @@
   },
   "checks": {
     "affiliationRegressionChecks": true,
+    "communicationRegressionChecks": true,
     "contextRegressionChecks": true,
     "experimentalDecisionMaking": true,
     "experimentalSelfDescription": true,
     "fileAdapters": [],
+    "glossaryCompositionChecks": true,
     "liveRuntimeTested": false,
     "markdownLinks": true,
     "packageValidation": true,
@@ -42,119 +44,147 @@
       "license": "Apache-2.0",
       "sha256": "c16cce57572ddc9f9a3ccfd71dcaecaa2a2290eada0cdd0beec691b0df43af82",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     ".github/ISSUE_TEMPLATE/02-problem.yml": {
       "adapted": true,
       "license": "Apache-2.0",
       "sha256": "e6c7042b7799ebf317c95c08d3f8c9fdd37ad96344ffc1cb03b5d98a1c3268b0",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     ".github/ISSUE_TEMPLATE/config.yml": {
       "adapted": true,
       "license": "Apache-2.0",
       "sha256": "814f4d43c2c84e0e545924ea093852909e3180edcf3a71fe709ef32ca7efa829",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
+    },
+    ".github/checks/communication.py": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "fe403f868ee1954d721cd9ac795abfe5d34d1a2897f9f4fd84092fbd6a98f683",
+      "source": ".github/checks/communication.py",
+      "sourceSha256": "fe403f868ee1954d721cd9ac795abfe5d34d1a2897f9f4fd84092fbd6a98f683"
     },
     ".github/checks/decision_making.py": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b5c3586c0e1d679963c2e8dc1bb7206e191e66aaefacc462a10065ed4fcdf945",
+      "sha256": "867f761f906e4d4cddcc8eb115ed86a1246c83b3015c3a0a79fd3a2e9f2b5654",
       "source": ".github/checks/decision_making.py",
-      "sourceSha256": "b5c3586c0e1d679963c2e8dc1bb7206e191e66aaefacc462a10065ed4fcdf945"
+      "sourceSha256": "867f761f906e4d4cddcc8eb115ed86a1246c83b3015c3a0a79fd3a2e9f2b5654"
+    },
+    ".github/checks/glossary.py": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "cafc12a273ed659e796fe5b3b5e81f614c07c8936edced3e4d03e1b5c0c57054",
+      "source": ".github/checks/glossary.py",
+      "sourceSha256": "cafc12a273ed659e796fe5b3b5e81f614c07c8936edced3e4d03e1b5c0c57054"
     },
     ".github/checks/package_contract.py": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "68774d30d8bca584dcc6beb924cffdae3efdbfe434c688b5c3f795c1024fbe08",
+      "sha256": "d2a532e84092f3303e060dd0b72a16c6d50419fbfe20f5438ccf6ef28e8d96d1",
       "source": ".github/checks/package_contract.py",
-      "sourceSha256": "68774d30d8bca584dcc6beb924cffdae3efdbfe434c688b5c3f795c1024fbe08"
+      "sourceSha256": "d2a532e84092f3303e060dd0b72a16c6d50419fbfe20f5438ccf6ef28e8d96d1"
     },
     ".github/checks/self_description.py": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "f0a311af8814705196d01b5ec4968435cbbbfaeafe53dab6d0e8aea11ab8a685",
+      "sha256": "3cc1a67a1158d5cdff6fdd4d2edd8a568ab94d606c2436b89a1fd2adec3a9cc4",
       "source": ".github/checks/self_description.py",
-      "sourceSha256": "f0a311af8814705196d01b5ec4968435cbbbfaeafe53dab6d0e8aea11ab8a685"
+      "sourceSha256": "3cc1a67a1158d5cdff6fdd4d2edd8a568ab94d606c2436b89a1fd2adec3a9cc4"
+    },
+    ".github/checks/test_communication.py": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "0663659e5a2d4ff4f702a3413d7ac0cdf52f7dfff032319a250de790beb9d751",
+      "source": ".github/checks/test_communication.py",
+      "sourceSha256": "0663659e5a2d4ff4f702a3413d7ac0cdf52f7dfff032319a250de790beb9d751"
     },
     ".github/checks/test_context.py": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "ff59d903332b7b799b9c583f4de61f96edb967344a7ddf9754713f433681047b",
+      "sha256": "aa96cfc5064536decd4a4b9b073e586556ccae6af3f8decf6ffb5ce5bac92bbe",
       "source": ".github/checks/test_context.py",
-      "sourceSha256": "ff59d903332b7b799b9c583f4de61f96edb967344a7ddf9754713f433681047b"
+      "sourceSha256": "aa96cfc5064536decd4a4b9b073e586556ccae6af3f8decf6ffb5ce5bac92bbe"
     },
     ".github/checks/test_decision_making.py": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "25e51ad7aee1e51bcb0484bc04ae0708111c563f50ea4f30a9d6a02bbb220894",
+      "sha256": "4ca7c8ef36a10b83e8b126680638563f4e5873f76ad88d38784d28abb6a62c72",
       "source": ".github/checks/test_decision_making.py",
-      "sourceSha256": "25e51ad7aee1e51bcb0484bc04ae0708111c563f50ea4f30a9d6a02bbb220894"
+      "sourceSha256": "4ca7c8ef36a10b83e8b126680638563f4e5873f76ad88d38784d28abb6a62c72"
+    },
+    ".github/checks/test_glossary.py": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "5525709188aaf95c369889f3dde52ad9b6521c4ad1a8ef55ac1518eeb997c9cf",
+      "source": ".github/checks/test_glossary.py",
+      "sourceSha256": "5525709188aaf95c369889f3dde52ad9b6521c4ad1a8ef55ac1518eeb997c9cf"
     },
     ".github/checks/test_operating_conditions.py": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "eddde6cfaa20e3eda2f633a72a9a1931c57e61aea88b42b86c4870eb25b4de2a",
+      "sha256": "9d0f4c087e4f2b1b928cdd99f29274a05060c6c8c44ee603b6b00f9852d3582f",
       "source": ".github/checks/test_operating_conditions.py",
-      "sourceSha256": "eddde6cfaa20e3eda2f633a72a9a1931c57e61aea88b42b86c4870eb25b4de2a"
+      "sourceSha256": "9d0f4c087e4f2b1b928cdd99f29274a05060c6c8c44ee603b6b00f9852d3582f"
     },
     ".github/checks/test_package_contract.py": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "4b73b03eb9a150af7e7e38fadfdeadb6e87502512f964173e21dcc325ef5a21b",
+      "sha256": "137e8f226a6d18f68b4e0142982e2e8bdfb5f1e9962f6e62f4c3e16bf733791e",
       "source": ".github/checks/test_package_contract.py",
-      "sourceSha256": "4b73b03eb9a150af7e7e38fadfdeadb6e87502512f964173e21dcc325ef5a21b"
+      "sourceSha256": "137e8f226a6d18f68b4e0142982e2e8bdfb5f1e9962f6e62f4c3e16bf733791e"
     },
     ".github/checks/test_self_description.py": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "9f00d1a65aa2c97c9205906ae3e82a6c7a934925ebbc7024154f1076522f5cf6",
+      "sha256": "fc5d55fc7e751efb960cb3dc91d7f58a491e128025ce0a20729fce46e70695c8",
       "source": ".github/checks/test_self_description.py",
-      "sourceSha256": "9f00d1a65aa2c97c9205906ae3e82a6c7a934925ebbc7024154f1076522f5cf6"
+      "sourceSha256": "fc5d55fc7e751efb960cb3dc91d7f58a491e128025ce0a20729fce46e70695c8"
     },
     ".github/workflows/check.yml": {
       "adapted": true,
       "license": "Apache-2.0",
-      "sha256": "8a62061064c6c82f717779a3ceb86f639c2339c27957d517584a8b7b30326d17",
+      "sha256": "56b6909458a0dff05ef82e5930171526c52bcf361e92edc888f1ffb6857f14a5",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     ".gitignore": {
       "adapted": true,
       "license": "Apache-2.0",
       "sha256": "daa1621cef56cfbce76f76b5a024ad3c94c5057fcaebcb4bd31996ea592cd403",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     "AGENTS.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
       "sha256": "ac3dc33218a9269d503e66770697994e326f00a9a4da4c806235c7c5ff466818",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     "CHANGELOG.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "b27f8df8d158345738a695d062a62e5fee6ac286847eff31085ccf77510c0780",
+      "sha256": "aaed6cc37f4aafe371ea7f86468b25a797d9696f261ef506ce32971c80a59032",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     "CONTRIBUTING.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
       "sha256": "f00b3192503ace5a0991bdb2858046cb66d1513c5dd045dfee796e09d2d8e97b",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     "CONTRIBUTORS.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
       "sha256": "8683e3393b0223bb324908ae5ac7ffacdbc94ff97dde5da86f77b685a049ad1a",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     "LICENSE": {
       "adapted": false,
@@ -175,56 +205,56 @@
       "license": "CC-BY-4.0",
       "sha256": "678caaaddf86febf1d29d9a9ba2cc6f150a482d952ed2e3642496721f463e4a4",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     "NOTICE": {
       "adapted": true,
       "license": "Apache-2.0",
       "sha256": "3a552cc2f12ce3bf8f7262bdd8ab289d56be43c8836cf32d49a7c0288a727151",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     "README.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "e3e986f35e57c9cf2f3e03d262732baba7bf8253467ed28f23a81f36fc9cf7dc",
+      "sha256": "b86af8799cf9c929c5d0c1b5b9ea701bf9ccdd88e0d110e1f7c25d317e0f9ca0",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     "STATUS.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "eb1b3e8079429a8087f20136d45f82202f1b37c11bb86ff63adae32da6146775",
+      "sha256": "d2e9d2b5edc8a5085a1679e13eb65cf10aa9f5232e23135dc412d7b25d522f43",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     "docs/BRAND.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
       "sha256": "d89b382c0edd1eb8460e74f8445d587e566292e511de57793d502eee9ddad7c1",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     "docs/OVERVIEW.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "c60616cd70ee58a17e49332693eef1968623533e11cc93330e1e633400bbac13",
+      "sha256": "ceb7a5964ecbcb89dc28fd1d4283ee2834d29816aeb8b20d4e3e4766a64d5398",
       "source": "spec/public-export.json",
-      "sourceSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00"
+      "sourceSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337"
     },
     "docs/agents/README.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "4e43691b1fd872ad3fd99fd319552342d2b9362782741e94af7aaf81c3f3fca6",
+      "sha256": "25bfd13f3848ddd969157fad3ae376a5ea9a0c05e7f7a200ac051b6989b580cc",
       "source": "docs/agents/README.md",
-      "sourceSha256": "6dfec941eeaa1d2fdc07fba907a15e6585ea87f64981752b831b6268a99453d4"
+      "sourceSha256": "dc4f79ea5e47e2c8754339d22fc14067aab477b881af2dec4390d1cd3b7ce97b"
     },
     "docs/agents/aster-self-diagnosis.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "7c6c3f77ba5499b31252621648b99381ebb05e70ec92e1ce84ed477084d8e5be",
+      "sha256": "b203cf99200455bcd48c2a803332d4dd99d88ea0dd8ae891a0cacbd893e66db3",
       "source": "docs/agents/aster-self-diagnosis.md",
-      "sourceSha256": "264a5bf8c26162e8b844a1056fd452747efec14dea3fe35b9baf14e478c776dc"
+      "sourceSha256": "8c113647e1934cb05275178380a3996be584de7effa856d4a2675924440979ac"
     },
     "docs/agents/component-description.md": {
       "adapted": true,
@@ -236,79 +266,86 @@
     "docs/agents/description-and-restoration.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "851d388b28b6018c746e3a295ef61070c4f07e622c4e6fdcd4844777f512de73",
+      "sha256": "77a30b45bd8c1e3956e77fcea6ccfcfee82f1786397db607d229c33c599b6ae0",
       "source": "docs/agents/description-and-restoration.md",
-      "sourceSha256": "5e0edc9e46bee201dcb51f68b80d5636e224fc197d338ad65e5fdbf0ffecf191"
+      "sourceSha256": "5dbe732661b2e3249b8dacd40cf48c297a07bb7baaab7c09914e8d49e95d03f8"
     },
     "docs/agents/imperfect-world.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "9e8c0d9110c6d6f503751c660ebc29f095431a45209a3be85a5f98a3488ddeba",
+      "sha256": "a779bc4da2eb49903df079a4c528a48b0c6a3d9846ef0eeeec7bcf16068184bc",
       "source": "docs/agents/imperfect-world.md",
-      "sourceSha256": "064b56f53f358710fc5d192700b9a6abd0062f45d57a86cb02b41554e192b703"
+      "sourceSha256": "cb61390b95bf2d5a708be306a9be8e135958d228740586ba5f907c8fd96aeed9"
     },
     "docs/agents/imperfect-world.ru.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "3b0f613677c0ac87d760fe5bcc9388ad43a348d3a031527beb037ff24b76b042",
+      "sha256": "215be0be408b97415f04511e1b1e454aeca1b86da91c8cd0f897c9c78ac7ca4e",
       "source": "docs/agents/imperfect-world.ru.md",
-      "sourceSha256": "23eb637374c382e45f94c80366cd47bbca8bdfd2f08c3afa17355484c5b95d6b"
+      "sourceSha256": "bf36dda1eda94c6a6002bffb3a2412ff395f24690fef8082d789e722d77438c6"
     },
     "docs/agents/procedures/README.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "8af829fe6dd48889a4aa85d797aa5087b1a6d41d3ebc4ab2dcf17371f63c8110",
+      "sha256": "ebbc7a8bcbd20e036d139c52be9c91ad5a1af736f517919e81ff572cdb2407e8",
       "source": "docs/agents/procedures/README.md",
-      "sourceSha256": "a103cb6e938795fad5a00a2bb6459d716d9f849ac681401426069686359298c9"
+      "sourceSha256": "8ef5b3b6e2a2b3b20c6a574425bc172158f1842126bafdb0a8f9c36d042dc679"
     },
     "docs/agents/procedures/affiliation.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "0d77312b2121b36b53369bf29a9168d62eb07bbc185e1d42ebb237f8b2680b32",
+      "sha256": "63f6dc5b9f221bb09d1c4eac3386ce3e5c859ee5c8fb83ce824e98839362cfd7",
       "source": "docs/agents/procedures/affiliation.md",
-      "sourceSha256": "e4b10e2258e471a77202545e7b3a73f1e482c9402bad2970a4f9afd4c9ff07a9"
+      "sourceSha256": "e5eef37c87a4a643b59e563bbe11349005f8d937606398aacf056781366b1136"
+    },
+    "docs/agents/procedures/communication.md": {
+      "adapted": true,
+      "license": "CC-BY-4.0",
+      "sha256": "6fcb032a748d23ac6a2e905b954e9b9b908c1c7968c47371740c53295f63c3ba",
+      "source": "docs/agents/procedures/communication.md",
+      "sourceSha256": "e130821c012513e3f3f0c8b533c60401103bd263c5012c0a8656252343b1b76f"
     },
     "docs/agents/procedures/decision-making.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "7cda41903ecd1ac8659608b4183317864e5cb416afe217407583df95ea28e8da",
+      "sha256": "8602bdcaa97eb810441b8c8e3092ff776e9308939a214da400c3c3fdc7070d0d",
       "source": "docs/agents/procedures/decision-making.md",
-      "sourceSha256": "21e08995999800469ece48b76b8a817cc0b2d585e4d21ae4b6523c797eefa096"
+      "sourceSha256": "2aa511cb4b3afee7c054b5a4a19b45d27dabe79f7b2d9a75a54403a40cf067ad"
     },
     "docs/agents/procedures/self-description.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "c08a3244ffb93c87ca439c0fb1c580ea6109d85ade03c294d378bb475a33e319",
+      "sha256": "83c20735139123a6e462f95c6a8911eb9d7cc24f2238f9defd01bda673e38a8b",
       "source": "docs/agents/procedures/self-description.md",
-      "sourceSha256": "3fa9ae3aeae20b49178a074a0443a1ed158b5ce78d0d96bbd569fa8df6c5c9d6"
+      "sourceSha256": "e948a4a2802f42b0aaa7dace62cbcc5d9a1c617034d0009de86aa59da5de5a74"
     },
     "docs/agents/procedures/stakeholders.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "b3a71a4dfefc9aaab070cbc01a05e7d4f48a4f200316f6ca436e6a1c24595494",
+      "sha256": "b47ab124db1343e0613aae8bd16b9207d895d02217f1bc4b9943bd468a1d02df",
       "source": "docs/agents/procedures/stakeholders.md",
-      "sourceSha256": "f5d669956d82537b7409135eb0cd1de1e5dd11403a978b821e8577d38dd64132"
+      "sourceSha256": "0a862953a834ba1efd0a112d3f3ea139f700796866ca0ddb67124ce3c9131b3e"
     },
     "docs/agents/self-description-contract.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "848d98d5a790f58da6282733c2912888ea1abb480b32fa381c617c5e58bac9bd",
+      "sha256": "ad25b990fa8ff4336deca9442592f111d84b842fa2c4c45c963d8a3502733349",
       "source": "docs/agents/self-description-contract.md",
-      "sourceSha256": "9130a89a6b23fdeb57eff2353e5072e39a08bb31b63bf316a580455c9d966f0a"
+      "sourceSha256": "1fd827c6ba46f324fdfb4e20edc3bdb9f8b13df9f33a5898bba332d9a62c6dec"
     },
     "docs/agents/self-diagnosis.checklist.json": {
       "adapted": false,
       "license": "CC-BY-4.0",
-      "sha256": "1564fff674ca906c6e79df1b57cb08f56ad8c2b1dc6cbf8544d16e36da1e30b3",
+      "sha256": "ed09230078b8888d69e4011e5d968233262ae6b5dd487b24f7a0aac2a3a99266",
       "source": "docs/agents/self-diagnosis.checklist.json",
-      "sourceSha256": "1564fff674ca906c6e79df1b57cb08f56ad8c2b1dc6cbf8544d16e36da1e30b3"
+      "sourceSha256": "ed09230078b8888d69e4011e5d968233262ae6b5dd487b24f7a0aac2a3a99266"
     },
     "docs/agents/self-diagnosis.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "b91b82e330b17b7288fcc3f2bf27f14404e0fd9f5b9f69abfe7aaf6825a53a61",
+      "sha256": "f316698fb4237128f9b95fec0f9dd9680bcc9413b7d28902aca335b184a9e4ae",
       "source": "docs/agents/self-diagnosis.md",
-      "sourceSha256": "f65e5092e4e5fb3cc1510d30f56b6aaeeaa1bd09ea65e79d0ace6db99766369f"
+      "sourceSha256": "b618b3bb0904922eb3fbc32ca3a796618a87a848e6925d93b6d2a11d7f9de4e8"
     },
     "docs/assets/github-banner.png": {
       "adapted": false,
@@ -334,9 +371,9 @@
     "docs/badges/catalog.json": {
       "adapted": false,
       "license": "CC-BY-4.0",
-      "sha256": "cb48cf9da0c977a1d9d8d647a45267af1d7e70aba4e695105dc1378d3079eade",
+      "sha256": "75798fb7ce774448b04dc813c240d5534f586f70fd2fb973207d59b123a017c9",
       "source": "spec/public-badges/catalog.json",
-      "sourceSha256": "cb48cf9da0c977a1d9d8d647a45267af1d7e70aba4e695105dc1378d3079eade"
+      "sourceSha256": "75798fb7ce774448b04dc813c240d5534f586f70fd2fb973207d59b123a017c9"
     },
     "docs/badges/checks.svg": {
       "adapted": false,
@@ -362,9 +399,9 @@
     "docs/badges/format.svg": {
       "adapted": false,
       "license": "CC-BY-4.0",
-      "sha256": "e30fbea8145e4e3b4b2ceb93c1f07a0d2e3c0eb5bcc29942a2c5751707e48137",
+      "sha256": "8bbdcb63233cf9a19d8c0d52a4b8a247851888ed1c0967dee67b76059b634b54",
       "source": "spec/public-badges/format.svg",
-      "sourceSha256": "e30fbea8145e4e3b4b2ceb93c1f07a0d2e3c0eb5bcc29942a2c5751707e48137"
+      "sourceSha256": "8bbdcb63233cf9a19d8c0d52a4b8a247851888ed1c0967dee67b76059b634b54"
     },
     "docs/badges/overview.svg": {
       "adapted": false,
@@ -379,6 +416,20 @@
       "sha256": "04613afc7926aa2920833e3411cd6abe3a50d8716f594dd4502422c97b1c4565",
       "source": "spec/public-badges/spec-license.svg",
       "sourceSha256": "04613afc7926aa2920833e3411cd6abe3a50d8716f594dd4502422c97b1c4565"
+    },
+    "docs/diagrams/ode-ontology.drawio": {
+      "adapted": false,
+      "license": "CC-BY-4.0",
+      "sha256": "326cd47bd6e22c91223f6675bdc0685ff7e025ec276c4ea5eb766a3fb6d0f9e8",
+      "source": "spec/research/proposals/ontology-map/ode-ontology.drawio",
+      "sourceSha256": "326cd47bd6e22c91223f6675bdc0685ff7e025ec276c4ea5eb766a3fb6d0f9e8"
+    },
+    "docs/migration-0.4.md": {
+      "adapted": true,
+      "license": "CC-BY-4.0",
+      "sha256": "6ceb59a0fe43dd39e4b85e306e034e89699717dcff916d1307e7d16a44bd75db",
+      "source": "docs/migration-0.4.md",
+      "sourceSha256": "1c36498f41bff6ed6c4511a0e4aca343d231d52643d4e9e2af26c227006982fb"
     },
     "docs/releases/0.3.0-draft.1.md": {
       "adapted": true,
@@ -408,61 +459,82 @@
       "source": "docs/releases/0.3.0-draft.2.ru.md",
       "sourceSha256": "c3aa2119619c6bf45f9f94b1bfb5913e30ccaa6f1b12121b156016e733aacd38"
     },
+    "docs/releases/0.4.0-draft.1-site-handoff.md": {
+      "adapted": true,
+      "license": "CC-BY-4.0",
+      "sha256": "3774429fe5fc7db03c2fee538262041ef9e589cd511791a8a145e503ada65203",
+      "source": "docs/releases/0.4.0-draft.1-site-handoff.md",
+      "sourceSha256": "14729acda2b1ff1e5223b0d0603478b623d1f608acb284160a77a255c1528064"
+    },
+    "docs/releases/0.4.0-draft.1.md": {
+      "adapted": true,
+      "license": "CC-BY-4.0",
+      "sha256": "6018b6bbdc61abf47c347e936fc5670996efd4a07814f1b35e111709df3cc43d",
+      "source": "docs/releases/0.4.0-draft.1.md",
+      "sourceSha256": "5e03922b52f3292056fc8a8c52e8b6bed8f618aca5b7e1007aee2df998a6bf32"
+    },
+    "docs/releases/0.4.0-draft.1.ru.md": {
+      "adapted": true,
+      "license": "CC-BY-4.0",
+      "sha256": "7f15fb45daefdb0faf0f33048c12ae338cfe267d267326b0149e63efede99c84",
+      "source": "docs/releases/0.4.0-draft.1.ru.md",
+      "sourceSha256": "35ac6f4b04bf7334de08b7a7e168ca2d79d842cf01605ae8e808f38c67e20c40"
+    },
     "examples/clinic-backup/agents/demo/1.0.0/activation.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "9deef52ae59c1285f5e9db6248d8e6152faaab6f7d165abc9a7a505bead2559c",
+      "sha256": "a4c5f6f6cfc56986b868182309f116b0ed98a62af0d0e0d623deaa990d5b9657",
       "source": "examples/clinic-backup/agents/demo/1.0.0/activation.json",
-      "sourceSha256": "9deef52ae59c1285f5e9db6248d8e6152faaab6f7d165abc9a7a505bead2559c"
+      "sourceSha256": "a4c5f6f6cfc56986b868182309f116b0ed98a62af0d0e0d623deaa990d5b9657"
     },
     "examples/clinic-backup/agents/demo/1.0.0/change.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "92b816007aaedb6c2ac86a4a9e554b71733d0e0906a1d6e1cb3ec75b930ae75e",
+      "sha256": "3620d590a59a13c3c04b66458495916aba057aded591fdfd4c665dd467b56052",
       "source": "examples/clinic-backup/agents/demo/1.0.0/change.json",
-      "sourceSha256": "92b816007aaedb6c2ac86a4a9e554b71733d0e0906a1d6e1cb3ec75b930ae75e"
+      "sourceSha256": "3620d590a59a13c3c04b66458495916aba057aded591fdfd4c665dd467b56052"
     },
     "examples/clinic-backup/agents/demo/1.0.0/client-brief.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "9e6de9230cdd89156de065dec2fd4cc8161bbf39e77f57ae51cb3565935d68c9",
+      "sha256": "108eeeb9d1ad51e87127613bfda157a945f6fa3292151d0ca3281e107eb4cad2",
       "source": "examples/clinic-backup/agents/demo/1.0.0/client-brief.json",
-      "sourceSha256": "9e6de9230cdd89156de065dec2fd4cc8161bbf39e77f57ae51cb3565935d68c9"
+      "sourceSha256": "108eeeb9d1ad51e87127613bfda157a945f6fa3292151d0ca3281e107eb4cad2"
     },
     "examples/clinic-backup/agents/demo/1.0.0/employee.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "dd9d0a3d69e1fe06aedfa52d58f99cc6bd5e20aadb03e36cc3abae8b24b3dc20",
+      "sha256": "e1246143f0c206c5df842b47d2e3876e45c6d8af31a88c0eee046ccff8b9a3d1",
       "source": "examples/clinic-backup/agents/demo/1.0.0/employee.json",
-      "sourceSha256": "dd9d0a3d69e1fe06aedfa52d58f99cc6bd5e20aadb03e36cc3abae8b24b3dc20"
+      "sourceSha256": "e1246143f0c206c5df842b47d2e3876e45c6d8af31a88c0eee046ccff8b9a3d1"
     },
     "examples/clinic-backup/agents/demo/1.0.0/goals.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "248d56d4c10dee017b9edfc853a803a35187f013e1644d0dd81597d98f745122",
+      "sha256": "d6bcff231ed0aefb2842c54c1540aaee60bd9887c35d5ddd9e128eec8eb8bb2a",
       "source": "examples/clinic-backup/agents/demo/1.0.0/goals.json",
-      "sourceSha256": "248d56d4c10dee017b9edfc853a803a35187f013e1644d0dd81597d98f745122"
+      "sourceSha256": "d6bcff231ed0aefb2842c54c1540aaee60bd9887c35d5ddd9e128eec8eb8bb2a"
     },
     "examples/clinic-backup/agents/demo/1.0.0/interaction.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "77f78a079f0c705acfcb7c2a8ea3fe09bf16e325270b5b3615f5063e1e7a9814",
+      "sha256": "5c5841634b3c8a3f21400c9e1e0bd851d9545c0a6b629dd06a2bf4021d360b4f",
       "source": "examples/clinic-backup/agents/demo/1.0.0/interaction.json",
-      "sourceSha256": "77f78a079f0c705acfcb7c2a8ea3fe09bf16e325270b5b3615f5063e1e7a9814"
+      "sourceSha256": "5c5841634b3c8a3f21400c9e1e0bd851d9545c0a6b629dd06a2bf4021d360b4f"
     },
     "examples/clinic-backup/agents/demo/1.0.0/read-binding.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "c1399020c1a14ddc939bc1d19134bf653e65816532d33c2b145d457f23c6ec44",
+      "sha256": "5193a6367f17fbb37a28d9ac5085fd91b48cf3e36074432d488b4e9607dfaefc",
       "source": "examples/clinic-backup/agents/demo/1.0.0/read-binding.json",
-      "sourceSha256": "c1399020c1a14ddc939bc1d19134bf653e65816532d33c2b145d457f23c6ec44"
+      "sourceSha256": "5193a6367f17fbb37a28d9ac5085fd91b48cf3e36074432d488b4e9607dfaefc"
     },
     "examples/clinic-backup/agents/demo/1.0.0/second-employee.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "e4be99f80e7e7a72935240f8baf5ca20eed6546cfb73ddc5af7e44d0e44c132b",
+      "sha256": "71a983d1d6866751d9367fd5e45b7b5532e0e9f036fdc462011238d131865e99",
       "source": "examples/clinic-backup/agents/demo/1.0.0/second-employee.json",
-      "sourceSha256": "e4be99f80e7e7a72935240f8baf5ca20eed6546cfb73ddc5af7e44d0e44c132b"
+      "sourceSha256": "71a983d1d6866751d9367fd5e45b7b5532e0e9f036fdc462011238d131865e99"
     },
     "examples/clinic-backup/assets/normalization.md": {
       "adapted": false,
@@ -474,170 +546,170 @@
     "examples/clinic-backup/deployments/demo/1.0.0/deployment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "06d97a8e75108d5f734fdebef5af3f5c961a1ffece1c91fdfa44d9feae521cf5",
+      "sha256": "810d131facefe4730e5880fa48595ff826762c27f5929d79b25e3481c249ddbf",
       "source": "examples/clinic-backup/deployments/demo/1.0.0/deployment.json",
-      "sourceSha256": "06d97a8e75108d5f734fdebef5af3f5c961a1ffece1c91fdfa44d9feae521cf5"
+      "sourceSha256": "810d131facefe4730e5880fa48595ff826762c27f5929d79b25e3481c249ddbf"
     },
     "examples/clinic-backup/dna/demo/1.0.0/brief-method.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "f5f2529b37e6490b9663ebdd2baf648ead897985259d02becfd09718ca92fdd1",
+      "sha256": "518d825c8aa8c822366398b086de60d75458d07752296e813564a3e18cfbb744",
       "source": "examples/clinic-backup/dna/demo/1.0.0/brief-method.json",
-      "sourceSha256": "f5f2529b37e6490b9663ebdd2baf648ead897985259d02becfd09718ca92fdd1"
+      "sourceSha256": "518d825c8aa8c822366398b086de60d75458d07752296e813564a3e18cfbb744"
     },
     "examples/clinic-backup/dna/demo/1.0.0/brief-skill.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "4b5744cd959394e834d98cb3521e0f0b2033f6b0f67409c6790c63b3b7aec311",
+      "sha256": "2891e190cca7b32e052c83e3c6361c8e39281969924acbc14b778f4093d507ef",
       "source": "examples/clinic-backup/dna/demo/1.0.0/brief-skill.json",
-      "sourceSha256": "4b5744cd959394e834d98cb3521e0f0b2033f6b0f67409c6790c63b3b7aec311"
+      "sourceSha256": "2891e190cca7b32e052c83e3c6361c8e39281969924acbc14b778f4093d507ef"
     },
     "examples/clinic-backup/dna/demo/1.0.0/check-alignment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "24386933359d52f0a0ba650349643672d431cd693d25372f8d5eb46670669176",
+      "sha256": "9cb621c15dc9daaf79a14a70347a11acc1eee7925e54a004c744cea057f2129b",
       "source": "examples/clinic-backup/dna/demo/1.0.0/check-alignment.json",
-      "sourceSha256": "24386933359d52f0a0ba650349643672d431cd693d25372f8d5eb46670669176"
+      "sourceSha256": "9cb621c15dc9daaf79a14a70347a11acc1eee7925e54a004c744cea057f2129b"
     },
     "examples/clinic-backup/dna/demo/1.0.0/check-performance.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b5bc26d9dc1717ec144c41851bf17829b2458f78d46c2149c182f9d95c6043c0",
+      "sha256": "3c9ab43e0f4809e0ba5c0c1c039fec512fc1d79a117565e19b26260794dcd9d4",
       "source": "examples/clinic-backup/dna/demo/1.0.0/check-performance.json",
-      "sourceSha256": "b5bc26d9dc1717ec144c41851bf17829b2458f78d46c2149c182f9d95c6043c0"
+      "sourceSha256": "3c9ab43e0f4809e0ba5c0c1c039fec512fc1d79a117565e19b26260794dcd9d4"
     },
     "examples/clinic-backup/dna/demo/1.0.0/check-reliability.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "20ac9338b1029ac34bd7fffa2b4e7d22d9acba3b178dc20153e534aa750646a6",
+      "sha256": "b0c70ad19f66ca20c717d358bc0d6a4fd8c4d93142035bbe2a9da559d8d97ba6",
       "source": "examples/clinic-backup/dna/demo/1.0.0/check-reliability.json",
-      "sourceSha256": "20ac9338b1029ac34bd7fffa2b4e7d22d9acba3b178dc20153e534aa750646a6"
+      "sourceSha256": "b0c70ad19f66ca20c717d358bc0d6a4fd8c4d93142035bbe2a9da559d8d97ba6"
     },
     "examples/clinic-backup/dna/demo/1.0.0/commercial-role.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "9d909a9bfb334436e8474a76f85afe52a42339c6c71ab4a778e2efad664fe2cf",
+      "sha256": "2cc42c4d3d7a1d1c22fbc7f0f0d66b3d56b78aefa408407dd54d96154b6f450b",
       "source": "examples/clinic-backup/dna/demo/1.0.0/commercial-role.json",
-      "sourceSha256": "9d909a9bfb334436e8474a76f85afe52a42339c6c71ab4a778e2efad664fe2cf"
+      "sourceSha256": "2cc42c4d3d7a1d1c22fbc7f0f0d66b3d56b78aefa408407dd54d96154b6f450b"
     },
     "examples/clinic-backup/dna/demo/1.0.0/dna.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "5a3d1fb8f6c20638efec9b1c98eb261be9ffb4426f3b7d60b75dab57a34df6f5",
+      "sha256": "8f7b5a3201adfb731a713a0f89cff6b02e9d5ce198af05a3765fcb7fd6f2b615",
       "source": "examples/clinic-backup/dna/demo/1.0.0/dna.json",
-      "sourceSha256": "5a3d1fb8f6c20638efec9b1c98eb261be9ffb4426f3b7d60b75dab57a34df6f5"
+      "sourceSha256": "8f7b5a3201adfb731a713a0f89cff6b02e9d5ce198af05a3765fcb7fd6f2b615"
     },
     "examples/clinic-backup/dna/demo/1.0.0/read-records.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "f8c7cb672d6f234413e4d91339b4215a9ad028ca9b212ceda5b33e9af6ea2404",
+      "sha256": "6bf67e4b44e850cf0d99ef60f494f5ef23ea4957095ccd01d45b18fc6c76219d",
       "source": "examples/clinic-backup/dna/demo/1.0.0/read-records.json",
-      "sourceSha256": "f8c7cb672d6f234413e4d91339b4215a9ad028ca9b212ceda5b33e9af6ea2404"
+      "sourceSha256": "6bf67e4b44e850cf0d99ef60f494f5ef23ea4957095ccd01d45b18fc6c76219d"
     },
     "examples/clinic-backup/dna/demo/1.0.0/review-policy.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "fcf3c2132c476d349832ec44af626afe384d07cb726c53ccf5724e8b10665af8",
+      "sha256": "fb90febf256882215018e50bd4a7f81bf0f9d74689d5496294e70d793e32d572",
       "source": "examples/clinic-backup/dna/demo/1.0.0/review-policy.json",
-      "sourceSha256": "fcf3c2132c476d349832ec44af626afe384d07cb726c53ccf5724e8b10665af8"
+      "sourceSha256": "fb90febf256882215018e50bd4a7f81bf0f9d74689d5496294e70d793e32d572"
     },
     "examples/clinic-backup/dna/demo/1.0.0/style.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "22f90176a6d93b88a21fc3eaf12c121e48f452e20c13b3317c5d7df6acae6bd4",
+      "sha256": "f0ff30268393313a19d13ba827988e5daab4ff0e787028c0b53eff0d2d104fab",
       "source": "examples/clinic-backup/dna/demo/1.0.0/style.json",
-      "sourceSha256": "22f90176a6d93b88a21fc3eaf12c121e48f452e20c13b3317c5d7df6acae6bd4"
+      "sourceSha256": "f0ff30268393313a19d13ba827988e5daab4ff0e787028c0b53eff0d2d104fab"
     },
     "examples/clinic-backup/environments/demo/1.0.0/acceptance-decision.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "77000a2e8e257e31998d634f5b8d0f404f2c5302168c53e7e7ff36467b2b4bab",
+      "sha256": "afe99a861ba1ebeb3cd4d11db0028de6f0e06f64043206abed0b8f73c856ae5f",
       "source": "examples/clinic-backup/environments/demo/1.0.0/acceptance-decision.json",
-      "sourceSha256": "77000a2e8e257e31998d634f5b8d0f404f2c5302168c53e7e7ff36467b2b4bab"
+      "sourceSha256": "afe99a861ba1ebeb3cd4d11db0028de6f0e06f64043206abed0b8f73c856ae5f"
     },
     "examples/clinic-backup/environments/demo/1.0.0/appointment-type.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "c66f0549535733196fb31a9d9d96af999580239c71198cd5abc88ac2951f6522",
+      "sha256": "843dac698252f00e01b5d697013d379e5b4c8c11c536878b47dec56957b33008",
       "source": "examples/clinic-backup/environments/demo/1.0.0/appointment-type.json",
-      "sourceSha256": "c66f0549535733196fb31a9d9d96af999580239c71198cd5abc88ac2951f6522"
+      "sourceSha256": "843dac698252f00e01b5d697013d379e5b4c8c11c536878b47dec56957b33008"
     },
     "examples/clinic-backup/environments/demo/1.0.0/appointments.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "6ed7c8921417202bf66befcaafe88fe1bba46c6bc3e55a34b705f5371c0852b0",
+      "sha256": "68f23add26abd23a55d72c7a88de4aedbfa6f0c6d871d4ca4de6463175b96ea5",
       "source": "examples/clinic-backup/environments/demo/1.0.0/appointments.json",
-      "sourceSha256": "6ed7c8921417202bf66befcaafe88fe1bba46c6bc3e55a34b705f5371c0852b0"
+      "sourceSha256": "68f23add26abd23a55d72c7a88de4aedbfa6f0c6d871d4ca4de6463175b96ea5"
     },
     "examples/clinic-backup/environments/demo/1.0.0/catalog.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "52334bf6edff28239de0291d13b865e17890992f529b6bb3240d3b4690fde71c",
+      "sha256": "b105728e908f322d3622fa01990323bfa2ded6003f30b5023004a36eb4682607",
       "source": "examples/clinic-backup/environments/demo/1.0.0/catalog.json",
-      "sourceSha256": "52334bf6edff28239de0291d13b865e17890992f529b6bb3240d3b4690fde71c"
+      "sourceSha256": "b105728e908f322d3622fa01990323bfa2ded6003f30b5023004a36eb4682607"
     },
     "examples/clinic-backup/environments/demo/1.0.0/company-environment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "8a1a39f09850412100ca2b1cd5e26c91ac505273f07542cc85ee179dd910dc0f",
+      "sha256": "16f2faff3a664bbbb532c4a2394e1f1259ec9afb497dd217353e450028a59237",
       "source": "examples/clinic-backup/environments/demo/1.0.0/company-environment.json",
-      "sourceSha256": "8a1a39f09850412100ca2b1cd5e26c91ac505273f07542cc85ee179dd910dc0f"
+      "sourceSha256": "16f2faff3a664bbbb532c4a2394e1f1259ec9afb497dd217353e450028a59237"
     },
     "examples/clinic-backup/environments/demo/1.0.0/local-connection.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "3e8bcc52775046f8ff195161c79d2bba8e921c296b6c6bdbc7b17fa2e99d83f3",
+      "sha256": "9b9845834401eb1cbe9ab2629db1629f38a7d70d6b6ffa7073b4c8dc44cf4d8e",
       "source": "examples/clinic-backup/environments/demo/1.0.0/local-connection.json",
-      "sourceSha256": "3e8bcc52775046f8ff195161c79d2bba8e921c296b6c6bdbc7b17fa2e99d83f3"
+      "sourceSha256": "9b9845834401eb1cbe9ab2629db1629f38a7d70d6b6ffa7073b4c8dc44cf4d8e"
     },
     "examples/clinic-backup/environments/demo/1.0.0/master-record.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "4171c077b908a08a870cdc82ac76cc3de0c24b44006a2c98eb1bf2d25f5031ee",
+      "sha256": "480b5f4cf2b421e1b28b14f028cc3977931c2868b81bb23587710304dfbb190b",
       "source": "examples/clinic-backup/environments/demo/1.0.0/master-record.json",
-      "sourceSha256": "4171c077b908a08a870cdc82ac76cc3de0c24b44006a2c98eb1bf2d25f5031ee"
+      "sourceSha256": "480b5f4cf2b421e1b28b14f028cc3977931c2868b81bb23587710304dfbb190b"
     },
     "examples/clinic-backup/environments/demo/1.0.0/organization.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "a3fd4bb87ed6089740699264f3ddb323642ed93f37011e11f070ad3104d7cc61",
+      "sha256": "32da525948bf4dfb5aef92e00c9563e1b2837a673a1b4c7435c7554bb5a126b8",
       "source": "examples/clinic-backup/environments/demo/1.0.0/organization.json",
-      "sourceSha256": "a3fd4bb87ed6089740699264f3ddb323642ed93f37011e11f070ad3104d7cc61"
+      "sourceSha256": "32da525948bf4dfb5aef92e00c9563e1b2837a673a1b4c7435c7554bb5a126b8"
     },
     "examples/clinic-backup/environments/demo/1.0.0/source.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "53816b7357a34bb2211e7e6da72a1838ff6f1828166b6b18ee5b7428ab9dfda2",
+      "sha256": "49748a951a54db1f4036e8117a9e36b2e16e41241f68e85837ecdade2b5ce5c9",
       "source": "examples/clinic-backup/environments/demo/1.0.0/source.json",
-      "sourceSha256": "53816b7357a34bb2211e7e6da72a1838ff6f1828166b6b18ee5b7428ab9dfda2"
+      "sourceSha256": "49748a951a54db1f4036e8117a9e36b2e16e41241f68e85837ecdade2b5ce5c9"
     },
     "examples/clinic-backup/environments/demo/1.0.0/storage.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "ae0ec1706d934ae6127865aefadab463350010b0272f500c0a63ed82b200335e",
+      "sha256": "2f354a2c2a76e10be9b07d3dc9e1fb0424b1fe5b734b6bfe37bd51b99096be39",
       "source": "examples/clinic-backup/environments/demo/1.0.0/storage.json",
-      "sourceSha256": "ae0ec1706d934ae6127865aefadab463350010b0272f500c0a63ed82b200335e"
+      "sourceSha256": "2f354a2c2a76e10be9b07d3dc9e1fb0424b1fe5b734b6bfe37bd51b99096be39"
     },
     "examples/clinic-backup/environments/demo/1.0.0/transform.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b2a9b4c14a5ec413a0ff799e6c0c4bc1234820b211ef5ba1bfcdd9925c0d281a",
+      "sha256": "7369a921b20006a1ae1ddc3027215463b407a512c26d2f3c4ce4b282763d7d04",
       "source": "examples/clinic-backup/environments/demo/1.0.0/transform.json",
-      "sourceSha256": "b2a9b4c14a5ec413a0ff799e6c0c4bc1234820b211ef5ba1bfcdd9925c0d281a"
+      "sourceSha256": "7369a921b20006a1ae1ddc3027215463b407a512c26d2f3c4ce4b282763d7d04"
     },
     "examples/clinic-backup/environments/demo/1.0.0/world-model.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "e5ac51a2b3f610b8138cef4bcf302acccb4bc4c88507c923a53c57046f9ba8ca",
+      "sha256": "fbc1c11c51534acfa46529b281073c07be3c59ae442d0011a5f4efa50c85276b",
       "source": "examples/clinic-backup/environments/demo/1.0.0/world-model.json",
-      "sourceSha256": "e5ac51a2b3f610b8138cef4bcf302acccb4bc4c88507c923a53c57046f9ba8ca"
+      "sourceSha256": "fbc1c11c51534acfa46529b281073c07be3c59ae442d0011a5f4efa50c85276b"
     },
     "examples/clinic-backup/manifest.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "0dc7c0b3bed2bf27336cb10aee6a5b056bb2406dda53fadc861ced21120f4cd4",
+      "sha256": "4726adc1d5c7eac44a4d55858b1d2a9820cd6e9f24e1c1551569b02cd6621cf8",
       "source": "examples/clinic-backup/manifest.json",
-      "sourceSha256": "0dc7c0b3bed2bf27336cb10aee6a5b056bb2406dda53fadc861ced21120f4cd4"
+      "sourceSha256": "4726adc1d5c7eac44a4d55858b1d2a9820cd6e9f24e1c1551569b02cd6621cf8"
     },
     "examples/clinic-backup/native/schemas/appointment.schema.json": {
       "adapted": false,
@@ -663,30 +735,30 @@
     "examples/clinic-backup/objects/identity.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "634dd95dc6a66459fa35e9640a75555f541cfdb90f0685cd052774119d6c7290",
+      "sha256": "6d5992ac04deade60908a48a637f948c8af6c346fdec8aa7caeaee2cd9a95c45",
       "source": "examples/clinic-backup/objects/identity.json",
-      "sourceSha256": "634dd95dc6a66459fa35e9640a75555f541cfdb90f0685cd052774119d6c7290"
+      "sourceSha256": "6d5992ac04deade60908a48a637f948c8af6c346fdec8aa7caeaee2cd9a95c45"
     },
     "examples/clinic-backup/objects/reviewer.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b50150480707235f6077abfc0dab5e69d938bb1272a5224d58815e7314141163",
+      "sha256": "8c255ad09098c0b3f54396b12b4af03daedda78433ec3139dab11f4a54b079e3",
       "source": "examples/clinic-backup/objects/reviewer.json",
-      "sourceSha256": "b50150480707235f6077abfc0dab5e69d938bb1272a5224d58815e7314141163"
+      "sourceSha256": "8c255ad09098c0b3f54396b12b4af03daedda78433ec3139dab11f4a54b079e3"
     },
     "examples/clinic-backup/objects/space.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "fd761883a5826bcc60ff1255dbe49da8df9ea5146ba9cc6dd9e3dcef51226b68",
+      "sha256": "a060bbcd79aeb7633670e5025b6262791bbab82ea17117477d6fd9d3fbde2a6e",
       "source": "examples/clinic-backup/objects/space.json",
-      "sourceSha256": "fd761883a5826bcc60ff1255dbe49da8df9ea5146ba9cc6dd9e3dcef51226b68"
+      "sourceSha256": "a060bbcd79aeb7633670e5025b6262791bbab82ea17117477d6fd9d3fbde2a6e"
     },
     "examples/clinic-backup/package.lock.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "ed87f87b19d38a79421d43833f4327ba2f88d89cd2a9a2a03feec63919413ba8",
+      "sha256": "02b9fdf8890bb752e82d8149b056d68907459a855c5248ca37f4f70bdd18d975",
       "source": "examples/clinic-backup/package.lock.json",
-      "sourceSha256": "ed87f87b19d38a79421d43833f4327ba2f88d89cd2a9a2a03feec63919413ba8"
+      "sourceSha256": "02b9fdf8890bb752e82d8149b056d68907459a855c5248ca37f4f70bdd18d975"
     },
     "examples/clinic-backup/snapshots/appointments.json": {
       "adapted": false,
@@ -698,100 +770,100 @@
     "examples/clinic-backup/state/demo/1.0.0/appointment-record.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "8a7c50ad8136bdb3724147721e6921248dd0a8d7b21cd7253c906a189f873a06",
+      "sha256": "ddff627945aba18a33e3423bb946707413f503fb0b64ad12b8e27e04781a2501",
       "source": "examples/clinic-backup/state/demo/1.0.0/appointment-record.json",
-      "sourceSha256": "8a7c50ad8136bdb3724147721e6921248dd0a8d7b21cd7253c906a189f873a06"
+      "sourceSha256": "ddff627945aba18a33e3423bb946707413f503fb0b64ad12b8e27e04781a2501"
     },
     "examples/clinic-backup/state/demo/1.0.0/appointments-snapshot.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b6db999ae2f348be7b0c5ff09ce48f2b0585e03f94a7935fb4fe8e6ddac3a188",
+      "sha256": "779740806dfab34bc4eafdfce4d9a2bf4221df6f81fc8b8760a5cc73c747eaf4",
       "source": "examples/clinic-backup/state/demo/1.0.0/appointments-snapshot.json",
-      "sourceSha256": "b6db999ae2f348be7b0c5ff09ce48f2b0585e03f94a7935fb4fe8e6ddac3a188"
+      "sourceSha256": "779740806dfab34bc4eafdfce4d9a2bf4221df6f81fc8b8760a5cc73c747eaf4"
     },
     "examples/clinic-backup/state/demo/1.0.0/evidence.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "9464ecb8911adcd5604269f224d22a0082497a54d9d935029ee7768382d21599",
+      "sha256": "8350e5bb50f96ce9a5a3d3aaa1665067a15efc3e73df02ba6e4ca2b6c864e73c",
       "source": "examples/clinic-backup/state/demo/1.0.0/evidence.json",
-      "sourceSha256": "9464ecb8911adcd5604269f224d22a0082497a54d9d935029ee7768382d21599"
+      "sourceSha256": "8350e5bb50f96ce9a5a3d3aaa1665067a15efc3e73df02ba6e4ca2b6c864e73c"
     },
     "examples/clinic-backup/state/demo/1.0.0/fact.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "e89edd6770dfe44240f69c77c2ac3342b48438f892f507aecc83baeeeff30544",
+      "sha256": "900565594463a516c449bbb85ed3ed214b964ec7405ca4e5428fd839c1f37c85",
       "source": "examples/clinic-backup/state/demo/1.0.0/fact.json",
-      "sourceSha256": "e89edd6770dfe44240f69c77c2ac3342b48438f892f507aecc83baeeeff30544"
+      "sourceSha256": "900565594463a516c449bbb85ed3ed214b964ec7405ca4e5428fd839c1f37c85"
     },
     "examples/clinic-backup/state/demo/1.0.0/pending-run.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "85040085a3da20146fd859fc512e3f434810fed69aa792a17dec3edefb924a2a",
+      "sha256": "ef176d67125f330c71f134d227f59d05dcc349e26c7a5508ac40fe0c2626f30a",
       "source": "examples/clinic-backup/state/demo/1.0.0/pending-run.json",
-      "sourceSha256": "85040085a3da20146fd859fc512e3f434810fed69aa792a17dec3edefb924a2a"
+      "sourceSha256": "ef176d67125f330c71f134d227f59d05dcc349e26c7a5508ac40fe0c2626f30a"
     },
     "examples/clinic-backup/state/demo/1.0.0/source-receipt.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "a53efef081f6b7259198dc97e71cbedea443ce967d00d768d3437d9780d03b7d",
+      "sha256": "5468ca4d9f9044d72ade84b79819f6b4fb529f58f4a764afa5d36f18129118fa",
       "source": "examples/clinic-backup/state/demo/1.0.0/source-receipt.json",
-      "sourceSha256": "a53efef081f6b7259198dc97e71cbedea443ce967d00d768d3437d9780d03b7d"
+      "sourceSha256": "5468ca4d9f9044d72ade84b79819f6b4fb529f58f4a764afa5d36f18129118fa"
     },
     "examples/clinic-employee/agents/demo/1.0.0/activation.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "9deef52ae59c1285f5e9db6248d8e6152faaab6f7d165abc9a7a505bead2559c",
+      "sha256": "a4c5f6f6cfc56986b868182309f116b0ed98a62af0d0e0d623deaa990d5b9657",
       "source": "examples/clinic-employee/agents/demo/1.0.0/activation.json",
-      "sourceSha256": "9deef52ae59c1285f5e9db6248d8e6152faaab6f7d165abc9a7a505bead2559c"
+      "sourceSha256": "a4c5f6f6cfc56986b868182309f116b0ed98a62af0d0e0d623deaa990d5b9657"
     },
     "examples/clinic-employee/agents/demo/1.0.0/change.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "92b816007aaedb6c2ac86a4a9e554b71733d0e0906a1d6e1cb3ec75b930ae75e",
+      "sha256": "3620d590a59a13c3c04b66458495916aba057aded591fdfd4c665dd467b56052",
       "source": "examples/clinic-employee/agents/demo/1.0.0/change.json",
-      "sourceSha256": "92b816007aaedb6c2ac86a4a9e554b71733d0e0906a1d6e1cb3ec75b930ae75e"
+      "sourceSha256": "3620d590a59a13c3c04b66458495916aba057aded591fdfd4c665dd467b56052"
     },
     "examples/clinic-employee/agents/demo/1.0.0/client-brief.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "9e6de9230cdd89156de065dec2fd4cc8161bbf39e77f57ae51cb3565935d68c9",
+      "sha256": "108eeeb9d1ad51e87127613bfda157a945f6fa3292151d0ca3281e107eb4cad2",
       "source": "examples/clinic-employee/agents/demo/1.0.0/client-brief.json",
-      "sourceSha256": "9e6de9230cdd89156de065dec2fd4cc8161bbf39e77f57ae51cb3565935d68c9"
+      "sourceSha256": "108eeeb9d1ad51e87127613bfda157a945f6fa3292151d0ca3281e107eb4cad2"
     },
     "examples/clinic-employee/agents/demo/1.0.0/employee.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "dd9d0a3d69e1fe06aedfa52d58f99cc6bd5e20aadb03e36cc3abae8b24b3dc20",
+      "sha256": "e1246143f0c206c5df842b47d2e3876e45c6d8af31a88c0eee046ccff8b9a3d1",
       "source": "examples/clinic-employee/agents/demo/1.0.0/employee.json",
-      "sourceSha256": "dd9d0a3d69e1fe06aedfa52d58f99cc6bd5e20aadb03e36cc3abae8b24b3dc20"
+      "sourceSha256": "e1246143f0c206c5df842b47d2e3876e45c6d8af31a88c0eee046ccff8b9a3d1"
     },
     "examples/clinic-employee/agents/demo/1.0.0/goals.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "248d56d4c10dee017b9edfc853a803a35187f013e1644d0dd81597d98f745122",
+      "sha256": "d6bcff231ed0aefb2842c54c1540aaee60bd9887c35d5ddd9e128eec8eb8bb2a",
       "source": "examples/clinic-employee/agents/demo/1.0.0/goals.json",
-      "sourceSha256": "248d56d4c10dee017b9edfc853a803a35187f013e1644d0dd81597d98f745122"
+      "sourceSha256": "d6bcff231ed0aefb2842c54c1540aaee60bd9887c35d5ddd9e128eec8eb8bb2a"
     },
     "examples/clinic-employee/agents/demo/1.0.0/interaction.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "77f78a079f0c705acfcb7c2a8ea3fe09bf16e325270b5b3615f5063e1e7a9814",
+      "sha256": "5c5841634b3c8a3f21400c9e1e0bd851d9545c0a6b629dd06a2bf4021d360b4f",
       "source": "examples/clinic-employee/agents/demo/1.0.0/interaction.json",
-      "sourceSha256": "77f78a079f0c705acfcb7c2a8ea3fe09bf16e325270b5b3615f5063e1e7a9814"
+      "sourceSha256": "5c5841634b3c8a3f21400c9e1e0bd851d9545c0a6b629dd06a2bf4021d360b4f"
     },
     "examples/clinic-employee/agents/demo/1.0.0/read-binding.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "c1399020c1a14ddc939bc1d19134bf653e65816532d33c2b145d457f23c6ec44",
+      "sha256": "5193a6367f17fbb37a28d9ac5085fd91b48cf3e36074432d488b4e9607dfaefc",
       "source": "examples/clinic-employee/agents/demo/1.0.0/read-binding.json",
-      "sourceSha256": "c1399020c1a14ddc939bc1d19134bf653e65816532d33c2b145d457f23c6ec44"
+      "sourceSha256": "5193a6367f17fbb37a28d9ac5085fd91b48cf3e36074432d488b4e9607dfaefc"
     },
     "examples/clinic-employee/agents/demo/1.0.0/second-employee.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "e4be99f80e7e7a72935240f8baf5ca20eed6546cfb73ddc5af7e44d0e44c132b",
+      "sha256": "71a983d1d6866751d9367fd5e45b7b5532e0e9f036fdc462011238d131865e99",
       "source": "examples/clinic-employee/agents/demo/1.0.0/second-employee.json",
-      "sourceSha256": "e4be99f80e7e7a72935240f8baf5ca20eed6546cfb73ddc5af7e44d0e44c132b"
+      "sourceSha256": "71a983d1d6866751d9367fd5e45b7b5532e0e9f036fdc462011238d131865e99"
     },
     "examples/clinic-employee/assets/normalization.md": {
       "adapted": false,
@@ -803,170 +875,170 @@
     "examples/clinic-employee/deployments/demo/1.0.0/deployment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "06d97a8e75108d5f734fdebef5af3f5c961a1ffece1c91fdfa44d9feae521cf5",
+      "sha256": "810d131facefe4730e5880fa48595ff826762c27f5929d79b25e3481c249ddbf",
       "source": "examples/clinic-employee/deployments/demo/1.0.0/deployment.json",
-      "sourceSha256": "06d97a8e75108d5f734fdebef5af3f5c961a1ffece1c91fdfa44d9feae521cf5"
+      "sourceSha256": "810d131facefe4730e5880fa48595ff826762c27f5929d79b25e3481c249ddbf"
     },
     "examples/clinic-employee/dna/demo/1.0.0/brief-method.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "f5f2529b37e6490b9663ebdd2baf648ead897985259d02becfd09718ca92fdd1",
+      "sha256": "518d825c8aa8c822366398b086de60d75458d07752296e813564a3e18cfbb744",
       "source": "examples/clinic-employee/dna/demo/1.0.0/brief-method.json",
-      "sourceSha256": "f5f2529b37e6490b9663ebdd2baf648ead897985259d02becfd09718ca92fdd1"
+      "sourceSha256": "518d825c8aa8c822366398b086de60d75458d07752296e813564a3e18cfbb744"
     },
     "examples/clinic-employee/dna/demo/1.0.0/brief-skill.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "4b5744cd959394e834d98cb3521e0f0b2033f6b0f67409c6790c63b3b7aec311",
+      "sha256": "2891e190cca7b32e052c83e3c6361c8e39281969924acbc14b778f4093d507ef",
       "source": "examples/clinic-employee/dna/demo/1.0.0/brief-skill.json",
-      "sourceSha256": "4b5744cd959394e834d98cb3521e0f0b2033f6b0f67409c6790c63b3b7aec311"
+      "sourceSha256": "2891e190cca7b32e052c83e3c6361c8e39281969924acbc14b778f4093d507ef"
     },
     "examples/clinic-employee/dna/demo/1.0.0/check-alignment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "24386933359d52f0a0ba650349643672d431cd693d25372f8d5eb46670669176",
+      "sha256": "9cb621c15dc9daaf79a14a70347a11acc1eee7925e54a004c744cea057f2129b",
       "source": "examples/clinic-employee/dna/demo/1.0.0/check-alignment.json",
-      "sourceSha256": "24386933359d52f0a0ba650349643672d431cd693d25372f8d5eb46670669176"
+      "sourceSha256": "9cb621c15dc9daaf79a14a70347a11acc1eee7925e54a004c744cea057f2129b"
     },
     "examples/clinic-employee/dna/demo/1.0.0/check-performance.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b5bc26d9dc1717ec144c41851bf17829b2458f78d46c2149c182f9d95c6043c0",
+      "sha256": "3c9ab43e0f4809e0ba5c0c1c039fec512fc1d79a117565e19b26260794dcd9d4",
       "source": "examples/clinic-employee/dna/demo/1.0.0/check-performance.json",
-      "sourceSha256": "b5bc26d9dc1717ec144c41851bf17829b2458f78d46c2149c182f9d95c6043c0"
+      "sourceSha256": "3c9ab43e0f4809e0ba5c0c1c039fec512fc1d79a117565e19b26260794dcd9d4"
     },
     "examples/clinic-employee/dna/demo/1.0.0/check-reliability.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "20ac9338b1029ac34bd7fffa2b4e7d22d9acba3b178dc20153e534aa750646a6",
+      "sha256": "b0c70ad19f66ca20c717d358bc0d6a4fd8c4d93142035bbe2a9da559d8d97ba6",
       "source": "examples/clinic-employee/dna/demo/1.0.0/check-reliability.json",
-      "sourceSha256": "20ac9338b1029ac34bd7fffa2b4e7d22d9acba3b178dc20153e534aa750646a6"
+      "sourceSha256": "b0c70ad19f66ca20c717d358bc0d6a4fd8c4d93142035bbe2a9da559d8d97ba6"
     },
     "examples/clinic-employee/dna/demo/1.0.0/commercial-role.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "9d909a9bfb334436e8474a76f85afe52a42339c6c71ab4a778e2efad664fe2cf",
+      "sha256": "2cc42c4d3d7a1d1c22fbc7f0f0d66b3d56b78aefa408407dd54d96154b6f450b",
       "source": "examples/clinic-employee/dna/demo/1.0.0/commercial-role.json",
-      "sourceSha256": "9d909a9bfb334436e8474a76f85afe52a42339c6c71ab4a778e2efad664fe2cf"
+      "sourceSha256": "2cc42c4d3d7a1d1c22fbc7f0f0d66b3d56b78aefa408407dd54d96154b6f450b"
     },
     "examples/clinic-employee/dna/demo/1.0.0/dna.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "5a3d1fb8f6c20638efec9b1c98eb261be9ffb4426f3b7d60b75dab57a34df6f5",
+      "sha256": "8f7b5a3201adfb731a713a0f89cff6b02e9d5ce198af05a3765fcb7fd6f2b615",
       "source": "examples/clinic-employee/dna/demo/1.0.0/dna.json",
-      "sourceSha256": "5a3d1fb8f6c20638efec9b1c98eb261be9ffb4426f3b7d60b75dab57a34df6f5"
+      "sourceSha256": "8f7b5a3201adfb731a713a0f89cff6b02e9d5ce198af05a3765fcb7fd6f2b615"
     },
     "examples/clinic-employee/dna/demo/1.0.0/read-records.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "f8c7cb672d6f234413e4d91339b4215a9ad028ca9b212ceda5b33e9af6ea2404",
+      "sha256": "6bf67e4b44e850cf0d99ef60f494f5ef23ea4957095ccd01d45b18fc6c76219d",
       "source": "examples/clinic-employee/dna/demo/1.0.0/read-records.json",
-      "sourceSha256": "f8c7cb672d6f234413e4d91339b4215a9ad028ca9b212ceda5b33e9af6ea2404"
+      "sourceSha256": "6bf67e4b44e850cf0d99ef60f494f5ef23ea4957095ccd01d45b18fc6c76219d"
     },
     "examples/clinic-employee/dna/demo/1.0.0/review-policy.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "fcf3c2132c476d349832ec44af626afe384d07cb726c53ccf5724e8b10665af8",
+      "sha256": "fb90febf256882215018e50bd4a7f81bf0f9d74689d5496294e70d793e32d572",
       "source": "examples/clinic-employee/dna/demo/1.0.0/review-policy.json",
-      "sourceSha256": "fcf3c2132c476d349832ec44af626afe384d07cb726c53ccf5724e8b10665af8"
+      "sourceSha256": "fb90febf256882215018e50bd4a7f81bf0f9d74689d5496294e70d793e32d572"
     },
     "examples/clinic-employee/dna/demo/1.0.0/style.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "22f90176a6d93b88a21fc3eaf12c121e48f452e20c13b3317c5d7df6acae6bd4",
+      "sha256": "f0ff30268393313a19d13ba827988e5daab4ff0e787028c0b53eff0d2d104fab",
       "source": "examples/clinic-employee/dna/demo/1.0.0/style.json",
-      "sourceSha256": "22f90176a6d93b88a21fc3eaf12c121e48f452e20c13b3317c5d7df6acae6bd4"
+      "sourceSha256": "f0ff30268393313a19d13ba827988e5daab4ff0e787028c0b53eff0d2d104fab"
     },
     "examples/clinic-employee/environments/demo/1.0.0/acceptance-decision.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "77000a2e8e257e31998d634f5b8d0f404f2c5302168c53e7e7ff36467b2b4bab",
+      "sha256": "afe99a861ba1ebeb3cd4d11db0028de6f0e06f64043206abed0b8f73c856ae5f",
       "source": "examples/clinic-employee/environments/demo/1.0.0/acceptance-decision.json",
-      "sourceSha256": "77000a2e8e257e31998d634f5b8d0f404f2c5302168c53e7e7ff36467b2b4bab"
+      "sourceSha256": "afe99a861ba1ebeb3cd4d11db0028de6f0e06f64043206abed0b8f73c856ae5f"
     },
     "examples/clinic-employee/environments/demo/1.0.0/appointment-type.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "c66f0549535733196fb31a9d9d96af999580239c71198cd5abc88ac2951f6522",
+      "sha256": "843dac698252f00e01b5d697013d379e5b4c8c11c536878b47dec56957b33008",
       "source": "examples/clinic-employee/environments/demo/1.0.0/appointment-type.json",
-      "sourceSha256": "c66f0549535733196fb31a9d9d96af999580239c71198cd5abc88ac2951f6522"
+      "sourceSha256": "843dac698252f00e01b5d697013d379e5b4c8c11c536878b47dec56957b33008"
     },
     "examples/clinic-employee/environments/demo/1.0.0/appointments.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "6ed7c8921417202bf66befcaafe88fe1bba46c6bc3e55a34b705f5371c0852b0",
+      "sha256": "68f23add26abd23a55d72c7a88de4aedbfa6f0c6d871d4ca4de6463175b96ea5",
       "source": "examples/clinic-employee/environments/demo/1.0.0/appointments.json",
-      "sourceSha256": "6ed7c8921417202bf66befcaafe88fe1bba46c6bc3e55a34b705f5371c0852b0"
+      "sourceSha256": "68f23add26abd23a55d72c7a88de4aedbfa6f0c6d871d4ca4de6463175b96ea5"
     },
     "examples/clinic-employee/environments/demo/1.0.0/catalog.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "52334bf6edff28239de0291d13b865e17890992f529b6bb3240d3b4690fde71c",
+      "sha256": "b105728e908f322d3622fa01990323bfa2ded6003f30b5023004a36eb4682607",
       "source": "examples/clinic-employee/environments/demo/1.0.0/catalog.json",
-      "sourceSha256": "52334bf6edff28239de0291d13b865e17890992f529b6bb3240d3b4690fde71c"
+      "sourceSha256": "b105728e908f322d3622fa01990323bfa2ded6003f30b5023004a36eb4682607"
     },
     "examples/clinic-employee/environments/demo/1.0.0/company-environment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "8a1a39f09850412100ca2b1cd5e26c91ac505273f07542cc85ee179dd910dc0f",
+      "sha256": "16f2faff3a664bbbb532c4a2394e1f1259ec9afb497dd217353e450028a59237",
       "source": "examples/clinic-employee/environments/demo/1.0.0/company-environment.json",
-      "sourceSha256": "8a1a39f09850412100ca2b1cd5e26c91ac505273f07542cc85ee179dd910dc0f"
+      "sourceSha256": "16f2faff3a664bbbb532c4a2394e1f1259ec9afb497dd217353e450028a59237"
     },
     "examples/clinic-employee/environments/demo/1.0.0/local-connection.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "3e8bcc52775046f8ff195161c79d2bba8e921c296b6c6bdbc7b17fa2e99d83f3",
+      "sha256": "9b9845834401eb1cbe9ab2629db1629f38a7d70d6b6ffa7073b4c8dc44cf4d8e",
       "source": "examples/clinic-employee/environments/demo/1.0.0/local-connection.json",
-      "sourceSha256": "3e8bcc52775046f8ff195161c79d2bba8e921c296b6c6bdbc7b17fa2e99d83f3"
+      "sourceSha256": "9b9845834401eb1cbe9ab2629db1629f38a7d70d6b6ffa7073b4c8dc44cf4d8e"
     },
     "examples/clinic-employee/environments/demo/1.0.0/master-record.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "4171c077b908a08a870cdc82ac76cc3de0c24b44006a2c98eb1bf2d25f5031ee",
+      "sha256": "480b5f4cf2b421e1b28b14f028cc3977931c2868b81bb23587710304dfbb190b",
       "source": "examples/clinic-employee/environments/demo/1.0.0/master-record.json",
-      "sourceSha256": "4171c077b908a08a870cdc82ac76cc3de0c24b44006a2c98eb1bf2d25f5031ee"
+      "sourceSha256": "480b5f4cf2b421e1b28b14f028cc3977931c2868b81bb23587710304dfbb190b"
     },
     "examples/clinic-employee/environments/demo/1.0.0/organization.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "a3fd4bb87ed6089740699264f3ddb323642ed93f37011e11f070ad3104d7cc61",
+      "sha256": "32da525948bf4dfb5aef92e00c9563e1b2837a673a1b4c7435c7554bb5a126b8",
       "source": "examples/clinic-employee/environments/demo/1.0.0/organization.json",
-      "sourceSha256": "a3fd4bb87ed6089740699264f3ddb323642ed93f37011e11f070ad3104d7cc61"
+      "sourceSha256": "32da525948bf4dfb5aef92e00c9563e1b2837a673a1b4c7435c7554bb5a126b8"
     },
     "examples/clinic-employee/environments/demo/1.0.0/source.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "53816b7357a34bb2211e7e6da72a1838ff6f1828166b6b18ee5b7428ab9dfda2",
+      "sha256": "49748a951a54db1f4036e8117a9e36b2e16e41241f68e85837ecdade2b5ce5c9",
       "source": "examples/clinic-employee/environments/demo/1.0.0/source.json",
-      "sourceSha256": "53816b7357a34bb2211e7e6da72a1838ff6f1828166b6b18ee5b7428ab9dfda2"
+      "sourceSha256": "49748a951a54db1f4036e8117a9e36b2e16e41241f68e85837ecdade2b5ce5c9"
     },
     "examples/clinic-employee/environments/demo/1.0.0/storage.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "ae0ec1706d934ae6127865aefadab463350010b0272f500c0a63ed82b200335e",
+      "sha256": "2f354a2c2a76e10be9b07d3dc9e1fb0424b1fe5b734b6bfe37bd51b99096be39",
       "source": "examples/clinic-employee/environments/demo/1.0.0/storage.json",
-      "sourceSha256": "ae0ec1706d934ae6127865aefadab463350010b0272f500c0a63ed82b200335e"
+      "sourceSha256": "2f354a2c2a76e10be9b07d3dc9e1fb0424b1fe5b734b6bfe37bd51b99096be39"
     },
     "examples/clinic-employee/environments/demo/1.0.0/transform.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b2a9b4c14a5ec413a0ff799e6c0c4bc1234820b211ef5ba1bfcdd9925c0d281a",
+      "sha256": "7369a921b20006a1ae1ddc3027215463b407a512c26d2f3c4ce4b282763d7d04",
       "source": "examples/clinic-employee/environments/demo/1.0.0/transform.json",
-      "sourceSha256": "b2a9b4c14a5ec413a0ff799e6c0c4bc1234820b211ef5ba1bfcdd9925c0d281a"
+      "sourceSha256": "7369a921b20006a1ae1ddc3027215463b407a512c26d2f3c4ce4b282763d7d04"
     },
     "examples/clinic-employee/environments/demo/1.0.0/world-model.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "e5ac51a2b3f610b8138cef4bcf302acccb4bc4c88507c923a53c57046f9ba8ca",
+      "sha256": "fbc1c11c51534acfa46529b281073c07be3c59ae442d0011a5f4efa50c85276b",
       "source": "examples/clinic-employee/environments/demo/1.0.0/world-model.json",
-      "sourceSha256": "e5ac51a2b3f610b8138cef4bcf302acccb4bc4c88507c923a53c57046f9ba8ca"
+      "sourceSha256": "fbc1c11c51534acfa46529b281073c07be3c59ae442d0011a5f4efa50c85276b"
     },
     "examples/clinic-employee/manifest.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "7fb51feefcbe88b37e2b953dfd8459e50c288a83fdd1e4906c6da27c8627c3da",
+      "sha256": "714035b0183ba5fe9ff6a7f13b1d6d847a0043e10fe7487e0f08963f85eb3316",
       "source": "examples/clinic-employee/manifest.json",
-      "sourceSha256": "7fb51feefcbe88b37e2b953dfd8459e50c288a83fdd1e4906c6da27c8627c3da"
+      "sourceSha256": "714035b0183ba5fe9ff6a7f13b1d6d847a0043e10fe7487e0f08963f85eb3316"
     },
     "examples/clinic-employee/native/schemas/appointment.schema.json": {
       "adapted": false,
@@ -992,30 +1064,30 @@
     "examples/clinic-employee/objects/identity.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "634dd95dc6a66459fa35e9640a75555f541cfdb90f0685cd052774119d6c7290",
+      "sha256": "6d5992ac04deade60908a48a637f948c8af6c346fdec8aa7caeaee2cd9a95c45",
       "source": "examples/clinic-employee/objects/identity.json",
-      "sourceSha256": "634dd95dc6a66459fa35e9640a75555f541cfdb90f0685cd052774119d6c7290"
+      "sourceSha256": "6d5992ac04deade60908a48a637f948c8af6c346fdec8aa7caeaee2cd9a95c45"
     },
     "examples/clinic-employee/objects/reviewer.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b50150480707235f6077abfc0dab5e69d938bb1272a5224d58815e7314141163",
+      "sha256": "8c255ad09098c0b3f54396b12b4af03daedda78433ec3139dab11f4a54b079e3",
       "source": "examples/clinic-employee/objects/reviewer.json",
-      "sourceSha256": "b50150480707235f6077abfc0dab5e69d938bb1272a5224d58815e7314141163"
+      "sourceSha256": "8c255ad09098c0b3f54396b12b4af03daedda78433ec3139dab11f4a54b079e3"
     },
     "examples/clinic-employee/objects/space.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "fd761883a5826bcc60ff1255dbe49da8df9ea5146ba9cc6dd9e3dcef51226b68",
+      "sha256": "a060bbcd79aeb7633670e5025b6262791bbab82ea17117477d6fd9d3fbde2a6e",
       "source": "examples/clinic-employee/objects/space.json",
-      "sourceSha256": "fd761883a5826bcc60ff1255dbe49da8df9ea5146ba9cc6dd9e3dcef51226b68"
+      "sourceSha256": "a060bbcd79aeb7633670e5025b6262791bbab82ea17117477d6fd9d3fbde2a6e"
     },
     "examples/clinic-employee/package.lock.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "1626484555c931720f36b4dcc5a302f76f7161499c173988fbffcda278077f32",
+      "sha256": "13eb2fbbeedd79c4edaa3a24f981a94c71c3132db92501b0fd63924ad81f0acf",
       "source": "examples/clinic-employee/package.lock.json",
-      "sourceSha256": "1626484555c931720f36b4dcc5a302f76f7161499c173988fbffcda278077f32"
+      "sourceSha256": "13eb2fbbeedd79c4edaa3a24f981a94c71c3132db92501b0fd63924ad81f0acf"
     },
     "examples/clinic-employee/snapshots/appointments.json": {
       "adapted": false,
@@ -1027,800 +1099,1101 @@
     "examples/clinic-employee/state/demo/1.0.0/appointment-record.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "8a7c50ad8136bdb3724147721e6921248dd0a8d7b21cd7253c906a189f873a06",
+      "sha256": "ddff627945aba18a33e3423bb946707413f503fb0b64ad12b8e27e04781a2501",
       "source": "examples/clinic-employee/state/demo/1.0.0/appointment-record.json",
-      "sourceSha256": "8a7c50ad8136bdb3724147721e6921248dd0a8d7b21cd7253c906a189f873a06"
+      "sourceSha256": "ddff627945aba18a33e3423bb946707413f503fb0b64ad12b8e27e04781a2501"
     },
     "examples/clinic-employee/state/demo/1.0.0/appointments-snapshot.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b6db999ae2f348be7b0c5ff09ce48f2b0585e03f94a7935fb4fe8e6ddac3a188",
+      "sha256": "779740806dfab34bc4eafdfce4d9a2bf4221df6f81fc8b8760a5cc73c747eaf4",
       "source": "examples/clinic-employee/state/demo/1.0.0/appointments-snapshot.json",
-      "sourceSha256": "b6db999ae2f348be7b0c5ff09ce48f2b0585e03f94a7935fb4fe8e6ddac3a188"
+      "sourceSha256": "779740806dfab34bc4eafdfce4d9a2bf4221df6f81fc8b8760a5cc73c747eaf4"
     },
     "examples/clinic-employee/state/demo/1.0.0/evidence.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "9464ecb8911adcd5604269f224d22a0082497a54d9d935029ee7768382d21599",
+      "sha256": "8350e5bb50f96ce9a5a3d3aaa1665067a15efc3e73df02ba6e4ca2b6c864e73c",
       "source": "examples/clinic-employee/state/demo/1.0.0/evidence.json",
-      "sourceSha256": "9464ecb8911adcd5604269f224d22a0082497a54d9d935029ee7768382d21599"
+      "sourceSha256": "8350e5bb50f96ce9a5a3d3aaa1665067a15efc3e73df02ba6e4ca2b6c864e73c"
     },
     "examples/clinic-employee/state/demo/1.0.0/fact.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "e89edd6770dfe44240f69c77c2ac3342b48438f892f507aecc83baeeeff30544",
+      "sha256": "900565594463a516c449bbb85ed3ed214b964ec7405ca4e5428fd839c1f37c85",
       "source": "examples/clinic-employee/state/demo/1.0.0/fact.json",
-      "sourceSha256": "e89edd6770dfe44240f69c77c2ac3342b48438f892f507aecc83baeeeff30544"
+      "sourceSha256": "900565594463a516c449bbb85ed3ed214b964ec7405ca4e5428fd839c1f37c85"
     },
     "examples/clinic-employee/state/demo/1.0.0/pending-run.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "85040085a3da20146fd859fc512e3f434810fed69aa792a17dec3edefb924a2a",
+      "sha256": "ef176d67125f330c71f134d227f59d05dcc349e26c7a5508ac40fe0c2626f30a",
       "source": "examples/clinic-employee/state/demo/1.0.0/pending-run.json",
-      "sourceSha256": "85040085a3da20146fd859fc512e3f434810fed69aa792a17dec3edefb924a2a"
+      "sourceSha256": "ef176d67125f330c71f134d227f59d05dcc349e26c7a5508ac40fe0c2626f30a"
     },
     "examples/clinic-employee/state/demo/1.0.0/source-receipt.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "a53efef081f6b7259198dc97e71cbedea443ce967d00d768d3437d9780d03b7d",
+      "sha256": "5468ca4d9f9044d72ade84b79819f6b4fb529f58f4a764afa5d36f18129118fa",
       "source": "examples/clinic-employee/state/demo/1.0.0/source-receipt.json",
-      "sourceSha256": "a53efef081f6b7259198dc97e71cbedea443ce967d00d768d3437d9780d03b7d"
+      "sourceSha256": "5468ca4d9f9044d72ade84b79819f6b4fb529f58f4a764afa5d36f18129118fa"
     },
     "examples/company-agent/manifest.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b2dca8e95388416decd4e1833e2c31a8010354f8a7cb25ed75bbdf872cd4f9bd",
+      "sha256": "529d262dfcb2e70b74d63ed146193d0c94602dc56d2502a8b940fce246885f6f",
       "source": "examples/company-agent/manifest.json",
-      "sourceSha256": "b2dca8e95388416decd4e1833e2c31a8010354f8a7cb25ed75bbdf872cd4f9bd"
+      "sourceSha256": "529d262dfcb2e70b74d63ed146193d0c94602dc56d2502a8b940fce246885f6f"
     },
     "examples/company-agent/objects/agent.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "fb10a89f54e7743cdc4dea109a27c7c46ea64c9767c9f495d0763d5a7e22df36",
+      "sha256": "2b80b41bd7c1c51f91d2fe0651724f316b10dce0c4cabf7059a4ec380748032c",
       "source": "examples/company-agent/objects/agent.json",
-      "sourceSha256": "fb10a89f54e7743cdc4dea109a27c7c46ea64c9767c9f495d0763d5a7e22df36"
+      "sourceSha256": "2b80b41bd7c1c51f91d2fe0651724f316b10dce0c4cabf7059a4ec380748032c"
     },
     "examples/company-agent/objects/binding.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "352be43df1d2c25d1bdd97bb01789b23d6b1cff74dcfc286ee09f59001fb26be",
+      "sha256": "715ea7f9339cad75c938d0d560f1b63dcdeff09ed7e54c06d0eaabc670bab3f5",
       "source": "examples/company-agent/objects/binding.json",
-      "sourceSha256": "352be43df1d2c25d1bdd97bb01789b23d6b1cff74dcfc286ee09f59001fb26be"
+      "sourceSha256": "715ea7f9339cad75c938d0d560f1b63dcdeff09ed7e54c06d0eaabc670bab3f5"
     },
     "examples/company-agent/objects/dna.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "2d1573c9b6c5711305706ed7d59a7a9e7d5dbefdba32fe45a5432ba9c435ef20",
+      "sha256": "876236d0478e0e307846e472dc6604a3a507481cbf69b26621cdec4ccbd73860",
       "source": "examples/company-agent/objects/dna.json",
-      "sourceSha256": "2d1573c9b6c5711305706ed7d59a7a9e7d5dbefdba32fe45a5432ba9c435ef20"
+      "sourceSha256": "876236d0478e0e307846e472dc6604a3a507481cbf69b26621cdec4ccbd73860"
     },
     "examples/company-agent/objects/environment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "a9f7d8bf1e5c69f859453f869dc6682452a48ec3595d07c68a5dff5332833b5a",
+      "sha256": "4965c44c410bc63005cbf753298265f8c2102b48340d2c3ae853f1d4c19a2bc9",
       "source": "examples/company-agent/objects/environment.json",
-      "sourceSha256": "a9f7d8bf1e5c69f859453f869dc6682452a48ec3595d07c68a5dff5332833b5a"
+      "sourceSha256": "4965c44c410bc63005cbf753298265f8c2102b48340d2c3ae853f1d4c19a2bc9"
     },
     "examples/company-agent/objects/party.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "372f793710bffa7595bde9c2c725d593a5007bb5db67fb1720466287743c2f9e",
+      "sha256": "6db8bc238bbf3e0e739642f88afaf87ee73a4a4aefc7117ddfefbedec24679fe",
       "source": "examples/company-agent/objects/party.json",
-      "sourceSha256": "372f793710bffa7595bde9c2c725d593a5007bb5db67fb1720466287743c2f9e"
+      "sourceSha256": "6db8bc238bbf3e0e739642f88afaf87ee73a4a4aefc7117ddfefbedec24679fe"
     },
     "examples/company-agent/objects/read-policy.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "f71d2b7d727841cd879ca56d9c67e7afbd8b835aa02a78e373f2d46a26ff4d1a",
+      "sha256": "1845cc46d6a08e21092046e745b36c1ebca2454566271a2e9c12694856848537",
       "source": "examples/company-agent/objects/read-policy.json",
-      "sourceSha256": "f71d2b7d727841cd879ca56d9c67e7afbd8b835aa02a78e373f2d46a26ff4d1a"
+      "sourceSha256": "1845cc46d6a08e21092046e745b36c1ebca2454566271a2e9c12694856848537"
     },
     "examples/company-agent/objects/reviewer.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "06c6b0c19661d608fffde169bfead0295eaa62afbcb6265ad9d0e2d47746f205",
+      "sha256": "4d966c7048e647b32ee38bb7f4127652b10e1824fbca5a805e7c65fb69241c86",
       "source": "examples/company-agent/objects/reviewer.json",
-      "sourceSha256": "06c6b0c19661d608fffde169bfead0295eaa62afbcb6265ad9d0e2d47746f205"
+      "sourceSha256": "4d966c7048e647b32ee38bb7f4127652b10e1824fbca5a805e7c65fb69241c86"
     },
     "examples/company-agent/objects/tool.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "a494c6a7e91ae238aed23d2847186ed462372eeddb2f0307162bcd64a3767554",
+      "sha256": "aeaa84e5c209122fe5cf62a3f8896484e0c0be678c08b6adc9e95e9b1fa4978c",
       "source": "examples/company-agent/objects/tool.json",
-      "sourceSha256": "a494c6a7e91ae238aed23d2847186ed462372eeddb2f0307162bcd64a3767554"
+      "sourceSha256": "aeaa84e5c209122fe5cf62a3f8896484e0c0be678c08b6adc9e95e9b1fa4978c"
     },
     "examples/company-agent/objects/world.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "e5b8ed2cf0e3eb26aff302ab30791d3a1a9e408457c19dbb72b7c902eb0b77ac",
+      "sha256": "c6282209594abbb2f4d117a730fe9254789e522e30440617848bb896075b05a8",
       "source": "examples/company-agent/objects/world.json",
-      "sourceSha256": "e5b8ed2cf0e3eb26aff302ab30791d3a1a9e408457c19dbb72b7c902eb0b77ac"
+      "sourceSha256": "c6282209594abbb2f4d117a730fe9254789e522e30440617848bb896075b05a8"
     },
     "examples/company-agent/package.lock.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "518ce9818c9091756256e1fc7b86d1a314ff7cdbd2999ee2295096fe36b51319",
+      "sha256": "f6b12d2cbc0ffd35c779af86c0b037f7e24bb4c72cbb172dbf53eabac1bd2e73",
       "source": "examples/company-agent/package.lock.json",
-      "sourceSha256": "518ce9818c9091756256e1fc7b86d1a314ff7cdbd2999ee2295096fe36b51319"
+      "sourceSha256": "f6b12d2cbc0ffd35c779af86c0b037f7e24bb4c72cbb172dbf53eabac1bd2e73"
     },
-    "examples/company-description/0.1.0/README.md": {
+    "examples/company-description/0.2.0/README.md": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "390b26213caabfced604083206e58e78370a5449653b168963a443fb0df3dab3",
-      "source": "examples/company-description/0.1.0/README.md",
-      "sourceSha256": "390b26213caabfced604083206e58e78370a5449653b168963a443fb0df3dab3"
+      "sha256": "065bae9b3cc6cfe595a950dfb872684dd7313b8d3fe94ee6ba274cf19b3ce1ac",
+      "source": "examples/company-description/0.2.0/README.md",
+      "sourceSha256": "065bae9b3cc6cfe595a950dfb872684dd7313b8d3fe94ee6ba274cf19b3ce1ac"
     },
-    "examples/company-description/0.1.0/README.ru.md": {
+    "examples/company-description/0.2.0/README.ru.md": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "5d0e302915dff55fc96dbccff9cdaffb4f1b60c05093534d61f5f352c52ee653",
-      "source": "examples/company-description/0.1.0/README.ru.md",
-      "sourceSha256": "5d0e302915dff55fc96dbccff9cdaffb4f1b60c05093534d61f5f352c52ee653"
+      "sha256": "265e1d583d5787748ac6a7b75235725220c8853d104ffad4536a7f41bbe683c0",
+      "source": "examples/company-description/0.2.0/README.ru.md",
+      "sourceSha256": "265e1d583d5787748ac6a7b75235725220c8853d104ffad4536a7f41bbe683c0"
     },
-    "examples/company-description/0.1.0/assessment.json": {
+    "examples/company-description/0.2.0/assessment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "11e9ee7551d56680301461cfa1643f89a489c85a0c18fa2cc573d2e6e0c91105",
-      "source": "examples/company-description/0.1.0/assessment.json",
-      "sourceSha256": "11e9ee7551d56680301461cfa1643f89a489c85a0c18fa2cc573d2e6e0c91105"
+      "sha256": "b94ffabcc91a98f57158832275188d3e7faf06f170545a91c3e828ad1b382242",
+      "source": "examples/company-description/0.2.0/assessment.json",
+      "sourceSha256": "b94ffabcc91a98f57158832275188d3e7faf06f170545a91c3e828ad1b382242"
     },
-    "examples/company-description/0.1.0/components.json": {
+    "examples/company-description/0.2.0/components.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "f08fae4fe1673ed72a75f8ba3349ace1a1af5091250f2a62b19aa9aa4708062c",
-      "source": "examples/company-description/0.1.0/components.json",
-      "sourceSha256": "f08fae4fe1673ed72a75f8ba3349ace1a1af5091250f2a62b19aa9aa4708062c"
+      "sha256": "c90a8a0701e0c17079cc3b8dfd6e7527116cb79f31d19b9c28bd7ee34fa4d4a5",
+      "source": "examples/company-description/0.2.0/components.json",
+      "sourceSha256": "c90a8a0701e0c17079cc3b8dfd6e7527116cb79f31d19b9c28bd7ee34fa4d4a5"
     },
-    "examples/company-description/0.1.0/index.json": {
+    "examples/company-description/0.2.0/index.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "d66ff80a007d92cd391f43ecc66d2a5af68ce5cc9917c50360c794b51a66b535",
-      "source": "examples/company-description/0.1.0/index.json",
-      "sourceSha256": "d66ff80a007d92cd391f43ecc66d2a5af68ce5cc9917c50360c794b51a66b535"
+      "sha256": "4e7aa4810f10c4b82c69a4ce35ed4597f7b389d796c705ddaafc4abb920e75e9",
+      "source": "examples/company-description/0.2.0/index.json",
+      "sourceSha256": "4e7aa4810f10c4b82c69a4ce35ed4597f7b389d796c705ddaafc4abb920e75e9"
     },
-    "examples/company-description/0.1.0/methods/bounded-next-step.md": {
+    "examples/company-description/0.2.0/methods/bounded-next-step.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296",
-      "source": "examples/company-description/0.1.0/methods/bounded-next-step.md",
+      "source": "examples/company-description/0.2.0/methods/bounded-next-step.md",
       "sourceSha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
     },
-    "examples/company-description/0.1.0/native/responses.json": {
+    "examples/company-description/0.2.0/native/responses.json": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "8d3dc55f50ab7e580c17b8f18ce5e8b4de3fdfb45b03fda416f062781dd69363",
-      "source": "examples/company-description/0.1.0/native/responses.json",
+      "source": "examples/company-description/0.2.0/native/responses.json",
       "sourceSha256": "8d3dc55f50ab7e580c17b8f18ce5e8b4de3fdfb45b03fda416f062781dd69363"
     },
-    "examples/company-description/0.1.0/profile.json": {
+    "examples/company-description/0.2.0/self-description.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "2178018594780280c29f5e225410e9951e75c5150b91ff75fe46de636e980b0f",
-      "source": "examples/company-description/0.1.0/profile.json",
-      "sourceSha256": "2178018594780280c29f5e225410e9951e75c5150b91ff75fe46de636e980b0f"
+      "sha256": "fe26a2b83c6fa771555850f41be6fe0a01c42dc9c83561e55a063746adc89c23",
+      "source": "examples/company-description/0.2.0/self-description.json",
+      "sourceSha256": "fe26a2b83c6fa771555850f41be6fe0a01c42dc9c83561e55a063746adc89c23"
+    },
+    "examples/context-company/COMMUNICATION.md": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "865de829c4ca4f34cdd27b9d52f10d659a543410b6ef7fe7036ab3e4419ffd20",
+      "source": "examples/context-company/COMMUNICATION.md",
+      "sourceSha256": "865de829c4ca4f34cdd27b9d52f10d659a543410b6ef7fe7036ab3e4419ffd20"
     },
     "examples/context-company/README.md": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "100e84200d7c619e56a8360a7f206fcf9107ef3c8b0bc39f1a96b256e29e8793",
+      "sha256": "9abb81e42ee4f8f65b5337399b0e367341c1a8556d3ba0fca728dc5d48462c1d",
       "source": "examples/context-company/README.md",
-      "sourceSha256": "100e84200d7c619e56a8360a7f206fcf9107ef3c8b0bc39f1a96b256e29e8793"
+      "sourceSha256": "9abb81e42ee4f8f65b5337399b0e367341c1a8556d3ba0fca728dc5d48462c1d"
     },
     "examples/context-company/manifest.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "cf7c1613c5e8ce42c962d19cfc4b513f6d7031f0e18ee7c7a02cc431fc50076e",
+      "sha256": "20b75845650348c2bbb64264873f1ed0471097537cc02ac6d196cd950d0da2b9",
       "source": "examples/context-company/manifest.json",
-      "sourceSha256": "cf7c1613c5e8ce42c962d19cfc4b513f6d7031f0e18ee7c7a02cc431fc50076e"
+      "sourceSha256": "20b75845650348c2bbb64264873f1ed0471097537cc02ac6d196cd950d0da2b9"
+    },
+    "examples/context-company/native/directory-observations.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "08cbbab3fad3b62e5846df3626bcd584091d6b1c4a713146c2bfef82366a5357",
+      "source": "examples/context-company/native/directory-observations.json",
+      "sourceSha256": "08cbbab3fad3b62e5846df3626bcd584091d6b1c4a713146c2bfef82366a5357"
+    },
+    "examples/context-company/native/route-query.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "dad2230139b7c356367132b1b9d2aa606a83191f5cf7100fa7cf091739e7467a",
+      "source": "examples/context-company/native/route-query.json",
+      "sourceSha256": "dad2230139b7c356367132b1b9d2aa606a83191f5cf7100fa7cf091739e7467a"
     },
     "examples/context-company/objects/acceptance.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "3a6c354e2595a187a3ed395e9c1f80adeb4dee94ceab469a3215b6fdb240718b",
+      "sha256": "aae317542845d8562e915eceda022939048643b22b886bcba33bec3bb81af1f7",
       "source": "examples/context-company/objects/acceptance.json",
-      "sourceSha256": "3a6c354e2595a187a3ed395e9c1f80adeb4dee94ceab469a3215b6fdb240718b"
+      "sourceSha256": "aae317542845d8562e915eceda022939048643b22b886bcba33bec3bb81af1f7"
     },
     "examples/context-company/objects/agent-support.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "c3d99cf914ac43df0b22478d17ab0a611366c430701aea66ef3fe637b2b009d6",
+      "sha256": "444af89d7cecbb2d3cd22420c2fb0e3f4a409a7d9d9891c328e25ce363416135",
       "source": "examples/context-company/objects/agent-support.json",
-      "sourceSha256": "c3d99cf914ac43df0b22478d17ab0a611366c430701aea66ef3fe637b2b009d6"
+      "sourceSha256": "444af89d7cecbb2d3cd22420c2fb0e3f4a409a7d9d9891c328e25ce363416135"
     },
     "examples/context-company/objects/assistant-support.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "bcf8be14dad407cedc4f94a168c6c77617ebae5e08509b3a500ac93847152180",
+      "sha256": "d057d2e355caed9ac8c78a676cce5b9cd2257a98f90c9af645d41ec743665268",
       "source": "examples/context-company/objects/assistant-support.json",
-      "sourceSha256": "bcf8be14dad407cedc4f94a168c6c77617ebae5e08509b3a500ac93847152180"
+      "sourceSha256": "d057d2e355caed9ac8c78a676cce5b9cd2257a98f90c9af645d41ec743665268"
     },
     "examples/context-company/objects/company.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "53e8b1d99c470c4ad07c8305852f5cdfdbaaaa359f0295e2ba24754fe909e8e2",
+      "sha256": "b8292d4028404257d66b721e3b63abc52eb9dc5de1fe97d6e36316b798c357b4",
       "source": "examples/context-company/objects/company.json",
-      "sourceSha256": "53e8b1d99c470c4ad07c8305852f5cdfdbaaaa359f0295e2ba24754fe909e8e2"
+      "sourceSha256": "b8292d4028404257d66b721e3b63abc52eb9dc5de1fe97d6e36316b798c357b4"
+    },
+    "examples/context-company/objects/coordinator-address.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "dc119ff507b4ed7b3b6ec375ce4dc31aeb85abf909b885bd939271a7e48811a3",
+      "source": "examples/context-company/objects/coordinator-address.json",
+      "sourceSha256": "dc119ff507b4ed7b3b6ec375ce4dc31aeb85abf909b885bd939271a7e48811a3"
+    },
+    "examples/context-company/objects/coordinator-contact.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "b7a2dfaa05ee6f085e1ae7c74a19be8bb8c4ca4356d9daedf791cd3b8819deeb",
+      "source": "examples/context-company/objects/coordinator-contact.json",
+      "sourceSha256": "b7a2dfaa05ee6f085e1ae7c74a19be8bb8c4ca4356d9daedf791cd3b8819deeb"
+    },
+    "examples/context-company/objects/coordinator.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "ded7d2a45e836c6a5edbc80140c1ef4bf232e3a7a9db49edd908367b4921b0dd",
+      "source": "examples/context-company/objects/coordinator.json",
+      "sourceSha256": "ded7d2a45e836c6a5edbc80140c1ef4bf232e3a7a9db49edd908367b4921b0dd"
+    },
+    "examples/context-company/objects/current-holder.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "ff080b90d8640573ca0aa2a42a51dccb4dd27578233c6ed6b00d0d2ac7167b3e",
+      "source": "examples/context-company/objects/current-holder.json",
+      "sourceSha256": "ff080b90d8640573ca0aa2a42a51dccb4dd27578233c6ed6b00d0d2ac7167b3e"
     },
     "examples/context-company/objects/dna.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "2f32d27d409b486c3d5a5cebe48697f13c9d3c2db8489b7861955427643e814c",
+      "sha256": "aba69d0a98470ced3ac9e515fa74df56e2d818b18086bc0ffb3f0d8c9cabc625",
       "source": "examples/context-company/objects/dna.json",
-      "sourceSha256": "2f32d27d409b486c3d5a5cebe48697f13c9d3c2db8489b7861955427643e814c"
+      "sourceSha256": "aba69d0a98470ced3ac9e515fa74df56e2d818b18086bc0ffb3f0d8c9cabc625"
     },
     "examples/context-company/objects/environment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "d95799d2f8098463540b945301acaa3db9f1d28176149bc09721e3a412651b0e",
+      "sha256": "28d8296223ed9dbd3a28281ddb946937698a83c44e2a26cd188fe6a42aee2e67",
       "source": "examples/context-company/objects/environment.json",
-      "sourceSha256": "d95799d2f8098463540b945301acaa3db9f1d28176149bc09721e3a412651b0e"
+      "sourceSha256": "28d8296223ed9dbd3a28281ddb946937698a83c44e2a26cd188fe6a42aee2e67"
     },
     "examples/context-company/objects/interaction.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "8ba32832b2a27ba0541ed230ede5d678337de87f829c99c5a9c47e8b65fbf3c4",
+      "sha256": "69ea13c6c67d4231e5d605e5dd9e9c2ef4dce1aa5225c2437843c61db47453e0",
       "source": "examples/context-company/objects/interaction.json",
-      "sourceSha256": "8ba32832b2a27ba0541ed230ede5d678337de87f829c99c5a9c47e8b65fbf3c4"
+      "sourceSha256": "69ea13c6c67d4231e5d605e5dd9e9c2ef4dce1aa5225c2437843c61db47453e0"
+    },
+    "examples/context-company/objects/message-policy.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "2be4c9f56f49e30c3c83d4de7c19c2442546e52e2ee9318b982dfe617cdeb3fa",
+      "source": "examples/context-company/objects/message-policy.json",
+      "sourceSha256": "2be4c9f56f49e30c3c83d4de7c19c2442546e52e2ee9318b982dfe617cdeb3fa"
     },
     "examples/context-company/objects/operator.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b5edd9ecc3e45041a3705da51a42a6f3728799ed519c486ff63338f3ec06afea",
+      "sha256": "67433bcc8df8dd331ea85385785c34e84513e555f70ab2818d433be2f410fdeb",
       "source": "examples/context-company/objects/operator.json",
-      "sourceSha256": "b5edd9ecc3e45041a3705da51a42a6f3728799ed519c486ff63338f3ec06afea"
+      "sourceSha256": "67433bcc8df8dd331ea85385785c34e84513e555f70ab2818d433be2f410fdeb"
+    },
+    "examples/context-company/objects/personal-address.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "afb78d16786ed3a8bd96b7824ea97334d7fb9ad74bfdf1313d75caf2f0898f05",
+      "source": "examples/context-company/objects/personal-address.json",
+      "sourceSha256": "afb78d16786ed3a8bd96b7824ea97334d7fb9ad74bfdf1313d75caf2f0898f05"
     },
     "examples/context-company/objects/policy.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "42fe113798f873e3e5d60fc298385ee3043673fb2683a8ac9e10e4cc5bce8e78",
+      "sha256": "33f780b6183bd9d51040334067bd6d611a0445281985c4d7b0e1fac6d1731118",
       "source": "examples/context-company/objects/policy.json",
-      "sourceSha256": "42fe113798f873e3e5d60fc298385ee3043673fb2683a8ac9e10e4cc5bce8e78"
+      "sourceSha256": "33f780b6183bd9d51040334067bd6d611a0445281985c4d7b0e1fac6d1731118"
+    },
+    "examples/context-company/objects/previous-holder.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "2005b2a70fde2efba9c03ccff402a445a30720ca0e8db977839b2ee23b52293d",
+      "source": "examples/context-company/objects/previous-holder.json",
+      "sourceSha256": "2005b2a70fde2efba9c03ccff402a445a30720ca0e8db977839b2ee23b52293d"
+    },
+    "examples/context-company/objects/record-channel.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "762dd1651bb2bb5cb9bea98a218bc6ec3fe0045a1536582bab1f2a7dfbaf1a0c",
+      "source": "examples/context-company/objects/record-channel.json",
+      "sourceSha256": "762dd1651bb2bb5cb9bea98a218bc6ec3fe0045a1536582bab1f2a7dfbaf1a0c"
     },
     "examples/context-company/objects/space-support.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "307b9c3f81c8ea79dcc166b4f79fc7d907c41afd1e96a779ae724a30d9fc3ef5",
+      "sha256": "f88eb615bbba66f3cb99a845d072a618b58034000cd94095b21b0aa745cc1df8",
       "source": "examples/context-company/objects/space-support.json",
-      "sourceSha256": "307b9c3f81c8ea79dcc166b4f79fc7d907c41afd1e96a779ae724a30d9fc3ef5"
+      "sourceSha256": "f88eb615bbba66f3cb99a845d072a618b58034000cd94095b21b0aa745cc1df8"
+    },
+    "examples/context-company/objects/successor-address.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "555fc6d68a98592c549c41a298b964d0bc477dcc207738184f89a7ac6c9c7fd6",
+      "source": "examples/context-company/objects/successor-address.json",
+      "sourceSha256": "555fc6d68a98592c549c41a298b964d0bc477dcc207738184f89a7ac6c9c7fd6"
+    },
+    "examples/context-company/objects/successor.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "538c00b8a44cbf8198bfc665fb76e263a1f8c40453caf1349095d2c8cdee42b7",
+      "source": "examples/context-company/objects/successor.json",
+      "sourceSha256": "538c00b8a44cbf8198bfc665fb76e263a1f8c40453caf1349095d2c8cdee42b7"
+    },
+    "examples/context-company/objects/unestablished-addresses.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "84b849f14ae82025486af659bcdacb2dfa3b92f3bcca79918da0d8bfd8abbcda",
+      "source": "examples/context-company/objects/unestablished-addresses.json",
+      "sourceSha256": "84b849f14ae82025486af659bcdacb2dfa3b92f3bcca79918da0d8bfd8abbcda"
     },
     "examples/context-company/objects/work.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "51065dc142509692c92b0b52c970c0122fc76c02e9fd99cd0b715c691e3c567e",
+      "sha256": "3dd0503d8e6fba91d57b5645e70c1c568817e28e50c332a3d325df0afb320cef",
       "source": "examples/context-company/objects/work.json",
-      "sourceSha256": "51065dc142509692c92b0b52c970c0122fc76c02e9fd99cd0b715c691e3c567e"
+      "sourceSha256": "3dd0503d8e6fba91d57b5645e70c1c568817e28e50c332a3d325df0afb320cef"
     },
     "examples/context-company/package.lock.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "54a53148de83b2db4d07b8c14fdf6ad1204e0aa795ae47063b0b83d779eb89bd",
+      "sha256": "9ae4abbd2da9fe35c32bcc55cf921ec646ebb21a3d9402a4f0605ff02c229405",
       "source": "examples/context-company/package.lock.json",
-      "sourceSha256": "54a53148de83b2db4d07b8c14fdf6ad1204e0aa795ae47063b0b83d779eb89bd"
+      "sourceSha256": "9ae4abbd2da9fe35c32bcc55cf921ec646ebb21a3d9402a4f0605ff02c229405"
+    },
+    "examples/context-family/COMMUNICATION.md": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "ad0b13d93e0017dc7543131b9abc713f37f5985b9aa28278e03dbb8b97a0556c",
+      "source": "examples/context-family/COMMUNICATION.md",
+      "sourceSha256": "ad0b13d93e0017dc7543131b9abc713f37f5985b9aa28278e03dbb8b97a0556c"
     },
     "examples/context-family/README.md": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "161ff4d4d22be3a4c1fb383a1baa9344244c76e2af3bcd4e45dbdd9fbff0cc93",
+      "sha256": "2280c25b997e52597ec132657804d01162985ff08b37f9338a39f1278501c97e",
       "source": "examples/context-family/README.md",
-      "sourceSha256": "161ff4d4d22be3a4c1fb383a1baa9344244c76e2af3bcd4e45dbdd9fbff0cc93"
+      "sourceSha256": "2280c25b997e52597ec132657804d01162985ff08b37f9338a39f1278501c97e"
     },
     "examples/context-family/manifest.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "90d68f8cc6fc8255b41f6b794ee674a9a60ccc9e6824bf2b6c0ec6e29079efd2",
+      "sha256": "de168c83e12f4b1a4f356b971d77732a92b729f8dc9b3beab09a06a730454ef0",
       "source": "examples/context-family/manifest.json",
-      "sourceSha256": "90d68f8cc6fc8255b41f6b794ee674a9a60ccc9e6824bf2b6c0ec6e29079efd2"
+      "sourceSha256": "de168c83e12f4b1a4f356b971d77732a92b729f8dc9b3beab09a06a730454ef0"
+    },
+    "examples/context-family/native/directory-observations.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "c278c901d8d538c4a199b7f444b90ec1f7ed685b4ab79189d2dce5d4de2fb3f9",
+      "source": "examples/context-family/native/directory-observations.json",
+      "sourceSha256": "c278c901d8d538c4a199b7f444b90ec1f7ed685b4ab79189d2dce5d4de2fb3f9"
+    },
+    "examples/context-family/native/route-query.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "c3d2d600c050ef2c44ab2f684ebe2df1f83608dce45d9bcd89714eda49a4607a",
+      "source": "examples/context-family/native/route-query.json",
+      "sourceSha256": "c3d2d600c050ef2c44ab2f684ebe2df1f83608dce45d9bcd89714eda49a4607a"
     },
     "examples/context-family/objects/acceptance.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "ff2fd8993655a6ca28416860afbed9954732cd1ff3cfc85e16961fc2a879c1ce",
+      "sha256": "2f71ac16700413d4935d79948052cf11df53f8c1adbd160251065339ac3308e9",
       "source": "examples/context-family/objects/acceptance.json",
-      "sourceSha256": "ff2fd8993655a6ca28416860afbed9954732cd1ff3cfc85e16961fc2a879c1ce"
+      "sourceSha256": "2f71ac16700413d4935d79948052cf11df53f8c1adbd160251065339ac3308e9"
     },
     "examples/context-family/objects/agent-family.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b8cc82ab2e348b1511e3ee373a792ef5cae4aecf0f338e7f59a07758505b5731",
+      "sha256": "31971a37575e2a5d104ea7e11b40be28cd32218a89e0e2b2e046530d634acb16",
       "source": "examples/context-family/objects/agent-family.json",
-      "sourceSha256": "b8cc82ab2e348b1511e3ee373a792ef5cae4aecf0f338e7f59a07758505b5731"
+      "sourceSha256": "31971a37575e2a5d104ea7e11b40be28cd32218a89e0e2b2e046530d634acb16"
     },
     "examples/context-family/objects/alexey.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "55a0f4bc8037ddda454098da10cd03b808bafbdd3abce8e099858f93118a6e6e",
+      "sha256": "344f4a7f363cc91176da39e4664be3fa879d1e47f728364b30280f594d756758",
       "source": "examples/context-family/objects/alexey.json",
-      "sourceSha256": "55a0f4bc8037ddda454098da10cd03b808bafbdd3abce8e099858f93118a6e6e"
+      "sourceSha256": "344f4a7f363cc91176da39e4664be3fa879d1e47f728364b30280f594d756758"
     },
     "examples/context-family/objects/assistant-family.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "fb0359a6cf53871bd7d526554894bedb94a53d6cf2aee2cad7e689d9d5bd6808",
+      "sha256": "f1c92d287f473065b21c02affdebb747a4d912c34d3f7dfa60df1412267aba8e",
       "source": "examples/context-family/objects/assistant-family.json",
-      "sourceSha256": "fb0359a6cf53871bd7d526554894bedb94a53d6cf2aee2cad7e689d9d5bd6808"
+      "sourceSha256": "f1c92d287f473065b21c02affdebb747a4d912c34d3f7dfa60df1412267aba8e"
+    },
+    "examples/context-family/objects/coordinator-address.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "cc2574603ad2d9af6fdbb74461ea7835959535dc5cc5d8ecd7dd762de1b2ffea",
+      "source": "examples/context-family/objects/coordinator-address.json",
+      "sourceSha256": "cc2574603ad2d9af6fdbb74461ea7835959535dc5cc5d8ecd7dd762de1b2ffea"
+    },
+    "examples/context-family/objects/coordinator-contact.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "4891d44075eee712ed659476c6d1278810e2099f207e76e58be78cdf95971d08",
+      "source": "examples/context-family/objects/coordinator-contact.json",
+      "sourceSha256": "4891d44075eee712ed659476c6d1278810e2099f207e76e58be78cdf95971d08"
+    },
+    "examples/context-family/objects/coordinator.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "609c69a321f8dfd6e29f3b3a925f87b3beda683130650618d30e90bce7040b41",
+      "source": "examples/context-family/objects/coordinator.json",
+      "sourceSha256": "609c69a321f8dfd6e29f3b3a925f87b3beda683130650618d30e90bce7040b41"
+    },
+    "examples/context-family/objects/current-holder.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "3c6edc8dafdc836fc2f88d2e289ca544fc3047e106e4d327cbf7198d01612149",
+      "source": "examples/context-family/objects/current-holder.json",
+      "sourceSha256": "3c6edc8dafdc836fc2f88d2e289ca544fc3047e106e4d327cbf7198d01612149"
     },
     "examples/context-family/objects/dna.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "d8dc25fb981e2b28b40218137a0e09e005d7fbba6a1610256475d52151b2f2aa",
+      "sha256": "70578a8f829cacabed83299f2f25467c08433510be3b0daa87046d115e3f1161",
       "source": "examples/context-family/objects/dna.json",
-      "sourceSha256": "d8dc25fb981e2b28b40218137a0e09e005d7fbba6a1610256475d52151b2f2aa"
+      "sourceSha256": "70578a8f829cacabed83299f2f25467c08433510be3b0daa87046d115e3f1161"
     },
     "examples/context-family/objects/environment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "66d6f86f494396e4b808d0a26eddc5b55bb7c53f099fcba5d810ad8dc5e30d07",
+      "sha256": "ac5cee15782657cc4baa1ce636164432224417f2f9f59d80e73a00f924b8ff75",
       "source": "examples/context-family/objects/environment.json",
-      "sourceSha256": "66d6f86f494396e4b808d0a26eddc5b55bb7c53f099fcba5d810ad8dc5e30d07"
+      "sourceSha256": "ac5cee15782657cc4baa1ce636164432224417f2f9f59d80e73a00f924b8ff75"
     },
     "examples/context-family/objects/family.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "ef2af08e6e56c03d85eb752842dfc16d94034a057962a978bb70e051bb0d6156",
+      "sha256": "c3222cff29be77c264f654dac2a32f9fe4c082f2368ef2fce8961a42d132e588",
       "source": "examples/context-family/objects/family.json",
-      "sourceSha256": "ef2af08e6e56c03d85eb752842dfc16d94034a057962a978bb70e051bb0d6156"
+      "sourceSha256": "c3222cff29be77c264f654dac2a32f9fe4c082f2368ef2fce8961a42d132e588"
     },
     "examples/context-family/objects/interaction.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "5eae7d70e7057b6384f80e1ea6f3954b56ffa856024786079c3331a50fc262d8",
+      "sha256": "d4caadf0fd3879d30fd86dbb005ff614ed0486b67f455c8f2b242710f9f60515",
       "source": "examples/context-family/objects/interaction.json",
-      "sourceSha256": "5eae7d70e7057b6384f80e1ea6f3954b56ffa856024786079c3331a50fc262d8"
+      "sourceSha256": "d4caadf0fd3879d30fd86dbb005ff614ed0486b67f455c8f2b242710f9f60515"
+    },
+    "examples/context-family/objects/message-policy.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "6f2e088f7b7276915df602095fe4b7591343efd83d66929316d1499184a579af",
+      "source": "examples/context-family/objects/message-policy.json",
+      "sourceSha256": "6f2e088f7b7276915df602095fe4b7591343efd83d66929316d1499184a579af"
     },
     "examples/context-family/objects/nina.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "4fb78ae5cfcb4e927b473a374d4a6925debac437383b8443a97cd072dd5bc865",
+      "sha256": "1014e34c5ab21e8713fb8d29e0e8652ac93abdcfa0ff42d78758a5ab29295eac",
       "source": "examples/context-family/objects/nina.json",
-      "sourceSha256": "4fb78ae5cfcb4e927b473a374d4a6925debac437383b8443a97cd072dd5bc865"
+      "sourceSha256": "1014e34c5ab21e8713fb8d29e0e8652ac93abdcfa0ff42d78758a5ab29295eac"
+    },
+    "examples/context-family/objects/personal-address.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "c7a9a65657fc531d1162796dd6ff935010e5a1bedda0dfe1b32324a0dccc518a",
+      "source": "examples/context-family/objects/personal-address.json",
+      "sourceSha256": "c7a9a65657fc531d1162796dd6ff935010e5a1bedda0dfe1b32324a0dccc518a"
     },
     "examples/context-family/objects/policy.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "aaa9faf27170438ad63d3f9d12b9e80ed32b24e4561dffe32f84c2085263d194",
+      "sha256": "8cd293e60ead0703ab1181561fe44d997eb14dbf24e1106793f61bba9e5904c9",
       "source": "examples/context-family/objects/policy.json",
-      "sourceSha256": "aaa9faf27170438ad63d3f9d12b9e80ed32b24e4561dffe32f84c2085263d194"
+      "sourceSha256": "8cd293e60ead0703ab1181561fe44d997eb14dbf24e1106793f61bba9e5904c9"
+    },
+    "examples/context-family/objects/previous-holder.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "c1aeb89899b8df41790869062359c89c035a56e81f203da747e74afb5a36caeb",
+      "source": "examples/context-family/objects/previous-holder.json",
+      "sourceSha256": "c1aeb89899b8df41790869062359c89c035a56e81f203da747e74afb5a36caeb"
+    },
+    "examples/context-family/objects/record-channel.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "ce9ddca2587fc10904df1dfcbf6316ed08f9dc2c92a9809571066afbefdeb262",
+      "source": "examples/context-family/objects/record-channel.json",
+      "sourceSha256": "ce9ddca2587fc10904df1dfcbf6316ed08f9dc2c92a9809571066afbefdeb262"
     },
     "examples/context-family/objects/space-family.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b717cfbe69f4f371d2285bf5f582f2b3db3aa2d97a4fd4765b46dce61bb4e3cf",
+      "sha256": "219e8a8483797d17b513584d6b30fabf90aa14d4873997c90ad5ba461e2e3e23",
       "source": "examples/context-family/objects/space-family.json",
-      "sourceSha256": "b717cfbe69f4f371d2285bf5f582f2b3db3aa2d97a4fd4765b46dce61bb4e3cf"
+      "sourceSha256": "219e8a8483797d17b513584d6b30fabf90aa14d4873997c90ad5ba461e2e3e23"
+    },
+    "examples/context-family/objects/successor-address.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "c0d42937e3d670e4fc8408c277d69e668296d54299ac24e84dba9f2ed968c06e",
+      "source": "examples/context-family/objects/successor-address.json",
+      "sourceSha256": "c0d42937e3d670e4fc8408c277d69e668296d54299ac24e84dba9f2ed968c06e"
+    },
+    "examples/context-family/objects/successor.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "6368006d49ee504ca4560d8780faf1c3e0e2f1a9f616d2a05733a7b0affd20ea",
+      "source": "examples/context-family/objects/successor.json",
+      "sourceSha256": "6368006d49ee504ca4560d8780faf1c3e0e2f1a9f616d2a05733a7b0affd20ea"
+    },
+    "examples/context-family/objects/unestablished-addresses.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "bbe2ef99754869046f84811bbab97e55ccb5b4559c8a3eca39ebe89d5cc510bd",
+      "source": "examples/context-family/objects/unestablished-addresses.json",
+      "sourceSha256": "bbe2ef99754869046f84811bbab97e55ccb5b4559c8a3eca39ebe89d5cc510bd"
     },
     "examples/context-family/objects/work.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "36bcee993b4927a497f84aa86e09d0bed8ddc3f0c1f2a7b535fdd144aa7c013c",
+      "sha256": "ac116368a6f4be2f73df499805cb873b162cdacfe65b1622cf5df410695688e3",
       "source": "examples/context-family/objects/work.json",
-      "sourceSha256": "36bcee993b4927a497f84aa86e09d0bed8ddc3f0c1f2a7b535fdd144aa7c013c"
+      "sourceSha256": "ac116368a6f4be2f73df499805cb873b162cdacfe65b1622cf5df410695688e3"
     },
     "examples/context-family/package.lock.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "3125303c2906d35394b235362fe516b77e668a7555454665486fda5ec615d3d5",
+      "sha256": "7ce048b458461d48939719717a72486476393c5d5911873e722d591cd01d0bfb",
       "source": "examples/context-family/package.lock.json",
-      "sourceSha256": "3125303c2906d35394b235362fe516b77e668a7555454665486fda5ec615d3d5"
+      "sourceSha256": "7ce048b458461d48939719717a72486476393c5d5911873e722d591cd01d0bfb"
+    },
+    "examples/context-personal/COMMUNICATION.md": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "d78c53bc41139ec0727258ee628e62ece287b654a974c2e851a2d0548b9dd7bc",
+      "source": "examples/context-personal/COMMUNICATION.md",
+      "sourceSha256": "d78c53bc41139ec0727258ee628e62ece287b654a974c2e851a2d0548b9dd7bc"
     },
     "examples/context-personal/README.md": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "ad53d2e3302c74c052d789877f6b54bef2e8fd10c9ef22eb5d298cb0adb4f3bb",
+      "sha256": "962c7b8f41d8ee33ad491330dec095e90a134d666aa7b689a7c50d9c2da1ae26",
       "source": "examples/context-personal/README.md",
-      "sourceSha256": "ad53d2e3302c74c052d789877f6b54bef2e8fd10c9ef22eb5d298cb0adb4f3bb"
+      "sourceSha256": "962c7b8f41d8ee33ad491330dec095e90a134d666aa7b689a7c50d9c2da1ae26"
     },
     "examples/context-personal/manifest.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "7cbf95221e2ac1d8b2d13bd8061b791b96da291e92bf0049be79d2eddd02adcf",
+      "sha256": "19529f8f86d4a7f85b4f32ff666f8ea25162d0a1204502a48894a04428fb9cc4",
       "source": "examples/context-personal/manifest.json",
-      "sourceSha256": "7cbf95221e2ac1d8b2d13bd8061b791b96da291e92bf0049be79d2eddd02adcf"
+      "sourceSha256": "19529f8f86d4a7f85b4f32ff666f8ea25162d0a1204502a48894a04428fb9cc4"
+    },
+    "examples/context-personal/native/directory-observations.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "1a4d84d51cc0eec7a81e29edd73228aef131ccea1a59e309992dfd27911004df",
+      "source": "examples/context-personal/native/directory-observations.json",
+      "sourceSha256": "1a4d84d51cc0eec7a81e29edd73228aef131ccea1a59e309992dfd27911004df"
+    },
+    "examples/context-personal/native/route-query.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "797a1180c1e109127ba388cb61270088595fed0c3ba14eea843415822a8442cf",
+      "source": "examples/context-personal/native/route-query.json",
+      "sourceSha256": "797a1180c1e109127ba388cb61270088595fed0c3ba14eea843415822a8442cf"
     },
     "examples/context-personal/objects/acceptance.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "cfe1ab1c2aaa34d25cdef400dfe24ef94ff970c9a05641e7e540cb8d43879e84",
+      "sha256": "c29e0535272e89613ab84438888d1984349290e36e19e730aaf73e6d70a05bbb",
       "source": "examples/context-personal/objects/acceptance.json",
-      "sourceSha256": "cfe1ab1c2aaa34d25cdef400dfe24ef94ff970c9a05641e7e540cb8d43879e84"
+      "sourceSha256": "c29e0535272e89613ab84438888d1984349290e36e19e730aaf73e6d70a05bbb"
     },
     "examples/context-personal/objects/agent-personal.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "3e34197ebb34948a94b0065492eb5c46cc48648be7ba7cb42941f76d777293b2",
+      "sha256": "b186a4a450283d07842e2914e187d5d9f0907c5bf9c0cb8df028cb2b57b96b34",
       "source": "examples/context-personal/objects/agent-personal.json",
-      "sourceSha256": "3e34197ebb34948a94b0065492eb5c46cc48648be7ba7cb42941f76d777293b2"
+      "sourceSha256": "b186a4a450283d07842e2914e187d5d9f0907c5bf9c0cb8df028cb2b57b96b34"
     },
     "examples/context-personal/objects/assistant-personal.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "eedacdb471f1a51f669e5f89e53aaf6b1068db0460b7ef631605ab498c4dce07",
+      "sha256": "5bc82c04890cacf34d1c6221ca857173837064e05c0494aa6e06083c94184097",
       "source": "examples/context-personal/objects/assistant-personal.json",
-      "sourceSha256": "eedacdb471f1a51f669e5f89e53aaf6b1068db0460b7ef631605ab498c4dce07"
+      "sourceSha256": "5bc82c04890cacf34d1c6221ca857173837064e05c0494aa6e06083c94184097"
+    },
+    "examples/context-personal/objects/coordinator-address.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "96313bcf4ef9125a94949be4245e7b3c94d7060ab4528e97e3fd31c0f2ca1295",
+      "source": "examples/context-personal/objects/coordinator-address.json",
+      "sourceSha256": "96313bcf4ef9125a94949be4245e7b3c94d7060ab4528e97e3fd31c0f2ca1295"
+    },
+    "examples/context-personal/objects/coordinator-contact.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "9a3fdbe51808e15d137aecc57626bf7032f79fa26fc406e664d522c975a98bc5",
+      "source": "examples/context-personal/objects/coordinator-contact.json",
+      "sourceSha256": "9a3fdbe51808e15d137aecc57626bf7032f79fa26fc406e664d522c975a98bc5"
+    },
+    "examples/context-personal/objects/coordinator.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "7b2cb6a3dc0c9529143b02d69f98f8d38bb6c8a1af15e042e472ff02def9b560",
+      "source": "examples/context-personal/objects/coordinator.json",
+      "sourceSha256": "7b2cb6a3dc0c9529143b02d69f98f8d38bb6c8a1af15e042e472ff02def9b560"
+    },
+    "examples/context-personal/objects/current-holder.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "1078b481b7b4a51355d3db8d216735c3802d84adc84d8df6cd221ae204e131f3",
+      "source": "examples/context-personal/objects/current-holder.json",
+      "sourceSha256": "1078b481b7b4a51355d3db8d216735c3802d84adc84d8df6cd221ae204e131f3"
     },
     "examples/context-personal/objects/dna.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "abe36a86d6dd905350398a71ac58d861f083870055dd6579e585843b782ba776",
+      "sha256": "e9427cf5d4b680b9b82a0a1281786f8e83dd13ea208d0dedef6dec6a7770242a",
       "source": "examples/context-personal/objects/dna.json",
-      "sourceSha256": "abe36a86d6dd905350398a71ac58d861f083870055dd6579e585843b782ba776"
+      "sourceSha256": "e9427cf5d4b680b9b82a0a1281786f8e83dd13ea208d0dedef6dec6a7770242a"
     },
     "examples/context-personal/objects/environment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "97777363d4662bf7e284562abc0c074b98ea74db4c79b83206bb145a426afa1b",
+      "sha256": "6568fd5b13d8f47f6c865c7901b3f13d9c5f24154f3537b9131aefc7cccdf46f",
       "source": "examples/context-personal/objects/environment.json",
-      "sourceSha256": "97777363d4662bf7e284562abc0c074b98ea74db4c79b83206bb145a426afa1b"
+      "sourceSha256": "6568fd5b13d8f47f6c865c7901b3f13d9c5f24154f3537b9131aefc7cccdf46f"
     },
     "examples/context-personal/objects/ilya.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "a87300e8be37db496c6375a62aa5394d0c2484ffe63d9e930393dc0a6c7449d8",
+      "sha256": "aea2721d59b6340d709500e14d8db88191fe578860994b31bf83b751cef4c1a1",
       "source": "examples/context-personal/objects/ilya.json",
-      "sourceSha256": "a87300e8be37db496c6375a62aa5394d0c2484ffe63d9e930393dc0a6c7449d8"
+      "sourceSha256": "aea2721d59b6340d709500e14d8db88191fe578860994b31bf83b751cef4c1a1"
     },
     "examples/context-personal/objects/interaction.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "3f57630bbf7ecb8530a747e92909fcd8be45a0d14bae2980a1be6a251e5a6dd8",
+      "sha256": "56d221e29f36b3537bae2b0d578c51da18fb1bde2f19a8ac166b976a733807e3",
       "source": "examples/context-personal/objects/interaction.json",
-      "sourceSha256": "3f57630bbf7ecb8530a747e92909fcd8be45a0d14bae2980a1be6a251e5a6dd8"
+      "sourceSha256": "56d221e29f36b3537bae2b0d578c51da18fb1bde2f19a8ac166b976a733807e3"
     },
     "examples/context-personal/objects/marina.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "5fa040a306557e83a78004c0e62090dce7cc893188628f18b94089fa5a12e290",
+      "sha256": "aee3f39e29489adeda9f4730c78d863475efed66da8387fdbfdceb2393f1cd7b",
       "source": "examples/context-personal/objects/marina.json",
-      "sourceSha256": "5fa040a306557e83a78004c0e62090dce7cc893188628f18b94089fa5a12e290"
+      "sourceSha256": "aee3f39e29489adeda9f4730c78d863475efed66da8387fdbfdceb2393f1cd7b"
+    },
+    "examples/context-personal/objects/message-policy.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "c3addb5a21c8663a6081a5eb49690daaa41444910254fd4ea660fa0b91ed14fa",
+      "source": "examples/context-personal/objects/message-policy.json",
+      "sourceSha256": "c3addb5a21c8663a6081a5eb49690daaa41444910254fd4ea660fa0b91ed14fa"
+    },
+    "examples/context-personal/objects/personal-address.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "d5f25aa1dd96a20b25a1f02e65f8f028c32cbee3adb8294067a07abf3886d43e",
+      "source": "examples/context-personal/objects/personal-address.json",
+      "sourceSha256": "d5f25aa1dd96a20b25a1f02e65f8f028c32cbee3adb8294067a07abf3886d43e"
     },
     "examples/context-personal/objects/policy.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "bf6d75ba0c943a67c8847864b62ebd7e32a05a76ad4bcf144601e75ed850cf1e",
+      "sha256": "3cd819404ef8bcf7aea63f5a5c744164cc7b4855263922a53a0ad26dbef7e97b",
       "source": "examples/context-personal/objects/policy.json",
-      "sourceSha256": "bf6d75ba0c943a67c8847864b62ebd7e32a05a76ad4bcf144601e75ed850cf1e"
+      "sourceSha256": "3cd819404ef8bcf7aea63f5a5c744164cc7b4855263922a53a0ad26dbef7e97b"
+    },
+    "examples/context-personal/objects/previous-holder.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "816ef0fd33ae7817f2e2cba247861c016a0b0f6da86bb680726b7f5f05572d18",
+      "source": "examples/context-personal/objects/previous-holder.json",
+      "sourceSha256": "816ef0fd33ae7817f2e2cba247861c016a0b0f6da86bb680726b7f5f05572d18"
+    },
+    "examples/context-personal/objects/record-channel.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "39c992f8d471c3324d7e2e8cddca3436a66dbef542664ab26369437fc04b6bb3",
+      "source": "examples/context-personal/objects/record-channel.json",
+      "sourceSha256": "39c992f8d471c3324d7e2e8cddca3436a66dbef542664ab26369437fc04b6bb3"
     },
     "examples/context-personal/objects/space-marina.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "48b66d83d720e27e83b2e34991196a6c94188a64e270d7ea96a41d782ff31a1c",
+      "sha256": "97982c61061cd4b014946ae11c3aa92667210d4ea5ef549a6bd51bb10592a7eb",
       "source": "examples/context-personal/objects/space-marina.json",
-      "sourceSha256": "48b66d83d720e27e83b2e34991196a6c94188a64e270d7ea96a41d782ff31a1c"
+      "sourceSha256": "97982c61061cd4b014946ae11c3aa92667210d4ea5ef549a6bd51bb10592a7eb"
+    },
+    "examples/context-personal/objects/successor-address.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "4ded7e2dde0680e9edc733a76146b278b361d0800fb4ceed56d537a15003b973",
+      "source": "examples/context-personal/objects/successor-address.json",
+      "sourceSha256": "4ded7e2dde0680e9edc733a76146b278b361d0800fb4ceed56d537a15003b973"
+    },
+    "examples/context-personal/objects/successor.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "81a0ce45ef49a9a5f3a07e7c0ca51ffde1f858746ab44f433a114f9c2d33612b",
+      "source": "examples/context-personal/objects/successor.json",
+      "sourceSha256": "81a0ce45ef49a9a5f3a07e7c0ca51ffde1f858746ab44f433a114f9c2d33612b"
+    },
+    "examples/context-personal/objects/unestablished-addresses.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "ddc4523273832570bcfa65366dfa4175f99f32c8e1e88f60ed54537432989a9d",
+      "source": "examples/context-personal/objects/unestablished-addresses.json",
+      "sourceSha256": "ddc4523273832570bcfa65366dfa4175f99f32c8e1e88f60ed54537432989a9d"
     },
     "examples/context-personal/objects/work.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "3f733b9fc2b2b3b4cb82af209d86b67dfc3954a103f7836e7ab4bbd06a74feaa",
+      "sha256": "b58ab6a4043d4e9e5d45d53546afc2436bba82ae7f99d731416532343839f484",
       "source": "examples/context-personal/objects/work.json",
-      "sourceSha256": "3f733b9fc2b2b3b4cb82af209d86b67dfc3954a103f7836e7ab4bbd06a74feaa"
+      "sourceSha256": "b58ab6a4043d4e9e5d45d53546afc2436bba82ae7f99d731416532343839f484"
     },
     "examples/context-personal/package.lock.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "95d4d9199aba75f633369c8c2532374d2bb982e636f38056c105844a5255c8bb",
+      "sha256": "c8f95e4909a3c57dec4bfbb02c1845e75aa578225cc84d7aceff9495f8f4b85b",
       "source": "examples/context-personal/package.lock.json",
-      "sourceSha256": "95d4d9199aba75f633369c8c2532374d2bb982e636f38056c105844a5255c8bb"
+      "sourceSha256": "c8f95e4909a3c57dec4bfbb02c1845e75aa578225cc84d7aceff9495f8f4b85b"
     },
     "examples/family-agent/manifest.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "21ea3a6061c5028a2c0aaa410dfaf3cb0977ab604876c6e2f7e02191deaabf46",
+      "sha256": "8eae4552ca98423bef881b3769b03bd2f60a74ebceb011d408cebae137c9df48",
       "source": "examples/family-agent/manifest.json",
-      "sourceSha256": "21ea3a6061c5028a2c0aaa410dfaf3cb0977ab604876c6e2f7e02191deaabf46"
+      "sourceSha256": "8eae4552ca98423bef881b3769b03bd2f60a74ebceb011d408cebae137c9df48"
     },
     "examples/family-agent/objects/agent.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "e6b62f4faf132bcc0cf30f3efa627da70aa62dcaea47a7fb0bfe23769f40717c",
+      "sha256": "016d7ca89e5c3c58a7c127ce9d97f37afba3b84e942a7bd98b044dc266acf1fc",
       "source": "examples/family-agent/objects/agent.json",
-      "sourceSha256": "e6b62f4faf132bcc0cf30f3efa627da70aa62dcaea47a7fb0bfe23769f40717c"
+      "sourceSha256": "016d7ca89e5c3c58a7c127ce9d97f37afba3b84e942a7bd98b044dc266acf1fc"
     },
     "examples/family-agent/objects/binding.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "d5aa7ea1c395dca8d0118e53b533288d1f41f810e859c4bd2138c317a0620407",
+      "sha256": "2ee8bb0990e487d815c11e797e703c6b9f7a156a3eaff5f97ae32a31715a2f4b",
       "source": "examples/family-agent/objects/binding.json",
-      "sourceSha256": "d5aa7ea1c395dca8d0118e53b533288d1f41f810e859c4bd2138c317a0620407"
+      "sourceSha256": "2ee8bb0990e487d815c11e797e703c6b9f7a156a3eaff5f97ae32a31715a2f4b"
     },
     "examples/family-agent/objects/dna.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "6201e79b2aab026b7a4935bf5b1f18ca9b694308ab68d1295743019cea67e05c",
+      "sha256": "fce36a8ce36b85f03189db62e4f98ccf4ad0243302c0688869ed43fae4997638",
       "source": "examples/family-agent/objects/dna.json",
-      "sourceSha256": "6201e79b2aab026b7a4935bf5b1f18ca9b694308ab68d1295743019cea67e05c"
+      "sourceSha256": "fce36a8ce36b85f03189db62e4f98ccf4ad0243302c0688869ed43fae4997638"
     },
     "examples/family-agent/objects/environment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "92a76a857b0a79a533bb7a58b90dc40d543bee2737ad6ec07f5c20a1902b4448",
+      "sha256": "59fdcaba65ede20e8415677b02538eddc2f7cb13fc9f14ed041b95c8b7544c6c",
       "source": "examples/family-agent/objects/environment.json",
-      "sourceSha256": "92a76a857b0a79a533bb7a58b90dc40d543bee2737ad6ec07f5c20a1902b4448"
+      "sourceSha256": "59fdcaba65ede20e8415677b02538eddc2f7cb13fc9f14ed041b95c8b7544c6c"
     },
     "examples/family-agent/objects/party.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "e83e146888ec79ba88c812f8d7578f628906c7bb7bb30c8e46795cbe9d3a4645",
+      "sha256": "7cd678dc8e1b2802aec08523773c559916b7d896e00b907f1adcee9d8b3973ec",
       "source": "examples/family-agent/objects/party.json",
-      "sourceSha256": "e83e146888ec79ba88c812f8d7578f628906c7bb7bb30c8e46795cbe9d3a4645"
+      "sourceSha256": "7cd678dc8e1b2802aec08523773c559916b7d896e00b907f1adcee9d8b3973ec"
     },
     "examples/family-agent/objects/read-policy.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "d67ea6b1f0eeb7bb5d23804e2d360e3319d226064639ca14cdf384f8740939b9",
+      "sha256": "be9fbe0b0099bf6f2f70f2a7244f73ad6d95284c07a7e3b39e570d6b78993873",
       "source": "examples/family-agent/objects/read-policy.json",
-      "sourceSha256": "d67ea6b1f0eeb7bb5d23804e2d360e3319d226064639ca14cdf384f8740939b9"
+      "sourceSha256": "be9fbe0b0099bf6f2f70f2a7244f73ad6d95284c07a7e3b39e570d6b78993873"
     },
     "examples/family-agent/objects/reviewer.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "8488e76bef19483e6d49974b1da148822cdcd9f465edb99c34b299d3d61270e8",
+      "sha256": "f8817d9dbac84b46b8d5d1bd8b53fa4b7aa645be33caf71312156e9af517acdc",
       "source": "examples/family-agent/objects/reviewer.json",
-      "sourceSha256": "8488e76bef19483e6d49974b1da148822cdcd9f465edb99c34b299d3d61270e8"
+      "sourceSha256": "f8817d9dbac84b46b8d5d1bd8b53fa4b7aa645be33caf71312156e9af517acdc"
     },
     "examples/family-agent/objects/tool.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "9eaff46ff6d6521f9a4111d18636dfc47d6e144e4e16545fad3b9cc6906b1829",
+      "sha256": "03ee48ede3a23a69914f7c3b9448aa9d6be14f8f0e8b7e18ba894477c4b4913e",
       "source": "examples/family-agent/objects/tool.json",
-      "sourceSha256": "9eaff46ff6d6521f9a4111d18636dfc47d6e144e4e16545fad3b9cc6906b1829"
+      "sourceSha256": "03ee48ede3a23a69914f7c3b9448aa9d6be14f8f0e8b7e18ba894477c4b4913e"
     },
     "examples/family-agent/objects/world.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "1a4ba5a99555d5fb499c80bb3f6f09ac00179574b2fc2c5727691ac96a38cf37",
+      "sha256": "6796d96a8198b729ed4a10230a78f11bac9dd93bf706c50cba503b598d6ad1a6",
       "source": "examples/family-agent/objects/world.json",
-      "sourceSha256": "1a4ba5a99555d5fb499c80bb3f6f09ac00179574b2fc2c5727691ac96a38cf37"
+      "sourceSha256": "6796d96a8198b729ed4a10230a78f11bac9dd93bf706c50cba503b598d6ad1a6"
     },
     "examples/family-agent/package.lock.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "809dcbf834e489f00cfbb3ada72ea5dcc47a2c25afbb19e481146f396c15de41",
+      "sha256": "6ce02a5f611d78f9021688b559241904533e06b0c68ec7ca93e6f5f5985cff0c",
       "source": "examples/family-agent/package.lock.json",
-      "sourceSha256": "809dcbf834e489f00cfbb3ada72ea5dcc47a2c25afbb19e481146f396c15de41"
+      "sourceSha256": "6ce02a5f611d78f9021688b559241904533e06b0c68ec7ca93e6f5f5985cff0c"
     },
-    "examples/family-description/0.1.0/README.md": {
+    "examples/family-description/0.2.0/README.md": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "f916dd0a26da127b5c6cfd7438826f798c013904f6a0111ee4c1bdd1f1635a6d",
-      "source": "examples/family-description/0.1.0/README.md",
-      "sourceSha256": "f916dd0a26da127b5c6cfd7438826f798c013904f6a0111ee4c1bdd1f1635a6d"
+      "sha256": "3cc9418999403ff87539ae3f797bb81bfd0781c5e5148c198ef63c729b625a33",
+      "source": "examples/family-description/0.2.0/README.md",
+      "sourceSha256": "3cc9418999403ff87539ae3f797bb81bfd0781c5e5148c198ef63c729b625a33"
     },
-    "examples/family-description/0.1.0/README.ru.md": {
+    "examples/family-description/0.2.0/README.ru.md": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "4a9a34a687c532f0ee97af74c13ed304c1c0383a58582147b5b7e2206860bc97",
-      "source": "examples/family-description/0.1.0/README.ru.md",
-      "sourceSha256": "4a9a34a687c532f0ee97af74c13ed304c1c0383a58582147b5b7e2206860bc97"
+      "sha256": "70e1c636235062afcb51b24b2481ed5f57d91b1238fde70f214ada7f846be566",
+      "source": "examples/family-description/0.2.0/README.ru.md",
+      "sourceSha256": "70e1c636235062afcb51b24b2481ed5f57d91b1238fde70f214ada7f846be566"
     },
-    "examples/family-description/0.1.0/assessment.json": {
+    "examples/family-description/0.2.0/assessment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "e848efa3d246bd77d85386d34be6f07a6d5eaef54d2e7af8d49936656bfc2cc9",
-      "source": "examples/family-description/0.1.0/assessment.json",
-      "sourceSha256": "e848efa3d246bd77d85386d34be6f07a6d5eaef54d2e7af8d49936656bfc2cc9"
+      "sha256": "4fba7ae363fb528fe29620923ba963e1570e2d95ad0b0ccc78b4dbf6cb20dcbb",
+      "source": "examples/family-description/0.2.0/assessment.json",
+      "sourceSha256": "4fba7ae363fb528fe29620923ba963e1570e2d95ad0b0ccc78b4dbf6cb20dcbb"
     },
-    "examples/family-description/0.1.0/components.json": {
+    "examples/family-description/0.2.0/components.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "1b617cc508dd6dbb70c1d0480b17cc64b406dd9d3e51402606601ede8b3b9581",
-      "source": "examples/family-description/0.1.0/components.json",
-      "sourceSha256": "1b617cc508dd6dbb70c1d0480b17cc64b406dd9d3e51402606601ede8b3b9581"
+      "sha256": "7deb0fce1b0ed5f1215c6cf8465c958ec96530247d415adb71576fea233d2363",
+      "source": "examples/family-description/0.2.0/components.json",
+      "sourceSha256": "7deb0fce1b0ed5f1215c6cf8465c958ec96530247d415adb71576fea233d2363"
     },
-    "examples/family-description/0.1.0/index.json": {
+    "examples/family-description/0.2.0/index.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b73a38703e01ecefe4fa4f6a9f6e411195edf7e817de299b017b9c4871bd3093",
-      "source": "examples/family-description/0.1.0/index.json",
-      "sourceSha256": "b73a38703e01ecefe4fa4f6a9f6e411195edf7e817de299b017b9c4871bd3093"
+      "sha256": "1f5d52cfe3a851b206fe51e022dbb070347f91afcc9417ce5d89066d35582d87",
+      "source": "examples/family-description/0.2.0/index.json",
+      "sourceSha256": "1f5d52cfe3a851b206fe51e022dbb070347f91afcc9417ce5d89066d35582d87"
     },
-    "examples/family-description/0.1.0/methods/bounded-next-step.md": {
+    "examples/family-description/0.2.0/methods/bounded-next-step.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296",
-      "source": "examples/family-description/0.1.0/methods/bounded-next-step.md",
+      "source": "examples/family-description/0.2.0/methods/bounded-next-step.md",
       "sourceSha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
     },
-    "examples/family-description/0.1.0/native/responses.json": {
+    "examples/family-description/0.2.0/native/responses.json": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49",
-      "source": "examples/family-description/0.1.0/native/responses.json",
+      "source": "examples/family-description/0.2.0/native/responses.json",
       "sourceSha256": "84686114d310dbe090fef2581545617352e0a51c3aac6e344a8cbde793127c49"
     },
-    "examples/family-description/0.1.0/profile.json": {
+    "examples/family-description/0.2.0/self-description.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "fd2a9783e2f3c96917d8df50f111fcd2a9d3386397e939acbda9fe096cdbaf17",
-      "source": "examples/family-description/0.1.0/profile.json",
-      "sourceSha256": "fd2a9783e2f3c96917d8df50f111fcd2a9d3386397e939acbda9fe096cdbaf17"
+      "sha256": "d43d76cd70a3e4b4f9b7b89fc7dc655ea048a0156aeabfe9f5fc1e75eae04899",
+      "source": "examples/family-description/0.2.0/self-description.json",
+      "sourceSha256": "d43d76cd70a3e4b4f9b7b89fc7dc655ea048a0156aeabfe9f5fc1e75eae04899"
+    },
+    "examples/glossary-extension/glossary.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "c20fe313ad0bea44fad31160fa544be0e5bd2ed828f7802c0356d26fc2735cb4",
+      "source": "examples/glossary-extension/glossary.json",
+      "sourceSha256": "c20fe313ad0bea44fad31160fa544be0e5bd2ed828f7802c0356d26fc2735cb4"
     },
     "examples/personal-agent/manifest.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "854f0fe702358f400a5ca810c8d2b67b38174515235c63b7c8bbe817d49f5fc8",
+      "sha256": "fed50b8a353b6ca52a6027561d18c607c283534666e5f966f4b477d8c27748a3",
       "source": "examples/personal-agent/manifest.json",
-      "sourceSha256": "854f0fe702358f400a5ca810c8d2b67b38174515235c63b7c8bbe817d49f5fc8"
+      "sourceSha256": "fed50b8a353b6ca52a6027561d18c607c283534666e5f966f4b477d8c27748a3"
     },
     "examples/personal-agent/objects/agent.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "d01df736dc326685dcaa15b073d48ea1d3a8f73f170409282f954d76711708c4",
+      "sha256": "55857e1afd692bc7530b82549c04579b976fd89bdd99e9a4b892d12bf0aba356",
       "source": "examples/personal-agent/objects/agent.json",
-      "sourceSha256": "d01df736dc326685dcaa15b073d48ea1d3a8f73f170409282f954d76711708c4"
+      "sourceSha256": "55857e1afd692bc7530b82549c04579b976fd89bdd99e9a4b892d12bf0aba356"
     },
     "examples/personal-agent/objects/binding.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "677269d848a62c368db5ddc52513ff4fb629e8b30ccf9e6ae74144a083b97ad6",
+      "sha256": "d4906b37af3c56a1c5bb09c53a40100cf825cc34762ac93e607216f237dadf43",
       "source": "examples/personal-agent/objects/binding.json",
-      "sourceSha256": "677269d848a62c368db5ddc52513ff4fb629e8b30ccf9e6ae74144a083b97ad6"
+      "sourceSha256": "d4906b37af3c56a1c5bb09c53a40100cf825cc34762ac93e607216f237dadf43"
     },
     "examples/personal-agent/objects/dna.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "d02d2b7c985dcb69d192e611e555c1ef07ab19a0560495ef42394528ef86d0ab",
+      "sha256": "35b7adfdbe1ff117ec782cf5fcd3c1edb0e138fcf65280828545d4ca8eb2d5b1",
       "source": "examples/personal-agent/objects/dna.json",
-      "sourceSha256": "d02d2b7c985dcb69d192e611e555c1ef07ab19a0560495ef42394528ef86d0ab"
+      "sourceSha256": "35b7adfdbe1ff117ec782cf5fcd3c1edb0e138fcf65280828545d4ca8eb2d5b1"
     },
     "examples/personal-agent/objects/environment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "4a7898470cb5ae176f38b15eea9bf3ff331d6958434808afd5237ff570769d1d",
+      "sha256": "12db84cce7ef5ac865eb2d130708b8e0935b7fc41e38ddb46e44f42bd3093bfd",
       "source": "examples/personal-agent/objects/environment.json",
-      "sourceSha256": "4a7898470cb5ae176f38b15eea9bf3ff331d6958434808afd5237ff570769d1d"
+      "sourceSha256": "12db84cce7ef5ac865eb2d130708b8e0935b7fc41e38ddb46e44f42bd3093bfd"
     },
     "examples/personal-agent/objects/person.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "00d50db1f85dd8fbe681a8e70ca4e916c97d38b1f1dd948469b4341d54eee72e",
+      "sha256": "7d8cbc1898da4355cc03c671e7b97b7ca1900da1322041b51941e08cdb5a7ea3",
       "source": "examples/personal-agent/objects/person.json",
-      "sourceSha256": "00d50db1f85dd8fbe681a8e70ca4e916c97d38b1f1dd948469b4341d54eee72e"
+      "sourceSha256": "7d8cbc1898da4355cc03c671e7b97b7ca1900da1322041b51941e08cdb5a7ea3"
     },
     "examples/personal-agent/objects/read-policy.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "3756fbfd776e18b2e75b271f2f39b061ff6daaa6be91bfd05664ad898278ceb7",
+      "sha256": "0e5cad825a6ba33c9efed102ec30a190f087c4b7e74c6882d15dafb54e6b317b",
       "source": "examples/personal-agent/objects/read-policy.json",
-      "sourceSha256": "3756fbfd776e18b2e75b271f2f39b061ff6daaa6be91bfd05664ad898278ceb7"
+      "sourceSha256": "0e5cad825a6ba33c9efed102ec30a190f087c4b7e74c6882d15dafb54e6b317b"
     },
     "examples/personal-agent/objects/tool.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "2ff78140fddb9c85a2514377994a7cc0c9771169b9b51585427ea46d927df9b5",
+      "sha256": "2124ccb79557f3d53691bc2b1bb3fec2430ceb51252102851f2f4174b3b5c18c",
       "source": "examples/personal-agent/objects/tool.json",
-      "sourceSha256": "2ff78140fddb9c85a2514377994a7cc0c9771169b9b51585427ea46d927df9b5"
+      "sourceSha256": "2124ccb79557f3d53691bc2b1bb3fec2430ceb51252102851f2f4174b3b5c18c"
     },
     "examples/personal-agent/objects/world.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "554ab810ae380647cff642cec32862ca9cef1c4f142267eae8e0edaa9786fda5",
+      "sha256": "a2e1989e75cf6f1622c20323ecd77fd76fc8b4a3a933e669f569bff55743fe93",
       "source": "examples/personal-agent/objects/world.json",
-      "sourceSha256": "554ab810ae380647cff642cec32862ca9cef1c4f142267eae8e0edaa9786fda5"
+      "sourceSha256": "a2e1989e75cf6f1622c20323ecd77fd76fc8b4a3a933e669f569bff55743fe93"
     },
     "examples/personal-agent/package.lock.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "49bfb0a1fc9c6d575cf807f897752e417360f2a1f78b6dba1d45373f01b6ad66",
+      "sha256": "1f3629aab11354d6b46832ff92914c9c2a3d516d531d9096e5a8ad02171fd37b",
       "source": "examples/personal-agent/package.lock.json",
-      "sourceSha256": "49bfb0a1fc9c6d575cf807f897752e417360f2a1f78b6dba1d45373f01b6ad66"
+      "sourceSha256": "1f3629aab11354d6b46832ff92914c9c2a3d516d531d9096e5a8ad02171fd37b"
     },
-    "examples/personal-description/0.4.0/README.md": {
+    "examples/personal-description/0.5.0/README.md": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "be4e7937a72563b7ddd72c2d655737d1749285fe3741f7b532f74a6dd226b303",
-      "source": "examples/personal-description/0.4.0/README.md",
-      "sourceSha256": "be4e7937a72563b7ddd72c2d655737d1749285fe3741f7b532f74a6dd226b303"
+      "sha256": "4cf2f66c23ed95ec70442bd1f4bcbb37310f6890e6f2536e374b44fa9d85e1fd",
+      "source": "examples/personal-description/0.5.0/README.md",
+      "sourceSha256": "4cf2f66c23ed95ec70442bd1f4bcbb37310f6890e6f2536e374b44fa9d85e1fd"
     },
-    "examples/personal-description/0.4.0/README.ru.md": {
+    "examples/personal-description/0.5.0/README.ru.md": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "97fbe35eac12bbe78cd4c78a43963f18774d81660eeab2810443d72e300d5334",
-      "source": "examples/personal-description/0.4.0/README.ru.md",
-      "sourceSha256": "97fbe35eac12bbe78cd4c78a43963f18774d81660eeab2810443d72e300d5334"
+      "sha256": "b6f81c6f449bbcc64bb10b81a2be15ba2e64a5a4c23013a888ee17cb453d9f7f",
+      "source": "examples/personal-description/0.5.0/README.ru.md",
+      "sourceSha256": "b6f81c6f449bbcc64bb10b81a2be15ba2e64a5a4c23013a888ee17cb453d9f7f"
     },
-    "examples/personal-description/0.4.0/assessment.json": {
+    "examples/personal-description/0.5.0/assessment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "42984e3651f024655b11f0e5e7589c05e88cc545003215ab74dbb86519b5b04e",
-      "source": "examples/personal-description/0.4.0/assessment.json",
-      "sourceSha256": "42984e3651f024655b11f0e5e7589c05e88cc545003215ab74dbb86519b5b04e"
+      "sha256": "ecc32eac5572c5481efb465f942882acb76ab8621f5dfc8673bd833c5d5541e4",
+      "source": "examples/personal-description/0.5.0/assessment.json",
+      "sourceSha256": "ecc32eac5572c5481efb465f942882acb76ab8621f5dfc8673bd833c5d5541e4"
     },
-    "examples/personal-description/0.4.0/basis/principles.md": {
+    "examples/personal-description/0.5.0/basis/principles.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "b14aeb496eda88f6b81d78043b7f1501576b76c891668a3359a75c06f9a0d70b",
-      "source": "examples/personal-description/0.4.0/basis/principles.md",
+      "source": "examples/personal-description/0.5.0/basis/principles.md",
       "sourceSha256": "b14aeb496eda88f6b81d78043b7f1501576b76c891668a3359a75c06f9a0d70b"
     },
-    "examples/personal-description/0.4.0/components.json": {
+    "examples/personal-description/0.5.0/components.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "67f0e4eaee5b495f0ccfd213c8c538133d2ce1515e88f50ee382b9d211d3c4dc",
-      "source": "examples/personal-description/0.4.0/components.json",
-      "sourceSha256": "67f0e4eaee5b495f0ccfd213c8c538133d2ce1515e88f50ee382b9d211d3c4dc"
+      "sha256": "b0bbd8bcc32d15ef947bc116abddc85e9e08ec227b7dfc4afd172a5c1c373aa6",
+      "source": "examples/personal-description/0.5.0/components.json",
+      "sourceSha256": "b0bbd8bcc32d15ef947bc116abddc85e9e08ec227b7dfc4afd172a5c1c373aa6"
     },
-    "examples/personal-description/0.4.0/index.json": {
+    "examples/personal-description/0.5.0/index.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "96cdaffab8cf7a694f16f9726a165009892839132162b19c3058a996244b3826",
-      "source": "examples/personal-description/0.4.0/index.json",
-      "sourceSha256": "96cdaffab8cf7a694f16f9726a165009892839132162b19c3058a996244b3826"
+      "sha256": "b1e74fd4e8814c54460613d478fa7f539e4e46102677c62a8052680aa2ad628d",
+      "source": "examples/personal-description/0.5.0/index.json",
+      "sourceSha256": "b1e74fd4e8814c54460613d478fa7f539e4e46102677c62a8052680aa2ad628d"
     },
-    "examples/personal-description/0.4.0/methods/bounded-next-step.md": {
+    "examples/personal-description/0.5.0/methods/bounded-next-step.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296",
-      "source": "examples/personal-description/0.4.0/methods/bounded-next-step.md",
+      "source": "examples/personal-description/0.5.0/methods/bounded-next-step.md",
       "sourceSha256": "b50f009e965780b78416f73642b644aca080bf0050b460eabb14b6f5b01ff296"
     },
-    "examples/personal-description/0.4.0/native/AGENTS.md": {
+    "examples/personal-description/0.5.0/native/AGENTS.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "897b8acc5c389a3595468696262b50a1315039301629d1eab5f55c146a442c2a",
-      "source": "examples/personal-description/0.4.0/native/AGENTS.md",
+      "source": "examples/personal-description/0.5.0/native/AGENTS.md",
       "sourceSha256": "897b8acc5c389a3595468696262b50a1315039301629d1eab5f55c146a442c2a"
     },
-    "examples/personal-description/0.4.0/native/CONTEXT.md": {
+    "examples/personal-description/0.5.0/native/CONTEXT.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "7749080c079f9c7fac75609723f5268b5f2617dd4b282b4769fab565f4fed7f5",
-      "source": "examples/personal-description/0.4.0/native/CONTEXT.md",
+      "source": "examples/personal-description/0.5.0/native/CONTEXT.md",
       "sourceSha256": "7749080c079f9c7fac75609723f5268b5f2617dd4b282b4769fab565f4fed7f5"
     },
-    "examples/personal-description/0.4.0/native/IDENTITY.md": {
+    "examples/personal-description/0.5.0/native/IDENTITY.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "00741c776e490a45fc90bd2247412e92d16d6eb7f17f0d3ec98ecb3437d5ed1e",
-      "source": "examples/personal-description/0.4.0/native/IDENTITY.md",
+      "source": "examples/personal-description/0.5.0/native/IDENTITY.md",
       "sourceSha256": "00741c776e490a45fc90bd2247412e92d16d6eb7f17f0d3ec98ecb3437d5ed1e"
     },
-    "examples/personal-description/0.4.0/native/memory/PINNED.md": {
+    "examples/personal-description/0.5.0/native/memory/PINNED.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "570b30ed88d180056a8db46f68df340dc6ba23d072753d387b8d4cb448b070cc",
-      "source": "examples/personal-description/0.4.0/native/memory/PINNED.md",
+      "source": "examples/personal-description/0.5.0/native/memory/PINNED.md",
       "sourceSha256": "570b30ed88d180056a8db46f68df340dc6ba23d072753d387b8d4cb448b070cc"
     },
-    "examples/personal-description/0.4.0/native/responses.json": {
+    "examples/personal-description/0.5.0/native/responses.json": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379",
-      "source": "examples/personal-description/0.4.0/native/responses.json",
+      "source": "examples/personal-description/0.5.0/native/responses.json",
       "sourceSha256": "4081f0f2fde7a47ef7344cd2f6e26b82ada9fde06637092e6daedf660b90e379"
     },
-    "examples/personal-description/0.4.0/native/skills/draft-note/SKILL.md": {
+    "examples/personal-description/0.5.0/native/skills/draft-note/SKILL.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "f8b7d1a4d8c86acec418f358a71ccf0aacfc488176ef34532b65352feea30238",
-      "source": "examples/personal-description/0.4.0/native/skills/draft-note/SKILL.md",
+      "source": "examples/personal-description/0.5.0/native/skills/draft-note/SKILL.md",
       "sourceSha256": "f8b7d1a4d8c86acec418f358a71ccf0aacfc488176ef34532b65352feea30238"
     },
-    "examples/personal-description/0.4.0/native/skills/draft-note/references/quality.md": {
+    "examples/personal-description/0.5.0/native/skills/draft-note/references/quality.md": {
       "adapted": false,
       "license": "Apache-2.0",
       "sha256": "0cef6f27f41c538c63b2dad3ba816a40d1b92c42c466c42ece7c143c295a6c22",
-      "source": "examples/personal-description/0.4.0/native/skills/draft-note/references/quality.md",
+      "source": "examples/personal-description/0.5.0/native/skills/draft-note/references/quality.md",
       "sourceSha256": "0cef6f27f41c538c63b2dad3ba816a40d1b92c42c466c42ece7c143c295a6c22"
     },
-    "examples/personal-description/0.4.0/profile.json": {
+    "examples/personal-description/0.5.0/self-description.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "6b88e726bb237b1f13cd247ae23c11feac5559fcac1d8b26925c037265787a85",
-      "source": "examples/personal-description/0.4.0/profile.json",
-      "sourceSha256": "6b88e726bb237b1f13cd247ae23c11feac5559fcac1d8b26925c037265787a85"
+      "sha256": "7a1013921e08d653da6f0972ebc472c0cce0c804c8f3d0bb4f036d1128d89ced",
+      "source": "examples/personal-description/0.5.0/self-description.json",
+      "sourceSha256": "7a1013921e08d653da6f0972ebc472c0cce0c804c8f3d0bb4f036d1128d89ced"
     },
     "examples/product-employee/README.md": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "09abf74482fea423e460b229b3e91ab7da7307878bdbae6e07ca78b82cc30b22",
+      "sha256": "68c81eea0e6f82bdae91b1e8e249c534348058915bec5873c9dc75ea396c3fc6",
       "source": "examples/product-employee/README.md",
-      "sourceSha256": "09abf74482fea423e460b229b3e91ab7da7307878bdbae6e07ca78b82cc30b22"
+      "sourceSha256": "68c81eea0e6f82bdae91b1e8e249c534348058915bec5873c9dc75ea396c3fc6"
     },
     "examples/product-employee/decision-making.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "92bf6588346087117f5509e3f09a26836fa5775f360b61721a4946607563dbc6",
+      "sha256": "b4e1c14bf411e1535844d332b00ce5511b764e305f4f1f8d62776cfeeba66e9e",
       "source": "examples/product-employee/decision-making.json",
-      "sourceSha256": "92bf6588346087117f5509e3f09a26836fa5775f360b61721a4946607563dbc6"
+      "sourceSha256": "b4e1c14bf411e1535844d332b00ce5511b764e305f4f1f8d62776cfeeba66e9e"
     },
     "examples/product-employee/inputs/funnel.json": {
       "adapted": false,
@@ -1839,9 +2212,9 @@
     "examples/product-employee/manifest.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "8201d1c0e74961c7958cbaca61f713fc71f7cfb843c0ebdf678685e586a7a2a4",
+      "sha256": "0263412dfb142bef44fae8ce660c17329d0418e7efdf1c71e4fa34719c4babb0",
       "source": "examples/product-employee/manifest.json",
-      "sourceSha256": "8201d1c0e74961c7958cbaca61f713fc71f7cfb843c0ebdf678685e586a7a2a4"
+      "sourceSha256": "0263412dfb142bef44fae8ce660c17329d0418e7efdf1c71e4fa34719c4babb0"
     },
     "examples/product-employee/native/skills/human-decision-brief/SKILL.md": {
       "adapted": false,
@@ -1853,198 +2226,219 @@
     "examples/product-employee/objects/agent.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "ea88b21e686778a72bd47158272a61e4c926b53e829eccc21c5d219d9761c710",
+      "sha256": "525a8f9cf8ca9ecd6db837c0f9e02b246cfa8d75bbe60c437f0a0c8e808650d4",
       "source": "examples/product-employee/objects/agent.json",
-      "sourceSha256": "ea88b21e686778a72bd47158272a61e4c926b53e829eccc21c5d219d9761c710"
+      "sourceSha256": "525a8f9cf8ca9ecd6db837c0f9e02b246cfa8d75bbe60c437f0a0c8e808650d4"
+    },
+    "examples/product-employee/objects/analysis-interaction.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "6f5572f8c003f5778e0fc8b627f9226c69758989cc48e4a26d4e71d73fa4262a",
+      "source": "examples/product-employee/objects/analysis-interaction.json",
+      "sourceSha256": "6f5572f8c003f5778e0fc8b627f9226c69758989cc48e4a26d4e71d73fa4262a"
+    },
+    "examples/product-employee/objects/analyst.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "2a154e8b5f5391eae6278397400ceb6015076648f79a6fb1892fc09086da8cf7",
+      "source": "examples/product-employee/objects/analyst.json",
+      "sourceSha256": "2a154e8b5f5391eae6278397400ceb6015076648f79a6fb1892fc09086da8cf7"
     },
     "examples/product-employee/objects/binding.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "6f8b89e5553ef57c3123f14b0e6022ec01118581a4c83c043651a23911eb5f3c",
+      "sha256": "73929493ced0d5b2e8a18c7467d99a59d43dcf17668e9876608ea97de8e90c67",
       "source": "examples/product-employee/objects/binding.json",
-      "sourceSha256": "6f8b89e5553ef57c3123f14b0e6022ec01118581a4c83c043651a23911eb5f3c"
+      "sourceSha256": "73929493ced0d5b2e8a18c7467d99a59d43dcf17668e9876608ea97de8e90c67"
     },
     "examples/product-employee/objects/check.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "27850517d5049a9dbca3a51c3683362acca61500b6c5aca3bb5cb1f84d1954cb",
+      "sha256": "0a25b8fb22025d85b08c2826b7d33146096e86f92e67c33a237573012a131e90",
       "source": "examples/product-employee/objects/check.json",
-      "sourceSha256": "27850517d5049a9dbca3a51c3683362acca61500b6c5aca3bb5cb1f84d1954cb"
+      "sourceSha256": "0a25b8fb22025d85b08c2826b7d33146096e86f92e67c33a237573012a131e90"
     },
     "examples/product-employee/objects/contact-policy.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "78e4e4ccf85f0b809a5cb86c1d9e722ad004b0c1811f8f75ba608761b4f4256e",
+      "sha256": "ff8f371a114536f0274d1d809d498f13d9b4307449a28fe804832e3aca0c617e",
       "source": "examples/product-employee/objects/contact-policy.json",
-      "sourceSha256": "78e4e4ccf85f0b809a5cb86c1d9e722ad004b0c1811f8f75ba608761b4f4256e"
+      "sourceSha256": "ff8f371a114536f0274d1d809d498f13d9b4307449a28fe804832e3aca0c617e"
     },
     "examples/product-employee/objects/dna.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "f6854581c5edbae25fd9398e1cc1a5089994250cc4a2192a3700044f89a83d5f",
+      "sha256": "bae93d4923bc2828d66be5d634cc4816d8b6b2c46812182fb0ac693f1a164db1",
       "source": "examples/product-employee/objects/dna.json",
-      "sourceSha256": "f6854581c5edbae25fd9398e1cc1a5089994250cc4a2192a3700044f89a83d5f"
+      "sourceSha256": "bae93d4923bc2828d66be5d634cc4816d8b6b2c46812182fb0ac693f1a164db1"
     },
     "examples/product-employee/objects/environment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "5e0dd117033f9b0f2360e5319458c37fdaff99d6d3638d2098f45cdd200234cc",
+      "sha256": "bb554bd832c71b32cc613a315cc97633fbe6ae5c18258b88613ae1bee7bee29b",
       "source": "examples/product-employee/objects/environment.json",
-      "sourceSha256": "5e0dd117033f9b0f2360e5319458c37fdaff99d6d3638d2098f45cdd200234cc"
+      "sourceSha256": "bb554bd832c71b32cc613a315cc97633fbe6ae5c18258b88613ae1bee7bee29b"
     },
     "examples/product-employee/objects/goal.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "5d8906e6213467912c99d19fd16430329869d0d326a466bda8bae52b8f90ca46",
+      "sha256": "e3d35f0634f745c2262cd538a01b93682c259ba8f3439e76ceb7ee09552667ef",
       "source": "examples/product-employee/objects/goal.json",
-      "sourceSha256": "5d8906e6213467912c99d19fd16430329869d0d326a466bda8bae52b8f90ca46"
+      "sourceSha256": "e3d35f0634f745c2262cd538a01b93682c259ba8f3439e76ceb7ee09552667ef"
     },
     "examples/product-employee/objects/human-skill.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "16c3659f9ea7d0b3975f854593f570fe9b104b56676a1e09d215a3e56e6cabf2",
+      "sha256": "2e58280c6054b66c8ca8b199b0b00bdc94761beeeefd436c4fbe5ef53d1f8fe7",
       "source": "examples/product-employee/objects/human-skill.json",
-      "sourceSha256": "16c3659f9ea7d0b3975f854593f570fe9b104b56676a1e09d215a3e56e6cabf2"
+      "sourceSha256": "2e58280c6054b66c8ca8b199b0b00bdc94761beeeefd436c4fbe5ef53d1f8fe7"
     },
     "examples/product-employee/objects/interaction.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "5a4a7db715960781f6bc0b4114d9cdff565112ebfc83833144ace3851b4fb963",
+      "sha256": "03d3e1111146dafac916714f4a2769d08c69b8b4772b416d5291a7de0f7c98d3",
       "source": "examples/product-employee/objects/interaction.json",
-      "sourceSha256": "5a4a7db715960781f6bc0b4114d9cdff565112ebfc83833144ace3851b4fb963"
+      "sourceSha256": "03d3e1111146dafac916714f4a2769d08c69b8b4772b416d5291a7de0f7c98d3"
     },
     "examples/product-employee/objects/party.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "978fbe0a525898f65e8355da47971c6358382002f28b10b119a2a00bf4491354",
+      "sha256": "bed49e9a43a3c88864bf7cfc6fe36ca4d0b565f01d8f1ab8c5684eb7723612c6",
       "source": "examples/product-employee/objects/party.json",
-      "sourceSha256": "978fbe0a525898f65e8355da47971c6358382002f28b10b119a2a00bf4491354"
+      "sourceSha256": "bed49e9a43a3c88864bf7cfc6fe36ca4d0b565f01d8f1ab8c5684eb7723612c6"
     },
     "examples/product-employee/objects/read-policy.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "6047484647d0124d2709e82d4da7c1f9a0cd5ce57ffd3a894f2f0935cbe85b7a",
+      "sha256": "6b49ce260a9cdadfccee9f7fb9f7da64b7f8dc589430eaf4f5ad46a5d7828ed3",
       "source": "examples/product-employee/objects/read-policy.json",
-      "sourceSha256": "6047484647d0124d2709e82d4da7c1f9a0cd5ce57ffd3a894f2f0935cbe85b7a"
+      "sourceSha256": "6b49ce260a9cdadfccee9f7fb9f7da64b7f8dc589430eaf4f5ad46a5d7828ed3"
     },
     "examples/product-employee/objects/reviewer.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "f850c1387aaf2b07de8ad4b055f92d6cae53383446363ef653e69af9cd3aecdd",
+      "sha256": "8e1f0022eb45679d36582f7b81b974ac56ea91e5f28b8c5631bd707094041948",
       "source": "examples/product-employee/objects/reviewer.json",
-      "sourceSha256": "f850c1387aaf2b07de8ad4b055f92d6cae53383446363ef653e69af9cd3aecdd"
+      "sourceSha256": "8e1f0022eb45679d36582f7b81b974ac56ea91e5f28b8c5631bd707094041948"
     },
     "examples/product-employee/objects/style.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "4359dbfca5d6c275cc65233dbf4075e5ac2ac3739af46500855867cb5da01fc8",
+      "sha256": "e2d2c8eacf10e5a53f0c0ed9dfc7501d8af45c8956194348887d5b1fed5de03c",
       "source": "examples/product-employee/objects/style.json",
-      "sourceSha256": "4359dbfca5d6c275cc65233dbf4075e5ac2ac3739af46500855867cb5da01fc8"
+      "sourceSha256": "e2d2c8eacf10e5a53f0c0ed9dfc7501d8af45c8956194348887d5b1fed5de03c"
     },
     "examples/product-employee/objects/tool.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "76107785ac72aaa562c3cdc3f2332b38cc63b366cd72030aaa70baff0763acdd",
+      "sha256": "15da3f15c43fba042f3749205a6438be01e411626e89062500f3a450f9d988cd",
       "source": "examples/product-employee/objects/tool.json",
-      "sourceSha256": "76107785ac72aaa562c3cdc3f2332b38cc63b366cd72030aaa70baff0763acdd"
+      "sourceSha256": "15da3f15c43fba042f3749205a6438be01e411626e89062500f3a450f9d988cd"
     },
     "examples/product-employee/objects/work.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "3d27ab28d0a4c3d160eb0dc90092e2cf6c50f3e340655ed62b20f10e6f47eccd",
+      "sha256": "705a7e087a560d8251911ed49d80d643fae5517a13ac75e2b8d4e82adae2fd17",
       "source": "examples/product-employee/objects/work.json",
-      "sourceSha256": "3d27ab28d0a4c3d160eb0dc90092e2cf6c50f3e340655ed62b20f10e6f47eccd"
+      "sourceSha256": "705a7e087a560d8251911ed49d80d643fae5517a13ac75e2b8d4e82adae2fd17"
     },
     "examples/product-employee/objects/world.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "b528b5ca1697ab3c133f144b5f9ce57402c35ee1647c1b06d8b0b158e8df173e",
+      "sha256": "6fb03924426f88bf8570b6db96a9ca86827768cd0cb520c877340a698c7ee73f",
       "source": "examples/product-employee/objects/world.json",
-      "sourceSha256": "b528b5ca1697ab3c133f144b5f9ce57402c35ee1647c1b06d8b0b158e8df173e"
+      "sourceSha256": "6fb03924426f88bf8570b6db96a9ca86827768cd0cb520c877340a698c7ee73f"
     },
     "examples/product-employee/package.lock.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "3a8348b908d3fa63c3008a77100b0ade07cb28081da86443b4c6e2f44f8da040",
+      "sha256": "cf85c0151a5433c9f5703ab0590bf1c5c64811fd697c94e699561d3a62e2f98e",
       "source": "examples/product-employee/package.lock.json",
-      "sourceSha256": "3a8348b908d3fa63c3008a77100b0ade07cb28081da86443b4c6e2f44f8da040"
+      "sourceSha256": "cf85c0151a5433c9f5703ab0590bf1c5c64811fd697c94e699561d3a62e2f98e"
     },
     "examples/project-agent/manifest.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "a4d23d535131aed0f270e779bd22cb265f5db99416df486457fdfce88d7bb1bc",
+      "sha256": "f0c955a94812c541b911e4f7aa66394083d1ccbaa4e49a5e096229bc938c6299",
       "source": "examples/project-agent/manifest.json",
-      "sourceSha256": "a4d23d535131aed0f270e779bd22cb265f5db99416df486457fdfce88d7bb1bc"
+      "sourceSha256": "f0c955a94812c541b911e4f7aa66394083d1ccbaa4e49a5e096229bc938c6299"
     },
     "examples/project-agent/objects/agent.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "340deee8cde1ebe676b50adaec19f8549444af814a2eee76ec90a4458fb3bd6a",
+      "sha256": "0b3cd1fa6d046f25fa295e74d9b3a42932fe00c1d6febf9f554ef0a22a5d49ae",
       "source": "examples/project-agent/objects/agent.json",
-      "sourceSha256": "340deee8cde1ebe676b50adaec19f8549444af814a2eee76ec90a4458fb3bd6a"
+      "sourceSha256": "0b3cd1fa6d046f25fa295e74d9b3a42932fe00c1d6febf9f554ef0a22a5d49ae"
     },
     "examples/project-agent/objects/binding.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "c8987957b3d9dfb3e5e3ff9a474f191357ffcaabbd94b29cee5c74c16cb01624",
+      "sha256": "191c020edb0dc4a085c6e105337d8d47616ab3ef4765f3d56271e81da2cc0eb3",
       "source": "examples/project-agent/objects/binding.json",
-      "sourceSha256": "c8987957b3d9dfb3e5e3ff9a474f191357ffcaabbd94b29cee5c74c16cb01624"
+      "sourceSha256": "191c020edb0dc4a085c6e105337d8d47616ab3ef4765f3d56271e81da2cc0eb3"
     },
     "examples/project-agent/objects/dna.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "bafcf059b9d3263ac830812058a94077f445744be6da5bbdb21a81fb12264bd5",
+      "sha256": "7a6e2da0ad08d1b1a2b062bc004ee5cc6d42e4117f6e00b2dc5848bee7a6c2f7",
       "source": "examples/project-agent/objects/dna.json",
-      "sourceSha256": "bafcf059b9d3263ac830812058a94077f445744be6da5bbdb21a81fb12264bd5"
+      "sourceSha256": "7a6e2da0ad08d1b1a2b062bc004ee5cc6d42e4117f6e00b2dc5848bee7a6c2f7"
     },
     "examples/project-agent/objects/environment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "2581affd7722f48cd42f07ea3bc1ae0d8770af1a36c398bcaaa149aeeed1f211",
+      "sha256": "290494d21d141dd0cb8892ec7291344fb7e1931ad1e1a7a339fcc690a38d69f5",
       "source": "examples/project-agent/objects/environment.json",
-      "sourceSha256": "2581affd7722f48cd42f07ea3bc1ae0d8770af1a36c398bcaaa149aeeed1f211"
+      "sourceSha256": "290494d21d141dd0cb8892ec7291344fb7e1931ad1e1a7a339fcc690a38d69f5"
     },
     "examples/project-agent/objects/party.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "768b79d6e628a4844253872480c4a4630132f56f7205019a66009ae3183db557",
+      "sha256": "ccca9d3720837cc808e41294b6d9cee27c81e8a4383d2eec9047a123c8c44ecd",
       "source": "examples/project-agent/objects/party.json",
-      "sourceSha256": "768b79d6e628a4844253872480c4a4630132f56f7205019a66009ae3183db557"
+      "sourceSha256": "ccca9d3720837cc808e41294b6d9cee27c81e8a4383d2eec9047a123c8c44ecd"
     },
     "examples/project-agent/objects/read-policy.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "1cc6c4390cc7d7e7221ae2f58cc8e628c2ba707ff2753e0e9fba511d566ba1e4",
+      "sha256": "5814743b31a5b22057963317fba5d956cbb56c77a8a135cbf8d447e5674937f4",
       "source": "examples/project-agent/objects/read-policy.json",
-      "sourceSha256": "1cc6c4390cc7d7e7221ae2f58cc8e628c2ba707ff2753e0e9fba511d566ba1e4"
+      "sourceSha256": "5814743b31a5b22057963317fba5d956cbb56c77a8a135cbf8d447e5674937f4"
     },
     "examples/project-agent/objects/reviewer.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "534a0483a9727f7ca35c299cb31994ce998c7461926edebb75d655413380d251",
+      "sha256": "a35471ee0a9a92682c4e265c9bbfde767abb8e106f86ec1576dd6272a2370a84",
       "source": "examples/project-agent/objects/reviewer.json",
-      "sourceSha256": "534a0483a9727f7ca35c299cb31994ce998c7461926edebb75d655413380d251"
+      "sourceSha256": "a35471ee0a9a92682c4e265c9bbfde767abb8e106f86ec1576dd6272a2370a84"
     },
     "examples/project-agent/objects/tool.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "bb822ce2db13646c001a9f37b86ba0ad1cbe0d9388f968d72ae45cb9781a943d",
+      "sha256": "cd2ed0c4f1144a74c27e1035e03c38d930601489ed81240d38deffd778bbc017",
       "source": "examples/project-agent/objects/tool.json",
-      "sourceSha256": "bb822ce2db13646c001a9f37b86ba0ad1cbe0d9388f968d72ae45cb9781a943d"
+      "sourceSha256": "cd2ed0c4f1144a74c27e1035e03c38d930601489ed81240d38deffd778bbc017"
     },
     "examples/project-agent/objects/world.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "3a3839ba93e4715098ca2c7cf048222bfbd90b67c2484336dc9fa580a3f404d0",
+      "sha256": "675bc22f993ab18942e2aa474d7473bbf75f3af981642dfb36ea842339edabb1",
       "source": "examples/project-agent/objects/world.json",
-      "sourceSha256": "3a3839ba93e4715098ca2c7cf048222bfbd90b67c2484336dc9fa580a3f404d0"
+      "sourceSha256": "675bc22f993ab18942e2aa474d7473bbf75f3af981642dfb36ea842339edabb1"
     },
     "examples/project-agent/package.lock.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "a72877d9f5f04e51b21a9d7f1991aa8a7049cd0f855262787324c8fca5b7533e",
+      "sha256": "1fba63f04f48b7a6aa2fb4929f49fe56c4dac2ad9bf50f9c1f7e0450487b5f52",
       "source": "examples/project-agent/package.lock.json",
-      "sourceSha256": "a72877d9f5f04e51b21a9d7f1991aa8a7049cd0f855262787324c8fca5b7533e"
+      "sourceSha256": "1fba63f04f48b7a6aa2fb4929f49fe56c4dac2ad9bf50f9c1f7e0450487b5f52"
+    },
+    "spec/COMMUNICATION.md": {
+      "adapted": true,
+      "license": "Apache-2.0",
+      "sha256": "ae9146bd4d1b88058088e8eb9b54a36930b75f4f3577680a568a038782f4c6a6",
+      "source": "spec/COMMUNICATION.md",
+      "sourceSha256": "38585c00ae25dc484f9cb49a9accb34ba8d5cacd5f88b2d2e05b7cf5eddc4d7b"
     },
     "spec/COMPOSITION.md": {
       "adapted": true,
@@ -2056,23 +2450,30 @@
     "spec/CONTEXT.md": {
       "adapted": true,
       "license": "Apache-2.0",
-      "sha256": "49f39300ffa9b1bd140796264b8655f5c97b20cf7612aacffa99cb6dafceb26d",
+      "sha256": "f4eace211886d2533744980cac8495eedb348f04c6d7a5632ffb2eca8f9d4002",
       "source": "spec/CONTEXT.md",
-      "sourceSha256": "89784ecde431b42653b1d7d5e2e6f0f115ab7e0c88c6f2db526d9e64df6ab084"
+      "sourceSha256": "521a70ad93259b8d5dc75f0e3e2d4502993fffe1da508a1b193a72269fc2cedd"
     },
     "spec/DECISION-MAKING.md": {
       "adapted": true,
       "license": "Apache-2.0",
-      "sha256": "561fd2a10551d4629e3d9397c9a2a4baf82465fab01229d05bbcbb2f87ebc9f7",
+      "sha256": "ac1396912425660e252c3980260d439cbf32f6c8d9ea2bbcb288eab869112af9",
       "source": "spec/DECISION-MAKING.md",
-      "sourceSha256": "dd2a4bd64aff415dd7e62b1d7d011216af7bc9cffb1c5136fbd54c2a2839da4e"
+      "sourceSha256": "cb413a97a6386a8b30da09de5263cfacd460e2fd8fa58dfa8b185c449cae30d9"
+    },
+    "spec/GLOSSARY.md": {
+      "adapted": true,
+      "license": "Apache-2.0",
+      "sha256": "4a524c4355405ae69c36bcdd2bf4cf8d6b1ac6e5ed007111647dbf92b7df808f",
+      "source": "spec/GLOSSARY.md",
+      "sourceSha256": "e4d8d7d8c45eddd7a3697fedc85ce6a3b9809e3dd38b6b1c3a7eff3478dfb95d"
     },
     "spec/SPECIFICATION.md": {
       "adapted": true,
       "license": "Apache-2.0",
-      "sha256": "7b8e12752a5e4343388b02feddc32ee4c9deb98b7fc9a8467543b8c91872f36f",
+      "sha256": "7cf9a15da41f97c4c60796838bbb567ff3c3a5f5b808f058747e1fb2183ea3c4",
       "source": "spec/SPECIFICATION.md",
-      "sourceSha256": "b5146d4c76ab7fe9a1feadae27a8f2ae0ee90f5f5a994b5ed1a3622bfb042225"
+      "sourceSha256": "410bc29384a8a7d8c7d970157aa7ff924b853a662c2d2c6e9a809439eb3e0c99"
     },
     "spec/catalogs/operating-conditions.json": {
       "adapted": false,
@@ -2084,16 +2485,23 @@
     "spec/extensions/decision-making.schema.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "5746ac23ee463645c3e4973388ba8128091f036949bedd67936a76e685963130",
+      "sha256": "dcff244485dcf76559badabbe93aad01cf387eb7c3dc6892b67d22f426f05bd9",
       "source": "spec/extensions/decision-making.schema.json",
-      "sourceSha256": "5746ac23ee463645c3e4973388ba8128091f036949bedd67936a76e685963130"
+      "sourceSha256": "dcff244485dcf76559badabbe93aad01cf387eb7c3dc6892b67d22f426f05bd9"
     },
     "spec/glossary.json": {
       "adapted": false,
       "license": "CC-BY-4.0",
-      "sha256": "9d782eca3177a69d5bc6cb84ca1921cb545bf3b5cdba0e913b6830851499b552",
+      "sha256": "44972909d7b6e87fd25f86c51b1a96edd7bd6d31daa9b360a7a39280ce5bc150",
       "source": "spec/glossary.json",
-      "sourceSha256": "9d782eca3177a69d5bc6cb84ca1921cb545bf3b5cdba0e913b6830851499b552"
+      "sourceSha256": "44972909d7b6e87fd25f86c51b1a96edd7bd6d31daa9b360a7a39280ce5bc150"
+    },
+    "spec/glossary.schema.json": {
+      "adapted": false,
+      "license": "Apache-2.0",
+      "sha256": "0ba576b27b659fc031cee232fc1cfee95d3926a1bf6c864b94047bdc7b460b8c",
+      "source": "spec/glossary.schema.json",
+      "sourceSha256": "0ba576b27b659fc031cee232fc1cfee95d3926a1bf6c864b94047bdc7b460b8c"
     },
     "spec/research/proposals/personal-description-components.schema.json": {
       "adapted": false,
@@ -2105,44 +2513,44 @@
     "spec/research/proposals/personal-description-index.schema.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "480de2f3a617756f8b2e0644b5867ac2ace0b2ddc491c75a4cf935792ac49721",
+      "sha256": "66584dae474f2b40694a8c21ab8532497efe7e79099e889282994601e78c8388",
       "source": "spec/research/proposals/personal-description-index.schema.json",
-      "sourceSha256": "480de2f3a617756f8b2e0644b5867ac2ace0b2ddc491c75a4cf935792ac49721"
+      "sourceSha256": "66584dae474f2b40694a8c21ab8532497efe7e79099e889282994601e78c8388"
     },
-    "spec/research/proposals/personal-description-template/0.3.0/README.md": {
+    "spec/research/proposals/personal-description-template/0.4.0/README.md": {
       "adapted": true,
       "license": "CC-BY-4.0",
-      "sha256": "78bb7be3a37fa2fed7ede77437588819e05311ae2618adfcbb795bb3ad9a45de",
-      "source": "spec/research/proposals/personal-description-template/0.3.0/README.md",
-      "sourceSha256": "9339e2bf94ea56adfbc2b78888e7d79b6744b97c00ae505b300a68ff82642cae"
+      "sha256": "4abb0a9d66bf39d1927047636af0a09ac3701ec3d397292ea9fe4127b6a68304",
+      "source": "spec/research/proposals/personal-description-template/0.4.0/README.md",
+      "sourceSha256": "a214b05210f656c3323cc1f6c62720b35f2ff071460d36887878ed1416e6c293"
     },
-    "spec/research/proposals/personal-description-template/0.3.0/assessment.json": {
+    "spec/research/proposals/personal-description-template/0.4.0/assessment.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "44cc4346d0c01857272903d4f70a44e34929c133b45cb72b6d04f60e94cff9e1",
-      "source": "spec/research/proposals/personal-description-template/0.3.0/assessment.json",
-      "sourceSha256": "44cc4346d0c01857272903d4f70a44e34929c133b45cb72b6d04f60e94cff9e1"
+      "sha256": "1e9ddc2f66b77e4c49e2c11e2cbce20ad248c55a160c051ae08e82cfae17ec99",
+      "source": "spec/research/proposals/personal-description-template/0.4.0/assessment.json",
+      "sourceSha256": "1e9ddc2f66b77e4c49e2c11e2cbce20ad248c55a160c051ae08e82cfae17ec99"
     },
-    "spec/research/proposals/personal-description-template/0.3.0/components.json": {
+    "spec/research/proposals/personal-description-template/0.4.0/components.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "5dbe9b16028ef9a8a248e850d490ec17d139103dc8a95e91eda086e4456628a9",
-      "source": "spec/research/proposals/personal-description-template/0.3.0/components.json",
-      "sourceSha256": "5dbe9b16028ef9a8a248e850d490ec17d139103dc8a95e91eda086e4456628a9"
+      "sha256": "fea4473df73a21221c7ee68404fa00888ead11314e67fae931bbe4165c5c5f87",
+      "source": "spec/research/proposals/personal-description-template/0.4.0/components.json",
+      "sourceSha256": "fea4473df73a21221c7ee68404fa00888ead11314e67fae931bbe4165c5c5f87"
     },
-    "spec/research/proposals/personal-description-template/0.3.0/index.json": {
+    "spec/research/proposals/personal-description-template/0.4.0/index.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "4b6f01b0bd6bb0260a1bef1aa8d2398b01ce7306fdb151cc81f05ee5d8b795a9",
-      "source": "spec/research/proposals/personal-description-template/0.3.0/index.json",
-      "sourceSha256": "4b6f01b0bd6bb0260a1bef1aa8d2398b01ce7306fdb151cc81f05ee5d8b795a9"
+      "sha256": "9ca5bdd75b1450dbfcae6026f353a576f1bdb507f2044cc77a3c12feb0c4cd0e",
+      "source": "spec/research/proposals/personal-description-template/0.4.0/index.json",
+      "sourceSha256": "9ca5bdd75b1450dbfcae6026f353a576f1bdb507f2044cc77a3c12feb0c4cd0e"
     },
-    "spec/research/proposals/personal-description-template/0.3.0/profile.json": {
+    "spec/research/proposals/personal-description-template/0.4.0/self-description.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "c976523a339e5877289b8ab61f7d65b445985d9a68138d1598a38afb4e967126",
-      "source": "spec/research/proposals/personal-description-template/0.3.0/profile.json",
-      "sourceSha256": "c976523a339e5877289b8ab61f7d65b445985d9a68138d1598a38afb4e967126"
+      "sha256": "470c103ab9e87a25f8a82e5bf70e3b84b4a8063eb3fa800d4dfbc6acc6c67b3a",
+      "source": "spec/research/proposals/personal-description-template/0.4.0/self-description.json",
+      "sourceSha256": "470c103ab9e87a25f8a82e5bf70e3b84b4a8063eb3fa800d4dfbc6acc6c67b3a"
     },
     "spec/research/proposals/personal-self-description.checks.json": {
       "adapted": false,
@@ -2161,9 +2569,9 @@
     "spec/research/proposals/personal-self-diagnosis.schema.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "2a1652e92216f68946d0840d1c50dd32467005c32c1b6fa0ea93f0e99afc3dd8",
+      "sha256": "cb5da06acff3bf29e1734cb5114663344badd8b87d2e34c1ce55a7b3d7198af8",
       "source": "spec/research/proposals/personal-self-diagnosis.schema.json",
-      "sourceSha256": "2a1652e92216f68946d0840d1c50dd32467005c32c1b6fa0ea93f0e99afc3dd8"
+      "sourceSha256": "cb5da06acff3bf29e1734cb5114663344badd8b87d2e34c1ce55a7b3d7198af8"
     },
     "spec/research/proposals/personal-starter-slice.md": {
       "adapted": true,
@@ -2175,37 +2583,37 @@
     "spec/schema/manifest.schema.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "6a8b6ec5d4c28598ab524a4bd8bd40f369790db7d640632c3d040425dd26de85",
+      "sha256": "7d2a87a3f8237acd60f03678115fac933bae2483d1ab6f8e104a069e4b4f1adf",
       "source": "spec/schema/manifest.schema.json",
-      "sourceSha256": "6a8b6ec5d4c28598ab524a4bd8bd40f369790db7d640632c3d040425dd26de85"
+      "sourceSha256": "7d2a87a3f8237acd60f03678115fac933bae2483d1ab6f8e104a069e4b4f1adf"
     },
     "spec/schema/object.schema.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "76c3f68f781f093be3047431f3c4506037a60eef60f2122baadfd6c093606be8",
+      "sha256": "a333f87ec7d36b57a943baf4ec53c3875bcc2f8496774e68986ae117ed357b97",
       "source": "spec/schema/object.schema.json",
-      "sourceSha256": "76c3f68f781f093be3047431f3c4506037a60eef60f2122baadfd6c093606be8"
+      "sourceSha256": "a333f87ec7d36b57a943baf4ec53c3875bcc2f8496774e68986ae117ed357b97"
     },
     "spec/schema/party-categories.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "83040132d5893e8f4937484358e3e98606f01e94e454c26bbff100832c49fcc5",
+      "sha256": "b4a6e5b812d05d01ddb306d54d07f12e3c252709b3d6d1a695b98826edc2d91d",
       "source": "spec/schema/party-categories.json",
-      "sourceSha256": "83040132d5893e8f4937484358e3e98606f01e94e454c26bbff100832c49fcc5"
+      "sourceSha256": "b4a6e5b812d05d01ddb306d54d07f12e3c252709b3d6d1a695b98826edc2d91d"
     },
     "spec/schema/reference-kinds.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "888f0395361d715c12fbc5b9588439baf38894d423e6a822b29724f211ba8b8f",
+      "sha256": "1ad8e94e599d2731a7efa2ffde60646db4d67602731962836a7e2b3d1e8e69e1",
       "source": "spec/schema/reference-kinds.json",
-      "sourceSha256": "888f0395361d715c12fbc5b9588439baf38894d423e6a822b29724f211ba8b8f"
+      "sourceSha256": "1ad8e94e599d2731a7efa2ffde60646db4d67602731962836a7e2b3d1e8e69e1"
     },
     "spec/schema/type-catalog.json": {
       "adapted": false,
       "license": "Apache-2.0",
-      "sha256": "d54caabca51411eec305f49d4dc52b6129e9e303bfb1eca8e9138669f3c4bac8",
+      "sha256": "a46da10ff9ee1683679275f6ace4f7b3ded8ef3b3d85efbd6c4889ee45febe85",
       "source": "spec/schema/type-catalog.json",
-      "sourceSha256": "d54caabca51411eec305f49d4dc52b6129e9e303bfb1eca8e9138669f3c4bac8"
+      "sourceSha256": "a46da10ff9ee1683679275f6ace4f7b3ded8ef3b3d85efbd6c4889ee45febe85"
     }
   },
   "format": "digital-employee-public-export/1",
@@ -2245,14 +2653,14 @@
     ]
   },
   "publication": "local-candidate; no repository created or pushed",
-  "releaseVersion": "0.3.0-draft.2",
+  "releaseVersion": "0.4.0-draft.1",
   "rightsHolder": "Taras Pustovoy and contributors",
   "sourcePlan": "spec/public-export.json",
-  "sourcePlanSha256": "4419dff9fc70a6abf371e37301d824ba819f0c855da538af7100b8034e0bdf00",
-  "specVersion": "0.3.0-draft",
+  "sourcePlanSha256": "2a4f36d777604c3d9acd3243640ffa05f9e8f04be6d4a566f6548b58cd60c337",
+  "specVersion": "0.4.0-draft",
   "verificationSources": {
-    "tools/dep.py": "7a7fc884ed85624b46e1e8e22b32db3e97b33ad23b432e790f223e2360e85c0d",
-    "tools/generate_schemas.py": "b9a57ef505db40db80e3c9f6be8a2e0e18196121762cd7eef5ebff8c28783824",
+    "tools/dep.py": "ffe645ec0c8093ac9d1aa9282b1b13a8a6fd76f16268e67af96da8ed586d4b82",
+    "tools/generate_schemas.py": "ac95b8cf222d5c65d2204e852e6bf5c6143e4157008fc3d841eee7132fa62a44",
     "tools/requirements.txt": "f0f1741be035bfa1af2abc92ac0c9f4a54a66e46184f55ad896ee23d259b2be8"
   }
 }

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.4.0-draft",
+  "kind": "Identity",
+  "layer": "environment",
+  "id": "urn:ode:example:context-family:personal-address",
+  "version": "1.0.0",
+  "title": "personal-address",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true
+  },
+  "spec": {
+    "identityKind": "personal",
+    "target": {
+      "subjectRef": {
+        "objectId": "urn:ode:example:context-family:agent-family",
+        "version": "2.0.0"
+      }
+    },
+    "name": "Assistant",
+    "bindings": [
+      {
+        "id": "assistant",
+        "route": "direct",
+        "connectionRef": {
+          "objectId": "urn:ode:example:context-family:record-channel",
+          "version": "1.0.0"
+        },
+        "since": "2026-10-01T00:00:00Z",
+        "until": null,
+        "state": "active",
+        "basis": {
+          "kind": "stated",
+          "source": "Authored synthetic communication fixture; no real approval or delivery",
+          "recordedAt": "2026-10-01T00:00:00Z"
+        },
+        "address": "mailboxes/assistant/"
+      }
+    ],
+    "addressBook": {
+      "mode": "approval",
+      "approverRef": {
+        "objectId": "urn:ode:example:context-family:nina",
+        "version": "2.0.0"
+      },
+      "contactRefs": [
+        {
+          "objectId": "urn:ode:example:context-family:coordinator-contact",
+          "version": "1.0.0"
+        }
+      ],
+      "basis": {
+        "kind": "stated",
+        "source": "Authored synthetic communication fixture; no real approval or delivery",
+        "recordedAt": "2026-10-01T00:00:00Z"
+      }
+    }
+  }
+}

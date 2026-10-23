@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "Work",
   "layer": "agent",
   "id": "urn:ode:example:context-personal:work",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "work",
   "status": "draft",
   "provenance": {
@@ -27,7 +27,7 @@
             "actor": "agent",
             "performerRef": {
               "objectId": "urn:ode:example:context-personal:assistant-personal",
-              "version": "1.0.0"
+              "version": "2.0.0"
             },
             "action": "Prepare the options and stakeholder map",
             "output": "proposal"
@@ -43,14 +43,14 @@
             "actor": "human",
             "performerRef": {
               "objectId": "urn:ode:example:context-personal:marina",
-              "version": "1.0.0"
+              "version": "2.0.0"
             },
             "action": "Review the proposal and record a separate decision",
             "output": "review",
             "policyRefs": [
               {
                 "objectId": "urn:ode:example:context-personal:policy",
-                "version": "1.0.0"
+                "version": "2.0.0"
               }
             ]
           }
@@ -60,13 +60,13 @@
     "acceptanceRefs": [
       {
         "objectId": "urn:ode:example:context-personal:acceptance",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "policyRefs": [
       {
         "objectId": "urn:ode:example:context-personal:policy",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ]
   }

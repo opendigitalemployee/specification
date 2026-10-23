@@ -1,0 +1,166 @@
+{
+  "synthetic": true,
+  "observations": [
+    {
+      "id": "seen-1",
+      "name": "Unestablished 1",
+      "basis": {
+        "kind": "observed",
+        "source": "Synthetic network listing",
+        "recordedAt": "2026-10-22T12:00:00Z"
+      },
+      "unknowns": [
+        "subject",
+        "role",
+        "authority"
+      ],
+      "bindings": [
+        {
+          "channelRef": {
+            "objectId": "urn:ode:example:context-company:record-channel",
+            "version": "1.0.0"
+          },
+          "address": "unverified/1"
+        }
+      ]
+    },
+    {
+      "id": "seen-2",
+      "name": "Unestablished 2",
+      "basis": {
+        "kind": "observed",
+        "source": "Synthetic network listing",
+        "recordedAt": "2026-10-22T12:00:00Z"
+      },
+      "unknowns": [
+        "subject",
+        "role",
+        "authority"
+      ],
+      "bindings": [
+        {
+          "channelRef": {
+            "objectId": "urn:ode:example:context-company:record-channel",
+            "version": "1.0.0"
+          },
+          "address": "unverified/2"
+        }
+      ]
+    },
+    {
+      "id": "seen-3",
+      "name": "Unestablished 3",
+      "basis": {
+        "kind": "observed",
+        "source": "Synthetic network listing",
+        "recordedAt": "2026-10-22T12:00:00Z"
+      },
+      "unknowns": [
+        "subject",
+        "role",
+        "authority"
+      ],
+      "bindings": [
+        {
+          "channelRef": {
+            "objectId": "urn:ode:example:context-company:record-channel",
+            "version": "1.0.0"
+          },
+          "address": "unverified/3"
+        }
+      ]
+    },
+    {
+      "id": "seen-4",
+      "name": "Unestablished 4",
+      "basis": {
+        "kind": "observed",
+        "source": "Synthetic network listing",
+        "recordedAt": "2026-10-22T12:00:00Z"
+      },
+      "unknowns": [
+        "subject",
+        "role",
+        "authority"
+      ],
+      "bindings": [
+        {
+          "channelRef": {
+            "objectId": "urn:ode:example:context-company:record-channel",
+            "version": "1.0.0"
+          },
+          "address": "unverified/4"
+        }
+      ]
+    },
+    {
+      "id": "seen-5",
+      "name": "Unestablished 5",
+      "basis": {
+        "kind": "observed",
+        "source": "Synthetic network listing",
+        "recordedAt": "2026-10-22T12:00:00Z"
+      },
+      "unknowns": [
+        "subject",
+        "role",
+        "authority"
+      ],
+      "bindings": [
+        {
+          "channelRef": {
+            "objectId": "urn:ode:example:context-company:record-channel",
+            "version": "1.0.0"
+          },
+          "address": "unverified/5"
+        }
+      ]
+    },
+    {
+      "id": "seen-6",
+      "name": "Unestablished 6",
+      "basis": {
+        "kind": "observed",
+        "source": "Synthetic network listing",
+        "recordedAt": "2026-10-22T12:00:00Z"
+      },
+      "unknowns": [
+        "subject",
+        "role",
+        "authority"
+      ],
+      "bindings": [
+        {
+          "channelRef": {
+            "objectId": "urn:ode:example:context-company:record-channel",
+            "version": "1.0.0"
+          },
+          "address": "unverified/6"
+        }
+      ]
+    },
+    {
+      "id": "seen-7",
+      "name": "Unestablished 7",
+      "basis": {
+        "kind": "observed",
+        "source": "Synthetic network listing",
+        "recordedAt": "2026-10-22T12:00:00Z"
+      },
+      "unknowns": [
+        "subject",
+        "role",
+        "authority"
+      ],
+      "bindings": [
+        {
+          "channelRef": {
+            "objectId": "urn:ode:example:context-company:record-channel",
+            "version": "1.0.0"
+          },
+          "address": "unverified/7"
+        }
+      ]
+    }
+  ]
+}

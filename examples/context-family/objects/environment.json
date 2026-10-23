@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "Environment",
   "layer": "environment",
   "id": "urn:ode:example:context-family:environment",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "environment",
   "status": "draft",
   "provenance": {
@@ -13,7 +13,7 @@
   "spec": {
     "controllerRef": {
       "objectId": "urn:ode:example:context-family:family",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "readiness": "design"
   }

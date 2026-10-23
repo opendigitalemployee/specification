@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "Work",
   "layer": "agent",
   "id": "urn:ode:example:product-employee:work",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "title": "Choose a bounded activation experiment",
   "status": "draft",
   "provenance": {
@@ -31,7 +31,7 @@
             "output": "Decision brief and forecast",
             "performerRef": {
               "objectId": "urn:ode:example:product-employee:agent",
-              "version": "2.0.0"
+              "version": "3.0.0"
             }
           },
           {
@@ -40,14 +40,14 @@
             "output": "Explicit decision or pending status",
             "performerRef": {
               "objectId": "urn:ode:example:product-employee:reviewer",
-              "version": "2.0.0"
+              "version": "3.0.0"
             }
           }
         ],
         "skillRefs": [
           {
             "objectId": "urn:ode:example:product-employee:human-skill",
-            "version": "2.0.0"
+            "version": "3.0.0"
           }
         ]
       }
@@ -55,19 +55,19 @@
     "acceptanceRefs": [
       {
         "objectId": "urn:ode:example:product-employee:check",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "skillRefs": [
       {
         "objectId": "urn:ode:example:product-employee:human-skill",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "policyRefs": [
       {
         "objectId": "urn:ode:example:product-employee:read-policy",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "stopConditions": [

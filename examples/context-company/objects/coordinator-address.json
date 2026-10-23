@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "0.4.0-draft",
+  "kind": "Identity",
+  "layer": "environment",
+  "id": "urn:ode:example:context-company:coordinator-address",
+  "version": "1.0.0",
+  "title": "coordinator-address",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true
+  },
+  "spec": {
+    "identityKind": "role",
+    "target": {
+      "roleRef": {
+        "objectId": "urn:ode:example:context-company:coordinator",
+        "version": "1.0.0"
+      },
+      "spaceRef": {
+        "objectId": "urn:ode:example:context-company:space-support",
+        "version": "2.0.0"
+      }
+    },
+    "name": "Context.Coordinator",
+    "bindings": [
+      {
+        "id": "role-file",
+        "route": "via-holder",
+        "connectionRef": {
+          "objectId": "urn:ode:example:context-company:record-channel",
+          "version": "1.0.0"
+        },
+        "since": "2026-10-01T00:00:00Z",
+        "until": null,
+        "state": "active",
+        "basis": {
+          "kind": "stated",
+          "source": "Authored synthetic communication fixture; no real approval or delivery",
+          "recordedAt": "2026-10-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

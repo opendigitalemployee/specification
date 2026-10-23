@@ -1,6 +1,6 @@
 # AFFILIATION-01: describe whom an agent serves
 
-**Procedure · 0.2.0 · specification 0.3.0-draft · 22 October 2026.** Use this when creating a normative DigitalEmployee package. The [self-description collection](self-description.md) may supply reviewed facts but is not automatically converted to a package.
+**Procedure · 0.3.0 · specification 0.4.0-draft · 22 October 2026.** Use this when creating a normative DigitalEmployee package. The [self-description collection](self-description.md) may supply reviewed facts but is not automatically converted to a package.
 
 ## Prerequisites and result
 
@@ -90,7 +90,7 @@ Return to the [procedure index](README.md).
 
 ## Persistent context and stakeholder map
 
-For persistent self-description, select AgentIdentity and Space together on DigitalEmployee. The identity selects its HomeSpace; home and working Spaces declare active membership. Follow [the context contract](../../../spec/CONTEXT.md) and [stakeholder inquiry](stakeholders.md). New worked packages are [personal](../../../examples/context-personal/README.md), [family](../../../examples/context-family/README.md) and [company](../../../examples/context-company/README.md). Older affiliation examples have also been refreshed to 0.3; their omissions remain explicit design limits.
+For persistent self-description, select Agent and Space together on DigitalEmployee. The identity selects its HomeSpace; home and working Spaces declare active membership. Follow [the context contract](../../../spec/CONTEXT.md) and [stakeholder inquiry](stakeholders.md). New worked packages are [personal](../../../examples/context-personal/README.md), [family](../../../examples/context-family/README.md) and [company](../../../examples/context-company/README.md). Older affiliation examples have also been refreshed to 0.3; their omissions remain explicit design limits.
 
 ---
 Copyright 2026 Taras Pustovoy and contributors. Licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).

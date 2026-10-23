@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.4.0-draft",
+  "kind": "InteractionContract",
+  "layer": "environment",
+  "id": "urn:ode:example:context-personal:coordinator-contact",
+  "version": "1.0.0",
+  "title": "coordinator-contact",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true
+  },
+  "spec": {
+    "participants": [
+      {
+        "participantRef": {
+          "objectId": "urn:ode:example:context-personal:personal-address",
+          "version": "1.0.0"
+        },
+        "contribution": "Ask a bounded question"
+      },
+      {
+        "participantRef": {
+          "objectId": "urn:ode:example:context-personal:coordinator-address",
+          "version": "1.0.0"
+        },
+        "contribution": "Coordinate the response"
+      }
+    ],
+    "allowedIntent": [
+      "information",
+      "expert-assessment"
+    ],
+    "attentionBudget": {
+      "messagesPerDay": 3
+    },
+    "channelRef": {
+      "objectId": "urn:ode:example:context-personal:record-channel",
+      "version": "1.0.0"
+    },
+    "policyRefs": [
+      {
+        "objectId": "urn:ode:example:context-personal:message-policy",
+        "version": "1.0.0"
+      }
+    ],
+    "proactivity": {
+      "level": "direct"
+    },
+    "communication": {
+      "senderRef": {
+        "objectId": "urn:ode:example:context-personal:personal-address",
+        "version": "1.0.0"
+      },
+      "recipientRef": {
+        "objectId": "urn:ode:example:context-personal:coordinator-address",
+        "version": "1.0.0"
+      },
+      "authorityRef": {
+        "objectId": "urn:ode:example:context-personal:marina",
+        "version": "2.0.0"
+      },
+      "since": "2026-10-01T00:00:00Z",
+      "until": null,
+      "status": "active",
+      "basis": {
+        "kind": "stated",
+        "source": "Authored synthetic communication fixture; no real approval or delivery",
+        "recordedAt": "2026-10-01T00:00:00Z"
+      },
+      "allowedDisclosureRefs": []
+    }
+  }
+}

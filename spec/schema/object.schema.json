@@ -13,7 +13,7 @@
   ],
   "properties": {
     "schemaVersion": {
-      "const": "0.3.0-draft"
+      "const": "0.4.0-draft"
     },
     "kind": {
       "enum": [
@@ -25,7 +25,9 @@
         "DecisionStyle",
         "GoalMap",
         "DigitalEmployee",
-        "AgentIdentity",
+        "Agent",
+        "Identity",
+        "Assignment",
         "Space",
         "ActivationBinding",
         "ToolBinding",
@@ -249,7 +251,8 @@
           "layer": {
             "enum": [
               "dna",
-              "agent"
+              "agent",
+              "environment"
             ]
           },
           "spec": {
@@ -284,6 +287,12 @@
                   "$ref": "#/$defs/ref"
                 },
                 "uniqueItems": true
+              },
+              "spaceRef": {
+                "$ref": "#/$defs/ref"
+              },
+              "accountableToRef": {
+                "$ref": "#/$defs/ref"
               }
             },
             "additionalProperties": false
@@ -927,7 +936,7 @@
                 },
                 "uniqueItems": true
               },
-              "basedOnAgentRef": {
+              "basedOnEmployeeRef": {
                 "$ref": "#/$defs/ref"
               },
               "requiredCapabilities": {
@@ -938,7 +947,7 @@
                 },
                 "uniqueItems": true
               },
-              "identityRef": {
+              "agentRef": {
                 "$ref": "#/$defs/ref"
               },
               "spaceRef": {
@@ -947,11 +956,11 @@
             },
             "additionalProperties": false,
             "dependentRequired": {
-              "identityRef": [
+              "agentRef": [
                 "spaceRef"
               ],
               "spaceRef": [
-                "identityRef"
+                "agentRef"
               ]
             }
           }
@@ -962,7 +971,7 @@
       "if": {
         "properties": {
           "kind": {
-            "const": "AgentIdentity"
+            "const": "Agent"
           }
         },
         "required": [
@@ -996,8 +1005,455 @@
               "description": {
                 "type": "string",
                 "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "Identity"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "layer": {
+            "enum": [
+              "environment"
+            ]
+          },
+          "spec": {
+            "type": "object",
+            "required": [
+              "identityKind",
+              "target",
+              "name",
+              "bindings"
+            ],
+            "properties": {
+              "identityKind": {
+                "enum": [
+                  "personal",
+                  "role"
+                ]
               },
-              "channelRefs": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "target": {
+                "type": "object",
+                "required": [],
+                "properties": {
+                  "subjectRef": {
+                    "$ref": "#/$defs/ref"
+                  },
+                  "roleRef": {
+                    "$ref": "#/$defs/ref"
+                  },
+                  "spaceRef": {
+                    "$ref": "#/$defs/ref"
+                  }
+                },
+                "additionalProperties": false
+              },
+              "bindings": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "route",
+                    "connectionRef",
+                    "since",
+                    "until",
+                    "state",
+                    "basis"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "route": {
+                      "enum": [
+                        "direct",
+                        "via-holder"
+                      ]
+                    },
+                    "connectionRef": {
+                      "$ref": "#/$defs/ref"
+                    },
+                    "since": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "state": {
+                      "enum": [
+                        "active",
+                        "dormant",
+                        "superseded",
+                        "revoked"
+                      ]
+                    },
+                    "basis": {
+                      "type": "object",
+                      "required": [
+                        "kind",
+                        "source",
+                        "recordedAt"
+                      ],
+                      "properties": {
+                        "kind": {
+                          "enum": [
+                            "stated",
+                            "observed",
+                            "inferred",
+                            "disputed"
+                          ]
+                        },
+                        "source": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "recordedAt": {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        "attributedToRef": {
+                          "$ref": "#/$defs/ref"
+                        },
+                        "evidenceRefs": {
+                          "type": "array",
+                          "items": {
+                            "$ref": "#/$defs/ref"
+                          },
+                          "uniqueItems": true
+                        }
+                      },
+                      "additionalProperties": false
+                    },
+                    "address": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "nativeId": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "verifiedAt": {
+                      "type": "string",
+                      "format": "date-time"
+                    }
+                  },
+                  "additionalProperties": false,
+                  "oneOf": [
+                    {
+                      "properties": {
+                        "route": {
+                          "const": "direct"
+                        }
+                      },
+                      "anyOf": [
+                        {
+                          "required": [
+                            "address"
+                          ]
+                        },
+                        {
+                          "required": [
+                            "nativeId"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "properties": {
+                        "route": {
+                          "const": "via-holder"
+                        }
+                      },
+                      "not": {
+                        "anyOf": [
+                          {
+                            "required": [
+                              "address"
+                            ]
+                          },
+                          {
+                            "required": [
+                              "nativeId"
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              "addressBook": {
+                "type": "object",
+                "required": [
+                  "mode",
+                  "contactRefs",
+                  "basis"
+                ],
+                "properties": {
+                  "mode": {
+                    "enum": [
+                      "closed",
+                      "approval",
+                      "open"
+                    ]
+                  },
+                  "contactRefs": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/ref"
+                    },
+                    "uniqueItems": true
+                  },
+                  "basis": {
+                    "type": "object",
+                    "required": [
+                      "kind",
+                      "source",
+                      "recordedAt"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "stated",
+                          "observed",
+                          "inferred",
+                          "disputed"
+                        ]
+                      },
+                      "source": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "recordedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "attributedToRef": {
+                        "$ref": "#/$defs/ref"
+                      },
+                      "evidenceRefs": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/$defs/ref"
+                        },
+                        "uniqueItems": true
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  "approverRef": {
+                    "$ref": "#/$defs/ref"
+                  },
+                  "policyRefs": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/ref"
+                    },
+                    "uniqueItems": true
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "identityKind": {
+                      "const": "personal"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "target": {
+                      "required": [
+                        "subjectRef"
+                      ],
+                      "not": {
+                        "anyOf": [
+                          {
+                            "required": [
+                              "roleRef"
+                            ]
+                          },
+                          {
+                            "required": [
+                              "spaceRef"
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "target": {
+                      "required": [
+                        "roleRef",
+                        "spaceRef"
+                      ],
+                      "not": {
+                        "required": [
+                          "subjectRef"
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "Assignment"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "layer": {
+            "enum": [
+              "environment"
+            ]
+          },
+          "spec": {
+            "type": "object",
+            "required": [
+              "holderRef",
+              "roleRef",
+              "spaceRef",
+              "since",
+              "until",
+              "basis",
+              "status"
+            ],
+            "properties": {
+              "holderRef": {
+                "$ref": "#/$defs/ref"
+              },
+              "roleRef": {
+                "$ref": "#/$defs/ref"
+              },
+              "spaceRef": {
+                "$ref": "#/$defs/ref"
+              },
+              "since": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "until": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "basis": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "source",
+                  "recordedAt"
+                ],
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "stated",
+                      "observed",
+                      "inferred",
+                      "disputed"
+                    ]
+                  },
+                  "source": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "recordedAt": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "attributedToRef": {
+                    "$ref": "#/$defs/ref"
+                  },
+                  "evidenceRefs": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/ref"
+                    },
+                    "uniqueItems": true
+                  }
+                },
+                "additionalProperties": false
+              },
+              "status": {
+                "enum": [
+                  "proposed",
+                  "active",
+                  "ended",
+                  "disputed"
+                ]
+              },
+              "decisionRef": {
+                "$ref": "#/$defs/ref"
+              },
+              "policyRefs": {
                 "type": "array",
                 "items": {
                   "$ref": "#/$defs/ref"
@@ -1131,10 +1587,88 @@
                     "roleLabel": {
                       "type": "string",
                       "minLength": 1
+                    },
+                    "since": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "format": "date-time"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
                     }
                   },
-                  "additionalProperties": false
+                  "additionalProperties": false,
+                  "dependentRequired": {
+                    "since": [
+                      "until"
+                    ],
+                    "until": [
+                      "since"
+                    ]
+                  }
                 }
+              },
+              "roleRefs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true
+              },
+              "assignmentRefs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/ref"
+                },
+                "uniqueItems": true
+              },
+              "directory": {
+                "type": "object",
+                "required": [
+                  "asOf",
+                  "validUntil",
+                  "identityRefs",
+                  "observationSourceRefs"
+                ],
+                "properties": {
+                  "asOf": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "validUntil": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "identityRefs": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/ref"
+                    },
+                    "uniqueItems": true
+                  },
+                  "observationSourceRefs": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/ref"
+                    },
+                    "uniqueItems": true
+                  }
+                },
+                "additionalProperties": false
               },
               "stakeholders": {
                 "type": "array",
@@ -1621,7 +2155,8 @@
         "properties": {
           "layer": {
             "enum": [
-              "agent"
+              "agent",
+              "environment"
             ]
           },
           "spec": {
@@ -1678,7 +2213,112 @@
                 "$ref": "#/$defs/ref"
               },
               "proactivity": {
-                "type": "object"
+                "type": "object",
+                "properties": {
+                  "level": {
+                    "enum": [
+                      "direct",
+                      "on-request",
+                      "via-owner"
+                    ]
+                  }
+                },
+                "additionalProperties": true
+              },
+              "communication": {
+                "type": "object",
+                "required": [
+                  "senderRef",
+                  "recipientRef",
+                  "authorityRef",
+                  "since",
+                  "until",
+                  "status",
+                  "basis",
+                  "allowedDisclosureRefs"
+                ],
+                "properties": {
+                  "senderRef": {
+                    "$ref": "#/$defs/ref"
+                  },
+                  "recipientRef": {
+                    "$ref": "#/$defs/ref"
+                  },
+                  "authorityRef": {
+                    "$ref": "#/$defs/ref"
+                  },
+                  "since": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "until": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "status": {
+                    "enum": [
+                      "proposed",
+                      "active",
+                      "suspended",
+                      "revoked"
+                    ]
+                  },
+                  "basis": {
+                    "type": "object",
+                    "required": [
+                      "kind",
+                      "source",
+                      "recordedAt"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "stated",
+                          "observed",
+                          "inferred",
+                          "disputed"
+                        ]
+                      },
+                      "source": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "recordedAt": {
+                        "type": "string",
+                        "format": "date-time"
+                      },
+                      "attributedToRef": {
+                        "$ref": "#/$defs/ref"
+                      },
+                      "evidenceRefs": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/$defs/ref"
+                        },
+                        "uniqueItems": true
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  "allowedDisclosureRefs": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/ref"
+                    },
+                    "uniqueItems": true
+                  },
+                  "viaAuthorityIdentityRef": {
+                    "$ref": "#/$defs/ref"
+                  }
+                },
+                "additionalProperties": false
               },
               "decisionBrief": {
                 "type": "object"
@@ -1978,7 +2618,7 @@
                 },
                 "uniqueItems": true
               },
-              "agentRefs": {
+              "employeeRefs": {
                 "type": "array",
                 "items": {
                   "$ref": "#/$defs/ref"
@@ -2991,6 +3631,37 @@
               "status": {
                 "type": "string",
                 "minLength": 1
+              },
+              "communication": {
+                "type": "object",
+                "required": [
+                  "purpose",
+                  "addressForm"
+                ],
+                "properties": {
+                  "purpose": {
+                    "type": "array",
+                    "minItems": 1,
+                    "uniqueItems": true,
+                    "items": {
+                      "enum": [
+                        "record",
+                        "live-delivery",
+                        "external",
+                        "human"
+                      ]
+                    }
+                  },
+                  "addressForm": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "durability": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": false
               }
             },
             "additionalProperties": false
@@ -3019,14 +3690,14 @@
           "spec": {
             "type": "object",
             "required": [
-              "agentRef",
+              "employeeRef",
               "environmentRef",
               "runtimeAdapter",
               "capabilities",
               "admission"
             ],
             "properties": {
-              "agentRef": {
+              "employeeRef": {
                 "$ref": "#/$defs/ref"
               },
               "environmentRef": {

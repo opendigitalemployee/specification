@@ -23,17 +23,17 @@
   "environmentRefs": [
     "Environment"
   ],
+  "employeeRef": [
+    "DigitalEmployee"
+  ],
+  "employeeRefs": [
+    "DigitalEmployee"
+  ],
+  "basedOnEmployeeRef": [
+    "DigitalEmployee"
+  ],
   "agentRef": [
-    "DigitalEmployee"
-  ],
-  "agentRefs": [
-    "DigitalEmployee"
-  ],
-  "basedOnAgentRef": [
-    "DigitalEmployee"
-  ],
-  "identityRef": [
-    "AgentIdentity"
+    "Agent"
   ],
   "homeSpaceRef": [
     "Space"
@@ -52,12 +52,14 @@
   "memberRef": [
     "Party",
     "Organization",
-    "AgentIdentity"
+    "Agent"
   ],
   "participantRef": [
     "Party",
+    "Organization",
     "DigitalEmployee",
-    "Connection"
+    "Connection",
+    "Identity"
   ],
   "performerRef": [
     "Party",
@@ -89,8 +91,48 @@
     "GoalMap",
     "Decision"
   ],
+  "channelRef": [
+    "Connection"
+  ],
   "channelRefs": [
     "Connection"
+  ],
+  "roleRef": [
+    "Role"
+  ],
+  "holderRef": [
+    "Agent",
+    "Party",
+    "Organization"
+  ],
+  "assignmentRefs": [
+    "Assignment"
+  ],
+  "identityRefs": [
+    "Identity"
+  ],
+  "contactRefs": [
+    "InteractionContract"
+  ],
+  "senderRef": [
+    "Identity"
+  ],
+  "recipientRef": [
+    "Identity"
+  ],
+  "viaAuthorityIdentityRef": [
+    "Identity"
+  ],
+  "approverRef": [
+    "Party",
+    "Organization"
+  ],
+  "accountableToRef": [
+    "Party",
+    "Organization"
+  ],
+  "observationSourceRefs": [
+    "Source"
   ],
   "workRefs": [
     "Work"

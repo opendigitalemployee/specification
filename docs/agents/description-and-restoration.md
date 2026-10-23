@@ -51,7 +51,7 @@ Report each check as not assessed, partial, passed or failed with scope/date/evi
 
 ## Current scope and later work
 
-The [synthetic description](../../examples/personal-description/0.4.0/README.md) includes profile, composition, native files, explicit dependencies and assessment. Structural checks verify declared references and bytes. No personal backup, restore trial or running-agent evaluation is produced by this route.
+The [synthetic description](../../examples/personal-description/0.5.0/README.md) includes profile, composition, native files, explicit dependencies and assessment. Structural checks verify declared references and bytes. No personal backup, restore trial or running-agent evaluation is produced by this route.
 
 Backup traversal, tail cutting and packaging are a separate product need. A restoration target and trial require their own scope. Migration exam design remains deferred. Keep description, captured resources and actual test results independently versioned and linked.
 

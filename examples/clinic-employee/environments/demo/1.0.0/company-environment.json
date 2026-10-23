@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "id": "urn:dep:demo:company-environment",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "kind": "Environment",
   "layer": "environment",
   "title": "Company Environment",
@@ -14,31 +14,31 @@
     "storageRefs": [
       {
         "objectId": "urn:dep:demo:storage",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "sourceRefs": [
       {
         "objectId": "urn:dep:demo:source",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "transformationRefs": [
       {
         "objectId": "urn:dep:demo:transform",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "worldModelRefs": [
       {
         "objectId": "urn:dep:demo:world-model",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "connectionRefs": [
       {
         "objectId": "urn:dep:demo:local-connection",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "governance": {
@@ -46,7 +46,7 @@
     },
     "controllerRef": {
       "objectId": "urn:dep:demo:organization",
-      "version": "2.0.0"
+      "version": "3.0.0"
     }
   }
 }

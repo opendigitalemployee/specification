@@ -1,18 +1,18 @@
 {
   "format": "digital-employee-lock",
-  "specVersion": "0.3.0-draft",
+  "specVersion": "0.4.0-draft",
   "packageId": "urn:ode:example:company-agent:package",
-  "packageVersion": "2.0.0",
+  "packageVersion": "3.0.0",
   "files": {
-    "manifest.json": "b2dca8e95388416decd4e1833e2c31a8010354f8a7cb25ed75bbdf872cd4f9bd",
-    "objects/agent.json": "fb10a89f54e7743cdc4dea109a27c7c46ea64c9767c9f495d0763d5a7e22df36",
-    "objects/binding.json": "352be43df1d2c25d1bdd97bb01789b23d6b1cff74dcfc286ee09f59001fb26be",
-    "objects/dna.json": "2d1573c9b6c5711305706ed7d59a7a9e7d5dbefdba32fe45a5432ba9c435ef20",
-    "objects/environment.json": "a9f7d8bf1e5c69f859453f869dc6682452a48ec3595d07c68a5dff5332833b5a",
-    "objects/party.json": "372f793710bffa7595bde9c2c725d593a5007bb5db67fb1720466287743c2f9e",
-    "objects/read-policy.json": "f71d2b7d727841cd879ca56d9c67e7afbd8b835aa02a78e373f2d46a26ff4d1a",
-    "objects/reviewer.json": "06c6b0c19661d608fffde169bfead0295eaa62afbcb6265ad9d0e2d47746f205",
-    "objects/tool.json": "a494c6a7e91ae238aed23d2847186ed462372eeddb2f0307162bcd64a3767554",
-    "objects/world.json": "e5b8ed2cf0e3eb26aff302ab30791d3a1a9e408457c19dbb72b7c902eb0b77ac"
+    "manifest.json": "529d262dfcb2e70b74d63ed146193d0c94602dc56d2502a8b940fce246885f6f",
+    "objects/party.json": "6db8bc238bbf3e0e739642f88afaf87ee73a4a4aefc7117ddfefbedec24679fe",
+    "objects/dna.json": "876236d0478e0e307846e472dc6604a3a507481cbf69b26621cdec4ccbd73860",
+    "objects/environment.json": "4965c44c410bc63005cbf753298265f8c2102b48340d2c3ae853f1d4c19a2bc9",
+    "objects/world.json": "c6282209594abbb2f4d117a730fe9254789e522e30440617848bb896075b05a8",
+    "objects/tool.json": "aeaa84e5c209122fe5cf62a3f8896484e0c0be678c08b6adc9e95e9b1fa4978c",
+    "objects/read-policy.json": "1845cc46d6a08e21092046e745b36c1ebca2454566271a2e9c12694856848537",
+    "objects/binding.json": "715ea7f9339cad75c938d0d560f1b63dcdeff09ed7e54c06d0eaabc670bab3f5",
+    "objects/agent.json": "2b80b41bd7c1c51f91d2fe0651724f316b10dce0c4cabf7059a4ec380748032c",
+    "objects/reviewer.json": "4d966c7048e647b32ee38bb7f4127652b10e1824fbca5a805e7c65fb69241c86"
   }
 }

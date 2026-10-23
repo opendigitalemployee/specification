@@ -1,0 +1,21 @@
+{
+  "identityRef": {
+    "objectId": "urn:ode:example:context-company:coordinator-address",
+    "version": "1.0.0"
+  },
+  "spaceRef": {
+    "objectId": "urn:ode:example:context-company:space-support",
+    "version": "2.0.0"
+  },
+  "channelRef": {
+    "objectId": "urn:ode:example:context-company:record-channel",
+    "version": "1.0.0"
+  },
+  "asOf": "2026-10-22T12:00:00Z",
+  "contactRef": {
+    "objectId": "urn:ode:example:context-company:coordinator-contact",
+    "version": "1.0.0"
+  },
+  "intent": "information",
+  "disclosureRefs": []
+}

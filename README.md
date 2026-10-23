@@ -5,27 +5,28 @@
 <!-- project-badges:start -->
 [![documentation: read](docs/badges/documentation.svg)](https://github.com/opendigitalemployee/specification/blob/main/spec/SPECIFICATION.md)
 [![overview: read](docs/badges/overview.svg)](https://github.com/opendigitalemployee/specification/blob/main/docs/OVERVIEW.md)
-[![format: 0.3.0-draft](docs/badges/format.svg)](https://github.com/opendigitalemployee/specification/blob/main/STATUS.md)
+[![format: 0.4.0-draft](docs/badges/format.svg)](https://github.com/opendigitalemployee/specification/blob/main/STATUS.md)
 [![schema checks: GitHub CI](docs/badges/checks.svg)](https://github.com/opendigitalemployee/specification/actions/workflows/check.yml)
 [![spec license: Apache-2.0](docs/badges/spec-license.svg)](https://github.com/opendigitalemployee/specification/blob/main/LICENSE)
 [![docs license: CC BY 4.0](docs/badges/docs-license.svg)](https://github.com/opendigitalemployee/specification/blob/main/LICENSES/CC-BY-4.0.txt)
 <!-- project-badges:end -->
 
-**Draft release 0.3.0-draft.2 · format 0.3.0-draft.** The package name and namespace remain provisional. The normative specification, schemas, examples and automated checks use Apache-2.0; explanatory documentation and glossary use CC BY 4.0. See [license scope](LICENSING.md).
+**Draft release 0.4.0-draft.1 · format 0.4.0-draft.** The package name and namespace remain provisional. The normative specification, schemas, examples and automated checks use Apache-2.0; explanatory documentation and glossary use CC BY 4.0. See [license scope](LICENSING.md).
 
 Design a digital employee around a **measurable business outcome in an imperfect world**. Agree on how its contribution will be assessed, treat work as a hypothesis for reaching that outcome, and describe the expertise, environment, permissions and checks it needs. Expertise includes doing the work and choosing the next step when evidence, interests or resources limit the options. Preserve that design independently of a runtime.
 
 ## Latest release
 
-[**v0.3.0-draft.2 — release notes**](docs/releases/0.3.0-draft.2.md) · [По-русски: что изменилось и зачем](docs/releases/0.3.0-draft.2.ru.md)
+[**v0.4.0-draft.1 — release notes**](docs/releases/0.4.0-draft.1.md) · [По-русски: что изменилось и зачем](docs/releases/0.4.0-draft.1.ru.md)
 
-**Describe how an employee responds when work does not go as planned.**
+**Describe who an agent is, how to reach a role, and whom it may contact.**
 
-- SELF-01 covers missing knowledge, uncertain outcomes, conflicting interests, resource limits, changes and failures.
-- Each response links a sourced claim and selected method to limits, review and separate evidence; gaps remain explicit.
-- Personal, family/team and corporate examples show different decision and authority boundaries.
+- Agent, DigitalEmployee and Identity distinguish the persistent subject, working configuration and addressable representation.
+- Dated assignments and scoped contacts preserve role handovers, explicit unknowns and permission boundaries.
+- Independent information and authorization requests coexist; an expert answer does not approve an action.
+- SELF-01 and COMM-01 cover these descriptions; the bilingual glossary supports pinned local extensions.
 
-Package format remains 0.3.0-draft with 36 core kinds. Assessment format is 0.2.0; structural validity does not certify behavior.
+Package format is 0.4.0-draft with 38 core kinds. This is a breaking draft; see [migration](docs/migration-0.4.md). Structural checks do not certify behavior or grant access.
 
 ## Start here
 
@@ -36,7 +37,7 @@ Package format remains 0.3.0-draft with 36 core kinds. Assessment format is 0.2.
 
 ## For personal agents
 
-Start with the [self-description guide](docs/agents/README.md), use the [blank collection](spec/research/proposals/personal-description-template/0.3.0/README.md), and compare [Aster](examples/personal-description/0.4.0/README.md). This experimental route includes composition and linked self-diagnosis with known gaps. Choose from the [procedure index](docs/agents/procedures/README.md). The normative [affiliation procedure and three worked cases](docs/agents/procedures/affiliation.md) support personal, family/project and company agents; a personal agent needs no organization ID. Description, package validation and runtime trials have separate completion criteria.
+Start with the [self-description guide](docs/agents/README.md), use the [blank collection](spec/research/proposals/personal-description-template/0.4.0/README.md), and compare [Aster](examples/personal-description/0.5.0/README.md). This experimental route includes composition and linked self-diagnosis with known gaps. Choose from the [procedure index](docs/agents/procedures/README.md). The normative [affiliation procedure and three worked cases](docs/agents/procedures/affiliation.md) support personal, family/project and company agents; a personal agent needs no organization ID. Description, package validation and runtime trials have separate completion criteria.
 
 ## Contribute
 

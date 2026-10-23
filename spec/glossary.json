@@ -1,6 +1,6 @@
 {
   "format": "digital-employee-glossary",
-  "version": "0.3",
+  "version": "0.4",
   "referenceLanguage": "en",
   "requiredLanguages": [
     "ru",
@@ -57,6 +57,26 @@
         "ru": "По каким сферам, опорам и направлениям оценивают результат и качество совместной работы.",
         "en": "Which spheres, pillars, and directions are used to assess outcomes and the quality of collaboration."
       }
+    },
+    {
+      "id": "participation",
+      "en": "Participation and accountability",
+      "ru": "Участие и ответственность",
+      "description": {
+        "en": "Participation and accountability in the ODE context.",
+        "ru": "Участие и ответственность в контексте ODE."
+      },
+      "status": "draft"
+    },
+    {
+      "id": "communication",
+      "en": "Communication and addressing",
+      "ru": "Связь и адресация",
+      "description": {
+        "en": "Communication and addressing in the ODE context.",
+        "ru": "Связь и адресация в контексте ODE."
+      },
+      "status": "draft"
     }
   ],
   "sources": [
@@ -129,28 +149,30 @@
       "id": "agent",
       "group": "core",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "locales": {
         "ru": {
           "preferred": "Агент",
           "aliases": [],
-          "definition": "Система, которая выбирает и выполняет действия для достижения заданной цели в доступных ей пределах.",
+          "definition": "Постоянный агент между рабочими конфигурациями и платформами, выбирающий один HomeSpace. Запись не доказывает способность или полномочия.",
           "example": "Агент выбирает, какой источник проверить следующим.",
           "status": "draft",
-          "basedOnRevision": 1,
+          "basedOnRevision": 2,
           "reviewedRevision": null
         },
         "en": {
           "preferred": "Agent",
           "aliases": [],
-          "definition": "A system that selects and performs actions toward a specified goal within its available scope.",
+          "definition": "A persistent agent across working configurations and runtimes, selecting one primary HomeSpace. Its record does not establish capability or authority.",
           "example": "An agent chooses which source to inspect next.",
           "status": "draft",
-          "basedOnRevision": 1,
+          "basedOnRevision": 2,
           "reviewedRevision": null
         }
       },
-      "modelKinds": [],
+      "modelKinds": [
+        "Agent"
+      ],
       "seeAlso": [
         "digital-employee",
         "workflow"
@@ -159,7 +181,7 @@
         "standard.html#workflow"
       ],
       "externalMappings": [],
-      "reviewNote": "Общее понятие; отдельного вида Agent в контракте 0.1 нет. Определение ограничено контекстом нашего стандарта."
+      "reviewNote": ""
     },
     {
       "id": "agent-dna",
@@ -474,26 +496,26 @@
     },
     {
       "id": "role",
-      "group": "execution",
+      "group": "participation",
       "status": "draft",
-      "revision": 1,
+      "revision": 2,
       "locales": {
         "ru": {
           "preferred": "Роль",
           "aliases": [],
-          "definition": "Область ответственности, определяющая вклад сотрудника, его работы и границы участия.",
+          "definition": "Переиспользуемое описание ответственности или объявленная роль в Space. Assignment задаёт держателя на срок; роль сохраняется при смене держателя.",
           "example": "Один сотрудник совмещает роли аналитика и ассистента.",
           "status": "draft",
-          "basedOnRevision": 1,
+          "basedOnRevision": 2,
           "reviewedRevision": null
         },
         "en": {
           "preferred": "Role",
           "aliases": [],
-          "definition": "An area of responsibility defining an employee’s contribution, work and boundaries of participation.",
+          "definition": "A reusable responsibility description or a declared contextual role in a Space. A dated Assignment identifies its holder; the role survives holder changes.",
           "example": "One employee combines analyst and assistant roles.",
           "status": "draft",
-          "basedOnRevision": 1,
+          "basedOnRevision": 2,
           "reviewedRevision": null
         }
       },
@@ -1773,7 +1795,7 @@
     {
       "id": "method-profile",
       "group": "execution",
-      "status": "draft",
+      "status": "deprecated",
       "revision": 1,
       "locales": {
         "en": {
@@ -1797,34 +1819,33 @@
       },
       "modelKinds": [],
       "seeAlso": [
-        "digital-employee",
-        "work"
+        "method-context"
       ],
       "docs": [
         "spec/DECISION-MAKING.md"
       ],
       "externalMappings": [],
-      "reviewNote": "Experimental decision-making vocabulary; not new core kinds."
+      "reviewNote": "Historical name; current field is methodContext."
     },
     {
       "id": "agent-identity",
       "group": "core",
-      "status": "draft",
+      "status": "deprecated",
       "revision": 1,
       "modelKinds": [
-        "AgentIdentity"
+        "Agent"
       ],
       "seeAlso": [
-        "digital-employee"
+        "agent"
       ],
       "docs": [
         "spec/CONTEXT.md"
       ],
       "externalMappings": [],
-      "reviewNote": "",
+      "reviewNote": "Historical kind name; the current core kind is Agent.",
       "locales": {
         "en": {
-          "preferred": "AgentIdentity",
+          "preferred": "AgentIdentity (historical)",
           "aliases": [],
           "definition": "Persistent agent identity across working configurations and runtimes; selects one primary HomeSpace.",
           "example": "A personal assistant retains its home while working in a family Space.",
@@ -1845,7 +1866,7 @@
     },
     {
       "id": "space",
-      "group": "core",
+      "group": "participation",
       "status": "draft",
       "revision": 1,
       "modelKinds": [
@@ -1886,7 +1907,7 @@
       "status": "draft",
       "revision": 1,
       "modelKinds": [
-        "AgentIdentity",
+        "Agent",
         "Space"
       ],
       "seeAlso": [
@@ -1901,7 +1922,7 @@
         "en": {
           "preferred": "HomeSpace",
           "aliases": [],
-          "definition": "The Space selected by AgentIdentity.homeSpaceRef; a relationship, not a separate object kind or exclusive category.",
+          "definition": "The Space selected by Agent.homeSpaceRef; a relationship, not a separate object kind or exclusive category.",
           "example": "A personal assistant retains its home while working in a family Space.",
           "status": "draft",
           "basedOnRevision": 1,
@@ -1910,7 +1931,7 @@
         "ru": {
           "preferred": "Основной дом агента",
           "aliases": [],
-          "definition": "Space, выбранное через AgentIdentity.homeSpaceRef; связь основного дома, а не отдельный вид объекта или исключительная категория.",
+          "definition": "Space, выбранное через Agent.homeSpaceRef; связь основного дома, а не отдельный вид объекта или исключительная категория.",
           "example": "Личный помощник сохраняет свой дом, работая в семейном Space.",
           "status": "draft",
           "basedOnRevision": 1,
@@ -1991,6 +2012,464 @@
           "reviewedRevision": null
         }
       }
+    },
+    {
+      "id": "subject",
+      "group": "participation",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "Agent",
+        "Party",
+        "Organization"
+      ],
+      "seeAlso": [],
+      "docs": [
+        "spec/COMMUNICATION.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Subject",
+          "aliases": [],
+          "definition": "An Agent or identified Party, including a collective party. Describing a subject does not establish authority, autonomy or unanimous agreement.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Субъект",
+          "aliases": [],
+          "definition": "Агент или именованная сторона, включая коллективную. Запись не устанавливает полномочия, автономию или единодушие.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "membership",
+      "group": "participation",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "Space"
+      ],
+      "seeAlso": [],
+      "docs": [
+        "spec/COMMUNICATION.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Membership",
+          "aliases": [],
+          "definition": "Recorded belonging to a Space, with basis and known or unknown validity; no permission follows.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Участие",
+          "aliases": [],
+          "definition": "Запись участия в Space с основанием и известным или неизвестным сроком; она не выдаёт прав.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "assignment",
+      "group": "participation",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "Assignment"
+      ],
+      "seeAlso": [],
+      "docs": [
+        "spec/COMMUNICATION.md"
+      ],
+      "externalMappings": [
+        {
+          "relation": "conceptual-reference",
+          "label": "FPF A.2.1: assignment occurrence and evidence",
+          "url": "https://github.com/ailev/FPF/blob/22984da9ba607842cd2bb4ec8e5201d4f225b69f/FPF-Spec.md#L4791-L4918",
+          "revision": "22984da9ba607842cd2bb4ec8e5201d4f225b69f",
+          "note": "ODE keeps holder, role, context and tenure separate from evidence, capability and permission. This is a scoped conceptual reference, not a full FPF relation-species implementation."
+        }
+      ],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Assignment",
+          "aliases": [],
+          "definition": "A dated, sourced relation between a holder, a contextual Role and its Space, independent of membership and permission.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Назначение",
+          "aliases": [],
+          "definition": "Датированная связь держателя, контекстной Role и её Space с основанием, отдельно от членства и разрешения.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "identity",
+      "group": "communication",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "Identity"
+      ],
+      "seeAlso": [],
+      "docs": [
+        "spec/COMMUNICATION.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Identity",
+          "aliases": [],
+          "definition": "An addressable representation targeting a subject or a contextual Role. Its stable identity survives a network change or role-holder succession.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Адресуемое представление",
+          "aliases": [],
+          "definition": "Адресуемое представление субъекта или контекстной роли; сохраняется при смене сети или держателя роли.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "communication-channel",
+      "group": "communication",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "Connection"
+      ],
+      "seeAlso": [],
+      "docs": [
+        "spec/COMMUNICATION.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Communication channel",
+          "aliases": [],
+          "definition": "A Connection with a communication block declaring address form and intended purposes; not marketing or sales distribution.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Канал связи",
+          "aliases": [],
+          "definition": "Connection с описанием формы адреса и назначения связи; не маркетинговый или сбытовой канал.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "binding",
+      "group": "communication",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "Identity"
+      ],
+      "seeAlso": [],
+      "docs": [
+        "spec/COMMUNICATION.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Binding",
+          "aliases": [],
+          "definition": "A dated Identity route on one communication Connection, directly or via the established role holder; native network IDs belong here.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Привязка адреса",
+          "aliases": [],
+          "definition": "Датированный маршрут Identity на канале: прямой или через установленного держателя роли. Здесь находятся сетевые ID.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "shared-address-book",
+      "group": "communication",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "Space"
+      ],
+      "seeAlso": [],
+      "docs": [
+        "spec/COMMUNICATION.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Shared address book",
+          "aliases": [],
+          "definition": "A pinned Space directory of published identities and separate sourced observations; visibility does not grant contact.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Общая адресная книга",
+          "aliases": [],
+          "definition": "Закреплённая версия справочника Space с Identity и отдельными наблюдениями; видимость не даёт разрешения писать.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "personal-address-book",
+      "group": "communication",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "Identity"
+      ],
+      "seeAlso": [],
+      "docs": [
+        "spec/COMMUNICATION.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Personal address book",
+          "aliases": [],
+          "definition": "An Identity selection of directed contact contracts and a rule for proposing new contacts.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Личная адресная книга",
+          "aliases": [],
+          "definition": "Выбранные Identity направленные контракты контактов и правило добавления новых связей.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "contact",
+      "group": "communication",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "InteractionContract"
+      ],
+      "seeAlso": [],
+      "docs": [
+        "spec/COMMUNICATION.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Contact",
+          "aliases": [],
+          "definition": "A directed InteractionContract describing permission scope, initiative, channel, basis and validity. Declaring it does not authenticate approval.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Контакт",
+          "aliases": [],
+          "definition": "Направленный InteractionContract с областью, инициативой, каналом, основанием и сроком; запись не удостоверяет согласие.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "package-type",
+      "group": "core",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [],
+      "seeAlso": [],
+      "docs": [
+        "spec/GLOSSARY.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Package type",
+          "aliases": [],
+          "definition": "The manifest packageType: dna, environment, employee or backup.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Вид пакета",
+          "aliases": [],
+          "definition": "packageType манифеста: dna, environment, employee или backup.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "method-context",
+      "group": "evaluation",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [],
+      "seeAlso": [],
+      "docs": [
+        "spec/GLOSSARY.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Method context",
+          "aliases": [],
+          "definition": "The versioned selection of a method, employee, goals, limits and interactions for decision episodes.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Контекст метода",
+          "aliases": [],
+          "definition": "Версионный выбор метода, сотрудника, целей, ограничений и взаимодействий для эпизодов решения.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "agent-self-description",
+      "group": "core",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [],
+      "seeAlso": [],
+      "docs": [
+        "spec/GLOSSARY.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Agent self-description",
+          "aliases": [],
+          "definition": "Sourced claims, composition, assessment and an exact index describing a particular agent.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Самоописание агента",
+          "aliases": [],
+          "definition": "Утверждения с источниками, состав, оценка и точный индекс описания конкретного агента.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    },
+    {
+      "id": "application-profile",
+      "group": "core",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [],
+      "seeAlso": [],
+      "docs": [
+        "spec/GLOSSARY.md"
+      ],
+      "externalMappings": [],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "Application profile",
+          "aliases": [],
+          "definition": "A proposed selection of ODE application scenarios; it does not select a package type.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Профиль применения",
+          "aliases": [],
+          "definition": "Предлагаемый набор сценариев применения ODE; не задаёт вид пакета.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
     }
-  ]
+  ],
+  "namespace": "ode"
 }

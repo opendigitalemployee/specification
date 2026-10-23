@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "id": "urn:dep:demo:deployment",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "kind": "Deployment",
   "layer": "deployment",
   "title": "Deployment",
@@ -10,13 +10,13 @@
     "source": "Synthetic public example; no real customer data or live connection"
   },
   "spec": {
-    "agentRef": {
+    "employeeRef": {
       "objectId": "urn:dep:demo:employee",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "environmentRef": {
       "objectId": "urn:dep:demo:company-environment",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "runtimeAdapter": "unselected",
     "capabilities": [],

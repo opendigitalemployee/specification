@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.4.0-draft",
+  "kind": "Source",
+  "layer": "environment",
+  "id": "urn:ode:example:context-personal:unestablished-addresses",
+  "version": "1.0.0",
+  "title": "unestablished-addresses",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true
+  },
+  "spec": {
+    "sourceKind": "directory-observation",
+    "coverage": {
+      "count": 7,
+      "identityStatus": "unestablished"
+    },
+    "freshness": {
+      "observedAt": "2026-10-22T12:00:00Z"
+    },
+    "locator": {
+      "path": "native/directory-observations.json"
+    }
+  }
+}

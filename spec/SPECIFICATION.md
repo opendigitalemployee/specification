@@ -1,12 +1,12 @@
 # Digital Employee Package specification draft
 
-Version `0.3.0-draft`. The names and namespace are provisional. This draft defines a package for designing, preserving and adapting digital employees. It describes independently versioned objects, included resources and exact dependencies. It does not equate successful import with successful work.
+Version `0.4.0-draft`. The names and namespace are provisional. This draft defines a package for designing, preserving and adapting digital employees. It describes independently versioned objects, included resources and exact dependencies. It does not equate successful import with successful work.
 
-The [identity, spaces and stakeholders contract](CONTEXT.md) is normative. The current catalog contains 36 kinds, including DigitalEmployee (formerly ClientAgent), AgentIdentity and Space. HomeSpace is a relation to Space. Only 0.3 packages are supported by the active tools; earlier drafts are superseded without a compatibility layer. Project, Workflow and WorkflowBinding are deferred.
+The [identity, spaces and stakeholders contract](CONTEXT.md) is normative. The current catalog contains 38 kinds, including DigitalEmployee (formerly ClientAgent), Agent and Space. HomeSpace is a relation to Space. Only 0.4 packages are supported by the active tools; earlier drafts are superseded without a compatibility layer. Project, Workflow and WorkflowBinding are deferred.
 
-Workflow, WorkflowBinding, Project and deep person models remain future proposals. See [status and proposals](../STATUS.md#next-version-proposals). DigitalEmployee, AgentIdentity, Space and stakeholder records are normative in 0.3.
+Workflow, WorkflowBinding, Project and deep person models remain future proposals. See [status and proposals](../STATUS.md#next-version-proposals). DigitalEmployee, Agent, Identity, Assignment, Space and stakeholder records are current contracts in 0.4.
 
-The model has three design layers: **Agent DNA + contextual goals + working environment → client agent**. Deployment records and operational state are additional package contents, not additional DNA inheritance layers.
+The model has three design layers: **Agent DNA + contextual goals + working environment → digital employee**. Deployment records and operational state are additional package contents, not additional DNA inheritance layers.
 
 ### Informative: professional judgment in the real world
 
@@ -18,7 +18,7 @@ A digital employee is designed to achieve agreed, measurable outcomes despite in
 
 **Working environment** describes the concepts and operating resources controlled by a person, family, team, organization or another named party. It includes party boundaries, the environment, entity types, world-model instances, sources, storage, transformations, data-product contracts, connections and knowledge governance. An environment definition is separate from the records and bytes held in its systems.
 
-**Client agent** pins a DNA version, the party it serves and an environment. It selects work, goals, methods and styles, records local customizations, and binds tools, skill activations and interaction contracts to that context. Several client agents may share an environment. Updating DNA or a shared object MUST NOT silently change these pins.
+**Digital employee** pins a DNA version, the party it serves and an environment. It selects work, goals, methods and styles, records local customizations, and binds tools, skill activations and interaction contracts to that context. Several digital employees may share an environment. Updating DNA or a shared object MUST NOT silently change these pins.
 
 The package may also contain receipts, records, facts, data snapshots, runs and evidence. Their provenance and input/definition pins MUST remain explicit. A world-model instance has its own identity; selecting an instance as current is distinct from creating a new version of a definition.
 
@@ -34,7 +34,7 @@ The package may also contain receipts, records, facts, data snapshots, runs and 
 | `ToolBinding.spec.controllerRef` (required) | Controller of the environment containing the binding | Party or Organization |
 | `WorldModel.spec.controllerRef` (required) | Party responsible for this model instance and its governance | Party or Organization |
 
-An existing `Organization` kind remains usable at these references when its richer organization identity/access boundary is needed. It is not required for personal agents. Do not create both a Party and an Organization for the same entity without an explicit reason and identity mapping. One concrete DigitalEmployee has one served-party context; a team or family can represent a collective. Multiple independent service contexts use distinct agent configurations. This draft does not specify membership, legal ownership or multi-party authority resolution.
+An existing `Organization` kind remains usable at these references when its richer organization identity/access boundary is needed. It is not required for personal agents. Do not create both a Party and an Organization for the same entity without an explicit reason and identity mapping. One concrete DigitalEmployee has one served-party context; a team or family can represent a collective. Multiple independent service contexts use distinct agent configurations. Space membership is described in CONTEXT.md. Legal ownership and general multi-party authority resolution remain outside this contract.
 
 Served party, authority party and environment controller MAY differ. A ToolBinding controller MUST match its referenced Environment controller by exact identity/version when included. A DigitalEmployee serving a different party from its Environment controller MUST declare nonempty `policyRefs` describing the access boundary. A policy reference alone MUST NOT be treated as approval or runtime enforcement. External party/environment dependencies remain unresolved requirements; consumers MUST resolve and check these relationships before admission. An omitted `authorityRef` means authority is not supplied; it MUST NOT be inferred from `servesRef` or environment control. Actual permitted actions, approvals, enforcement and revocation belong in Policy and related agreements. `ownerRef` remains separate provenance/ownership metadata; it is not a substitute for these relationships. `Policy.principalRef` and `Deployment.principal` keep their existing actor/runtime meanings.
 
@@ -48,20 +48,22 @@ References use `{ "objectId": "…", "version": "…" }`, optionally with a rela
 
 `draft`, `proposed`, `agreed` and `retired` describe definition status. They do not prove successful execution or technical authorization. Evidence and deployment admission are independent records. An unfilled parameter or unavailable measurement must not become a successful result or numeric zero.
 
-## 3. Package manifest and profiles
+The [communication and addressing contract](COMMUNICATION.md) is normative. Agent, Identity and DigitalEmployee have separate meanings; Assignment records contextual role tenure.
 
-The root MUST contain `manifest.json`. It identifies the package, version, specification version, profile, roots, object inventory, resource inventory, external dependencies and adopted standards. All object descriptors MUST agree with the actual object ID, version and kind. Included paths MUST be relative, unambiguous, stay within the package and contain no symbolic links.
+## 3. Package manifest and package types
 
-The four profiles are:
+The root MUST contain `manifest.json`. It identifies the package, version, specification version, packageType, roots, object inventory, resource inventory, external dependencies and adopted standards. All object descriptors MUST agree with the actual object ID, version and kind. Included paths MUST be relative, unambiguous, stay within the package and contain no symbolic links.
 
-| Profile | Required root | Intended use |
+The four package types are:
+
+| Package type | Required root | Intended use |
 |---|---|---|
 | `dna` | AgentDNA | Publish or edit a professional foundation |
-| `environment` | Environment | Describe or preserve a personal or shared working environment |
-| `client` | DigitalEmployee | Design or adapt a concrete employee with declared environment dependencies |
+| `environment` | Environment or Space | Describe or preserve a personal or shared working environment |
+| `employee` | DigitalEmployee | Design or adapt a concrete employee with declared environment dependencies |
 | `backup` | DigitalEmployee and explicit backup scope | Preserve the selected employee, knowledge and optional state for restoration |
 
-A package can include multiple independently versioned roots. Inclusion does not transfer ownership or grant runtime permissions. A portable client package can bundle selected environment objects while declaring infrastructure resources that must be provided at the destination.
+A package can include multiple independently versioned roots. Inclusion does not transfer ownership or grant runtime permissions. A portable employee package can bundle selected environment objects while declaring infrastructure resources that must be provided at the destination.
 
 Included dependency closure MUST be explicit. An unresolved dependency MUST cause a validation failure. An explicitly declared external dependency is a visible requirement; validators must report it, and adapters must resolve it or report a blocking gap before launch. Merely declaring it does not make a package self-contained.
 
@@ -96,7 +98,7 @@ The manifest records a standard identifier, primary specification URL, observed 
 
 ## 6. Versioned composition and local changes
 
-A client agent selects exact objects rather than copying an entire DNA catalog. A local Work or Skill may declare `basedOn` and receive its own identity/version. The client refers to this selected object. This draft does not define automatic deep merging, executable inheritance or a language-specific patch engine.
+A digital employee selects exact objects rather than copying an entire DNA catalog. A local Work or Skill may declare `basedOn` and receive its own identity/version. The employee refers to this selected object. This draft does not define automatic deep merging, executable inheritance or a language-specific patch engine.
 
 A full view of the agent resolves this composition. It remains a view of the existing objects. Provenance records why a value or method changed. Goals, metric definitions, thresholds and work methods are definitions; measurements and observations are separate state. Changed definitions require reviewing affected checks and consumers.
 
@@ -120,13 +122,13 @@ Conformance is scoped: a reader may preserve packages, an editor may round-trip 
 
 Migrating legacy formats MUST retain the source and report inferred mappings, unresolved decisions and unsupported semantics. Extracting client-specific content into a DNA object must remain a reviewed proposal. A migration MUST NOT fabricate verified environment connections or successful evidence.
 
-The schemas specify a typed minimum contract for 36 object kinds. Several domain-specific structures remain open JSON contracts in this draft; their detailed vocabularies require further examples and review. The initial implementation must describe these limits rather than claim complete coverage of every domain. Changes to normative semantics go through a documented proposal and a new specification version.
+The schemas specify a typed minimum contract for 38 object kinds. Several domain-specific structures remain open JSON contracts in this draft; their detailed vocabularies require further examples and review. The initial implementation must describe these limits rather than claim complete coverage of every domain. Changes to normative semantics go through a documented proposal and a new specification version.
 
 ### 9.1. Supported format
 
-The active contract and tools accept only `0.3.0-draft`. Earlier drafts are superseded; no compatibility schemas or automatic upgrade are shipped. Included objects, locks and bundles MUST agree with the manifest's specification version. Existing synthetic package examples were refreshed to new object/package versions and pins. Historical published tags remain historical snapshots.
+The active contract and tools accept only `0.4.0-draft`. Earlier drafts are superseded; no compatibility schemas or automatic upgrade are shipped. Included objects, locks and bundles MUST agree with the manifest's specification version. Existing synthetic package examples were refreshed to new object/package versions and pins. Historical published tags remain historical snapshots.
 
-The experimental self-description collection is independently versioned: profile/composition/index formats remain `0.1.0`, assessment format is `0.2.0`, the checklist is `0.3.0`, the template is `0.3.0` and the Aster example is `0.4.0`. It is not a DEP package. Its current checker uses only the current checklist.
+The experimental self-description collection is independently versioned: reflective description/composition formats remain `0.1.0`, index format is `0.2.0`, assessment format is `0.3.0`, the checklist is `0.4.0`, the template is `0.4.0` and the Aster example is `0.5.0`. It is not a DEP package. Its current checker uses only the current checklist. The [migration table](../docs/migration-0.4.md) records all renamed fields.
 
 ---
 Copyright 2026 Taras Pustovoy and contributors. Licensed under [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0).

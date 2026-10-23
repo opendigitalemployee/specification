@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "Check",
   "layer": "agent",
   "id": "urn:ode:example:context-personal:acceptance",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "acceptance",
   "status": "draft",
   "provenance": {

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "0.4.0-draft",
+  "kind": "Policy",
+  "layer": "environment",
+  "id": "urn:ode:example:context-family:message-policy",
+  "version": "1.0.0",
+  "title": "message-policy",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true
+  },
+  "spec": {
+    "actions": [
+      "message"
+    ],
+    "resourceScope": {
+      "scope": "Only declared contacts and allowedDisclosureRefs; inspect free text separately"
+    },
+    "mode": "allow",
+    "enforcement": "instruction"
+  }
+}

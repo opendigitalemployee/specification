@@ -1,5 +1,15 @@
 # Change history
 
+## 0.4.0-draft.1 — Agent, Identity and independent requests
+
+- Addresses and scoped contacts: Agent, Identity, Assignment, contextual Role and Space directory, including temporal routing and explicit unknowns (#27).
+- Independent information/expert/authorization requests; approval links its own request and action scope (#22).
+- Clear names for employee references, package type, method context and self-description; breaking draft with one current checker (#18).
+- COMM-01, updated SELF-01 and checklist, three context graphs, bilingual extensible glossary, migration guide and release notes.
+- No delivery, live-agent migration or runtime certification follows from structural validation.
+
+See [release notes](docs/releases/0.4.0-draft.1.md), [объяснение по-русски](docs/releases/0.4.0-draft.1.ru.md), and [migration](docs/migration-0.4.md).
+
 ## 0.3.0-draft.2 — 22 October 2026
 
 Linked SELF-01 to responses under six operating conditions; added sourced method/claim coverage, explicit gaps and separate behavior evidence. Three synthetic personal, family/team and corporate descriptions. Assessment format 0.2.0, checklist 0.3.0; core format and kinds unchanged. [Release notes](docs/releases/0.3.0-draft.2.md).

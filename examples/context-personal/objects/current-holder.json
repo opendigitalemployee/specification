@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "0.4.0-draft",
+  "kind": "Assignment",
+  "layer": "environment",
+  "id": "urn:ode:example:context-personal:current-holder",
+  "version": "1.0.0",
+  "title": "current-holder",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true
+  },
+  "spec": {
+    "holderRef": {
+      "objectId": "urn:ode:example:context-personal:successor",
+      "version": "1.0.0"
+    },
+    "roleRef": {
+      "objectId": "urn:ode:example:context-personal:coordinator",
+      "version": "1.0.0"
+    },
+    "spaceRef": {
+      "objectId": "urn:ode:example:context-personal:space-marina",
+      "version": "2.0.0"
+    },
+    "since": "2026-10-22T12:00:00Z",
+    "until": null,
+    "status": "active",
+    "basis": {
+      "kind": "stated",
+      "source": "Authored synthetic communication fixture; no real approval or delivery",
+      "recordedAt": "2026-10-01T00:00:00Z"
+    }
+  }
+}

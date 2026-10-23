@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "InteractionContract",
   "layer": "agent",
   "id": "urn:ode:example:product-employee:interaction",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "title": "Product owner decision",
   "status": "draft",
   "provenance": {
@@ -14,14 +14,14 @@
       {
         "participantRef": {
           "objectId": "urn:ode:example:product-employee:reviewer",
-          "version": "2.0.0"
+          "version": "3.0.0"
         },
         "contribution": "Review the proposed result"
       },
       {
         "participantRef": {
           "objectId": "urn:ode:example:product-employee:agent",
-          "version": "2.0.0"
+          "version": "3.0.0"
         },
         "contribution": "Prepare the proposed result"
       }
@@ -50,7 +50,7 @@
     "policyRefs": [
       {
         "objectId": "urn:ode:example:product-employee:read-policy",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ]
   }

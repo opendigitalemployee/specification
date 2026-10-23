@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "0.4.0-draft",
+  "kind": "Party",
+  "layer": "environment",
+  "id": "urn:ode:example:product-employee:analyst",
+  "version": "1.0.0",
+  "title": "Synthetic analyst; no release authority",
+  "status": "draft",
+  "provenance": {
+    "origin": "Authored synthetic product-employee scenario; no real execution or approval observed"
+  },
+  "spec": {
+    "category": "person",
+    "description": "Alex, synthetic analyst. Supplies cohort information and expert assessment; has no product release authority."
+  }
+}

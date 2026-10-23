@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "InteractionContract",
   "layer": "agent",
   "id": "urn:ode:example:context-personal:interaction",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "interaction",
   "status": "draft",
   "provenance": {
@@ -15,14 +15,14 @@
       {
         "participantRef": {
           "objectId": "urn:ode:example:context-personal:marina",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "contribution": "Review within separately established authority"
       },
       {
         "participantRef": {
           "objectId": "urn:ode:example:context-personal:assistant-personal",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "contribution": "Prepare options and reveal unknowns"
       }
@@ -37,7 +37,7 @@
     "policyRefs": [
       {
         "objectId": "urn:ode:example:context-personal:policy",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ]
   }

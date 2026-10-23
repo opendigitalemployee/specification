@@ -1,0 +1,713 @@
+{
+  "format": "ode.experimental.self-diagnosis-assessment",
+  "version": "0.4.0",
+  "assessedAt": null,
+  "evaluator": null,
+  "synthetic": false,
+  "scope": "Replace with the intended use and source boundary of this description.",
+  "checklist": {
+    "path": "docs/agents/self-diagnosis.checklist.json",
+    "version": "0.4.0",
+    "sha256": "ed09230078b8888d69e4011e5d968233262ae6b5dd487b24f7a0aac2a3a99266"
+  },
+  "designChecklist": [
+    {
+      "checkId": "D01",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D02",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D03",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D04",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D05",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D06",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D07",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D08",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D09",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D10",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D11",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D12",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D13",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D14",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D15",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D16",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D17",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D18",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D19",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D20",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D21",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D22",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D23",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D24",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D25",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D26",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Complete the stakeholder and context inquiry.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-CONTEXT"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D27",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Complete the stakeholder and context inquiry.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-CONTEXT"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D28",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Complete the stakeholder and context inquiry.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-CONTEXT"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D29",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Complete the stakeholder and context inquiry.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-CONTEXT"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "D30",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Complete the stakeholder and context inquiry.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "FUP-CONTEXT"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    }
+  ],
+  "qualityChecklist": [
+    {
+      "checkId": "Q11",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q12",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q13",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q21",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q22",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q23",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q31",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q32",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q33",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q41",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q42",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q43",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q51",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q52",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "checkId": "Q53",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "reason": "Not assessed in the blank template.",
+      "agreementStatus": "not_confirmed",
+      "behaviorEvidence": "not_evaluated",
+      "followUpRefs": [
+        "DESCRIBE"
+      ],
+      "agreementRefs": [],
+      "behaviorEvidenceRefs": []
+    }
+  ],
+  "completionCounts": {
+    "design": {
+      "filled": 0,
+      "partial": 0,
+      "missing": 30,
+      "not_applicable": 0
+    },
+    "quality": {
+      "filled": 0,
+      "partial": 0,
+      "missing": 15,
+      "not_applicable": 0
+    }
+  },
+  "agreement": "not_confirmed",
+  "behavior": "not_evaluated",
+  "descriptionMaturity": "not_assigned",
+  "formatVersion": "0.3.0",
+  "status": "draft",
+  "operatingConditions": [
+    {
+      "conditionCode": "knowledge-limits",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "methodRefs": [],
+      "reason": "No response account supplied yet.",
+      "followUpRefs": [
+        "FUP-RESPONSE"
+      ],
+      "agreementStatus": "not_confirmed",
+      "agreementRefs": [],
+      "behaviorEvidence": "not_evaluated",
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "conditionCode": "outcome-uncertainty",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "methodRefs": [],
+      "reason": "No response account supplied yet.",
+      "followUpRefs": [
+        "FUP-RESPONSE"
+      ],
+      "agreementStatus": "not_confirmed",
+      "agreementRefs": [],
+      "behaviorEvidence": "not_evaluated",
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "conditionCode": "goal-interest-conflicts",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "methodRefs": [],
+      "reason": "No response account supplied yet.",
+      "followUpRefs": [
+        "FUP-RESPONSE"
+      ],
+      "agreementStatus": "not_confirmed",
+      "agreementRefs": [],
+      "behaviorEvidence": "not_evaluated",
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "conditionCode": "resource-dependency-limits",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "methodRefs": [],
+      "reason": "No response account supplied yet.",
+      "followUpRefs": [
+        "FUP-RESPONSE"
+      ],
+      "agreementStatus": "not_confirmed",
+      "agreementRefs": [],
+      "behaviorEvidence": "not_evaluated",
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "conditionCode": "changing-conditions",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "methodRefs": [],
+      "reason": "No response account supplied yet.",
+      "followUpRefs": [
+        "FUP-RESPONSE"
+      ],
+      "agreementStatus": "not_confirmed",
+      "agreementRefs": [],
+      "behaviorEvidence": "not_evaluated",
+      "behaviorEvidenceRefs": []
+    },
+    {
+      "conditionCode": "capability-execution-limits",
+      "fillStatus": "missing",
+      "claimRefs": [],
+      "methodRefs": [],
+      "reason": "No response account supplied yet.",
+      "followUpRefs": [
+        "FUP-RESPONSE"
+      ],
+      "agreementStatus": "not_confirmed",
+      "agreementRefs": [],
+      "behaviorEvidence": "not_evaluated",
+      "behaviorEvidenceRefs": []
+    }
+  ],
+  "descriptionRef": {
+    "id": null,
+    "version": "0.4.0",
+    "path": "self-description.json",
+    "sha256": "470c103ab9e87a25f8a82e5bf70e3b84b4a8063eb3fa800d4dfbc6acc6c67b3a"
+  }
+}

@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "DigitalEmployee",
   "layer": "agent",
   "id": "urn:ode:example:context-family:assistant-family",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "assistant-family",
   "status": "draft",
   "provenance": {
@@ -13,43 +13,51 @@
   "spec": {
     "dnaRef": {
       "objectId": "urn:ode:example:context-family:dna",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "servesRef": {
       "objectId": "urn:ode:example:context-family:family",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "authorityRef": {
       "objectId": "urn:ode:example:context-family:nina",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "environmentRef": {
       "objectId": "urn:ode:example:context-family:environment",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "workRefs": [
       {
         "objectId": "urn:ode:example:context-family:work",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
-    "identityRef": {
+    "agentRef": {
       "objectId": "urn:ode:example:context-family:agent-family",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "spaceRef": {
       "objectId": "urn:ode:example:context-family:space-family",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "policyRefs": [
       {
         "objectId": "urn:ode:example:context-family:policy",
+        "version": "2.0.0"
+      },
+      {
+        "objectId": "urn:ode:example:context-family:message-policy",
         "version": "1.0.0"
       }
     ],
     "interactionRefs": [
       {
         "objectId": "urn:ode:example:context-family:interaction",
+        "version": "2.0.0"
+      },
+      {
+        "objectId": "urn:ode:example:context-family:coordinator-contact",
         "version": "1.0.0"
       }
     ]

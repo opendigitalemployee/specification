@@ -1,6 +1,6 @@
 # Company context example
 
-Synthetic ODE 0.3 package. Start with [manifest.json](manifest.json), then the Space and its stakeholders. AgentIdentity selects a HomeSpace; DigitalEmployee selects its working Space and work.
+Synthetic ODE 0.4 package. Start with [manifest.json](manifest.json), then the Space and its stakeholders. Agent selects a HomeSpace; DigitalEmployee selects its working Space and work.
 
 The company benefits, an operator bears workload, and a potentially excluded group remains explicitly unresolved.
 

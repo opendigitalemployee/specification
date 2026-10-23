@@ -1,102 +1,167 @@
 {
   "format": "digital-employee-package",
-  "specVersion": "0.3.0-draft",
+  "specVersion": "0.4.0-draft",
   "id": "urn:ode:example:context-personal:package",
-  "version": "1.0.0",
-  "profile": "client",
+  "version": "3.0.0",
   "title": "Synthetic personal agent context",
   "entrypoints": {
-    "agents": [
-      {
-        "objectId": "urn:ode:example:context-personal:assistant-personal",
-        "version": "1.0.0"
-      }
-    ],
     "environments": [
       {
         "objectId": "urn:ode:example:context-personal:environment",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "spaces": [
       {
         "objectId": "urn:ode:example:context-personal:space-marina",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "dna": [
       {
         "objectId": "urn:ode:example:context-personal:dna",
-        "version": "1.0.0"
+        "version": "2.0.0"
+      }
+    ],
+    "employees": [
+      {
+        "objectId": "urn:ode:example:context-personal:assistant-personal",
+        "version": "2.0.0"
       }
     ]
   },
   "objects": [
     {
-      "id": "urn:ode:example:context-personal:marina",
-      "version": "1.0.0",
-      "kind": "Party",
-      "path": "objects/marina.json"
-    },
-    {
-      "id": "urn:ode:example:context-personal:ilya",
-      "version": "1.0.0",
-      "kind": "Party",
-      "path": "objects/ilya.json"
-    },
-    {
-      "id": "urn:ode:example:context-personal:dna",
-      "version": "1.0.0",
-      "kind": "AgentDNA",
-      "path": "objects/dna.json"
-    },
-    {
-      "id": "urn:ode:example:context-personal:environment",
-      "version": "1.0.0",
-      "kind": "Environment",
-      "path": "objects/environment.json"
-    },
-    {
-      "id": "urn:ode:example:context-personal:agent-personal",
-      "version": "1.0.0",
-      "kind": "AgentIdentity",
-      "path": "objects/agent-personal.json"
-    },
-    {
-      "id": "urn:ode:example:context-personal:space-marina",
-      "version": "1.0.0",
-      "kind": "Space",
-      "path": "objects/space-marina.json"
-    },
-    {
       "id": "urn:ode:example:context-personal:policy",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "kind": "Policy",
       "path": "objects/policy.json"
     },
     {
+      "id": "urn:ode:example:context-personal:dna",
+      "version": "2.0.0",
+      "kind": "AgentDNA",
+      "path": "objects/dna.json"
+    },
+    {
       "id": "urn:ode:example:context-personal:acceptance",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "kind": "Check",
       "path": "objects/acceptance.json"
     },
     {
+      "id": "urn:ode:example:context-personal:space-marina",
+      "version": "2.0.0",
+      "kind": "Space",
+      "path": "objects/space-marina.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:ilya",
+      "version": "2.0.0",
+      "kind": "Party",
+      "path": "objects/ilya.json"
+    },
+    {
       "id": "urn:ode:example:context-personal:work",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "kind": "Work",
       "path": "objects/work.json"
     },
     {
       "id": "urn:ode:example:context-personal:interaction",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "kind": "InteractionContract",
       "path": "objects/interaction.json"
     },
     {
       "id": "urn:ode:example:context-personal:assistant-personal",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "kind": "DigitalEmployee",
       "path": "objects/assistant-personal.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:marina",
+      "version": "2.0.0",
+      "kind": "Party",
+      "path": "objects/marina.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:environment",
+      "version": "2.0.0",
+      "kind": "Environment",
+      "path": "objects/environment.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:agent-personal",
+      "version": "2.0.0",
+      "kind": "Agent",
+      "path": "objects/agent-personal.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:successor",
+      "version": "1.0.0",
+      "kind": "Agent",
+      "path": "objects/successor.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:record-channel",
+      "version": "1.0.0",
+      "kind": "Connection",
+      "path": "objects/record-channel.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:coordinator",
+      "version": "1.0.0",
+      "kind": "Role",
+      "path": "objects/coordinator.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:previous-holder",
+      "version": "1.0.0",
+      "kind": "Assignment",
+      "path": "objects/previous-holder.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:current-holder",
+      "version": "1.0.0",
+      "kind": "Assignment",
+      "path": "objects/current-holder.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:personal-address",
+      "version": "1.0.0",
+      "kind": "Identity",
+      "path": "objects/personal-address.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:successor-address",
+      "version": "1.0.0",
+      "kind": "Identity",
+      "path": "objects/successor-address.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:coordinator-address",
+      "version": "1.0.0",
+      "kind": "Identity",
+      "path": "objects/coordinator-address.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:message-policy",
+      "version": "1.0.0",
+      "kind": "Policy",
+      "path": "objects/message-policy.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:coordinator-contact",
+      "version": "1.0.0",
+      "kind": "InteractionContract",
+      "path": "objects/coordinator-contact.json"
+    },
+    {
+      "id": "urn:ode:example:context-personal:unestablished-addresses",
+      "version": "1.0.0",
+      "kind": "Source",
+      "path": "objects/unestablished-addresses.json"
     }
   ],
   "resources": [
@@ -104,8 +169,24 @@
       "path": "README.md",
       "mediaType": "text/markdown",
       "role": "attachment"
+    },
+    {
+      "path": "native/directory-observations.json",
+      "mediaType": "application/json",
+      "role": "attachment"
+    },
+    {
+      "path": "COMMUNICATION.md",
+      "mediaType": "text/markdown",
+      "role": "attachment"
+    },
+    {
+      "path": "native/route-query.json",
+      "mediaType": "application/json",
+      "role": "native"
     }
   ],
   "externalDependencies": [],
-  "standards": []
+  "standards": [],
+  "packageType": "employee"
 }

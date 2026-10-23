@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "Space",
   "layer": "environment",
   "id": "urn:ode:example:context-family:space-family",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "space-family",
   "status": "draft",
   "provenance": {
@@ -14,12 +14,12 @@
     "purpose": "Synthetic family context for preparation and review",
     "responsiblePartyRef": {
       "objectId": "urn:ode:example:context-family:family",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "environmentRefs": [
       {
         "objectId": "urn:ode:example:context-family:environment",
-        "version": "1.0.0"
+        "version": "2.0.0"
       }
     ],
     "memberships": [
@@ -27,7 +27,7 @@
         "id": "member-family",
         "memberRef": {
           "objectId": "urn:ode:example:context-family:family",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "status": "active",
         "basis": {
@@ -36,7 +36,7 @@
           "recordedAt": "2026-10-22T12:00:00Z",
           "attributedToRef": {
             "objectId": "urn:ode:example:context-family:nina",
-            "version": "1.0.0"
+            "version": "2.0.0"
           }
         }
       },
@@ -44,7 +44,7 @@
         "id": "member-alexey",
         "memberRef": {
           "objectId": "urn:ode:example:context-family:alexey",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "status": "active",
         "basis": {
@@ -53,7 +53,7 @@
           "recordedAt": "2026-10-22T12:00:00Z",
           "attributedToRef": {
             "objectId": "urn:ode:example:context-family:nina",
-            "version": "1.0.0"
+            "version": "2.0.0"
           }
         }
       },
@@ -61,7 +61,7 @@
         "id": "member-nina",
         "memberRef": {
           "objectId": "urn:ode:example:context-family:nina",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "status": "active",
         "basis": {
@@ -70,7 +70,7 @@
           "recordedAt": "2026-10-22T12:00:00Z",
           "attributedToRef": {
             "objectId": "urn:ode:example:context-family:nina",
-            "version": "1.0.0"
+            "version": "2.0.0"
           }
         }
       },
@@ -78,7 +78,7 @@
         "id": "member-agent-family",
         "memberRef": {
           "objectId": "urn:ode:example:context-family:agent-family",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "status": "active",
         "basis": {
@@ -87,8 +87,21 @@
           "recordedAt": "2026-10-22T12:00:00Z",
           "attributedToRef": {
             "objectId": "urn:ode:example:context-family:nina",
-            "version": "1.0.0"
+            "version": "2.0.0"
           }
+        }
+      },
+      {
+        "id": "successor-member",
+        "memberRef": {
+          "objectId": "urn:ode:example:context-family:successor",
+          "version": "1.0.0"
+        },
+        "status": "active",
+        "basis": {
+          "kind": "stated",
+          "source": "Authored synthetic communication fixture; no real approval or delivery",
+          "recordedAt": "2026-10-01T00:00:00Z"
         }
       }
     ],
@@ -97,7 +110,7 @@
         "id": "family-plan",
         "aboutRef": {
           "objectId": "urn:ode:example:context-family:work",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "relevance": [
           "receives-result"
@@ -112,7 +125,7 @@
               "recordedAt": "2026-10-22T12:00:00Z",
               "attributedToRef": {
                 "objectId": "urn:ode:example:context-family:family",
-                "version": "1.0.0"
+                "version": "2.0.0"
               }
             },
             "handling": {
@@ -123,12 +136,12 @@
         ],
         "partyRef": {
           "objectId": "urn:ode:example:context-family:family",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "representation": {
           "representativeRef": {
             "objectId": "urn:ode:example:context-family:nina",
-            "version": "1.0.0"
+            "version": "2.0.0"
           },
           "status": "unverified",
           "scope": "Scheduling; no mandate to agree for every individual."
@@ -138,7 +151,7 @@
         "id": "alexey-evening",
         "aboutRef": {
           "objectId": "urn:ode:example:context-family:work",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "relevance": [
           "receives-result",
@@ -154,7 +167,7 @@
               "recordedAt": "2026-10-22T12:00:00Z",
               "attributedToRef": {
                 "objectId": "urn:ode:example:context-family:alexey",
-                "version": "1.0.0"
+                "version": "2.0.0"
               }
             },
             "handling": {
@@ -168,14 +181,14 @@
         ],
         "partyRef": {
           "objectId": "urn:ode:example:context-family:alexey",
-          "version": "1.0.0"
+          "version": "2.0.0"
         }
       },
       {
         "id": "nina-evening",
         "aboutRef": {
           "objectId": "urn:ode:example:context-family:work",
-          "version": "1.0.0"
+          "version": "2.0.0"
         },
         "relevance": [
           "receives-result",
@@ -191,7 +204,7 @@
               "recordedAt": "2026-10-22T12:00:00Z",
               "attributedToRef": {
                 "objectId": "urn:ode:example:context-family:nina",
-                "version": "1.0.0"
+                "version": "2.0.0"
               }
             },
             "handling": {
@@ -205,7 +218,7 @@
         ],
         "partyRef": {
           "objectId": "urn:ode:example:context-family:nina",
-          "version": "1.0.0"
+          "version": "2.0.0"
         }
       }
     ],
@@ -214,6 +227,46 @@
       "scope": "This described proposal only",
       "limitations": [
         "Authored fictional sources; stakeholder completeness and authority are not independently established."
+      ]
+    },
+    "roleRefs": [
+      {
+        "objectId": "urn:ode:example:context-family:coordinator",
+        "version": "1.0.0"
+      }
+    ],
+    "assignmentRefs": [
+      {
+        "objectId": "urn:ode:example:context-family:previous-holder",
+        "version": "1.0.0"
+      },
+      {
+        "objectId": "urn:ode:example:context-family:current-holder",
+        "version": "1.0.0"
+      }
+    ],
+    "directory": {
+      "asOf": "2026-10-01T00:00:00Z",
+      "validUntil": "2026-11-01T00:00:00Z",
+      "identityRefs": [
+        {
+          "objectId": "urn:ode:example:context-family:personal-address",
+          "version": "1.0.0"
+        },
+        {
+          "objectId": "urn:ode:example:context-family:successor-address",
+          "version": "1.0.0"
+        },
+        {
+          "objectId": "urn:ode:example:context-family:coordinator-address",
+          "version": "1.0.0"
+        }
+      ],
+      "observationSourceRefs": [
+        {
+          "objectId": "urn:ode:example:context-family:unestablished-addresses",
+          "version": "1.0.0"
+        }
       ]
     }
   }

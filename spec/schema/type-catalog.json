@@ -1,5 +1,5 @@
 {
-  "specVersion": "0.3.0-draft",
+  "specVersion": "0.4.0-draft",
   "types": [
     {
       "kind": "AgentDNA",
@@ -28,7 +28,8 @@
       "kind": "Role",
       "layers": [
         "dna",
-        "agent"
+        "agent",
+        "environment"
       ],
       "requiredFields": [
         "purpose",
@@ -38,7 +39,9 @@
         "purpose",
         "responsibilityBounds",
         "workRefs",
-        "goalRefs"
+        "goalRefs",
+        "spaceRef",
+        "accountableToRef"
       ]
     },
     {
@@ -183,14 +186,14 @@
         "policyRefs",
         "checkRefs",
         "customizations",
-        "basedOnAgentRef",
+        "basedOnEmployeeRef",
         "requiredCapabilities",
-        "identityRef",
+        "agentRef",
         "spaceRef"
       ]
     },
     {
-      "kind": "AgentIdentity",
+      "kind": "Agent",
       "layers": [
         "agent"
       ],
@@ -200,8 +203,52 @@
       "fields": [
         "homeSpaceRef",
         "aliases",
-        "description",
-        "channelRefs"
+        "description"
+      ]
+    },
+    {
+      "kind": "Identity",
+      "layers": [
+        "environment"
+      ],
+      "requiredFields": [
+        "identityKind",
+        "target",
+        "name",
+        "bindings"
+      ],
+      "fields": [
+        "identityKind",
+        "name",
+        "target",
+        "bindings",
+        "addressBook"
+      ]
+    },
+    {
+      "kind": "Assignment",
+      "layers": [
+        "environment"
+      ],
+      "requiredFields": [
+        "holderRef",
+        "roleRef",
+        "spaceRef",
+        "since",
+        "until",
+        "basis",
+        "status"
+      ],
+      "fields": [
+        "holderRef",
+        "roleRef",
+        "spaceRef",
+        "since",
+        "until",
+        "basis",
+        "status",
+        "decisionRef",
+        "policyRefs"
       ]
     },
     {
@@ -223,6 +270,9 @@
         "goalRefs",
         "policyRefs",
         "memberships",
+        "roleRefs",
+        "assignmentRefs",
+        "directory",
         "stakeholders",
         "stakeholderReview"
       ]
@@ -278,7 +328,8 @@
     {
       "kind": "InteractionContract",
       "layers": [
-        "agent"
+        "agent",
+        "environment"
       ],
       "requiredFields": [
         "participants",
@@ -291,6 +342,7 @@
         "attentionBudget",
         "channelRef",
         "proactivity",
+        "communication",
         "decisionBrief",
         "policyRefs"
       ]
@@ -374,7 +426,7 @@
         "owners",
         "environmentRefs",
         "worldModelRefs",
-        "agentRefs"
+        "employeeRefs"
       ]
     },
     {
@@ -676,7 +728,8 @@
         "protocol",
         "configurationRequirements",
         "secretRefs",
-        "status"
+        "status",
+        "communication"
       ]
     },
     {
@@ -685,14 +738,14 @@
         "deployment"
       ],
       "requiredFields": [
-        "agentRef",
+        "employeeRef",
         "environmentRef",
         "runtimeAdapter",
         "capabilities",
         "admission"
       ],
       "fields": [
-        "agentRef",
+        "employeeRef",
         "environmentRef",
         "runtimeAdapter",
         "capabilities",

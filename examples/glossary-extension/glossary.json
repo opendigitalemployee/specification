@@ -1,0 +1,75 @@
+{
+  "format": "digital-employee-glossary",
+  "referenceLanguage": "en",
+  "requiredLanguages": [
+    "ru",
+    "en"
+  ],
+  "namespace": "demo",
+  "version": "0.1.0",
+  "extends": {
+    "namespace": "ode",
+    "version": "0.4",
+    "sha256": "44972909d7b6e87fd25f86c51b1a96edd7bd6d31daa9b360a7a39280ce5bc150",
+    "source": "spec/glossary.json"
+  },
+  "groups": [
+    {
+      "id": "communication",
+      "en": "Communication and addressing",
+      "ru": "Связь и адресация",
+      "description": {
+        "en": "Communication and addressing in the ODE context.",
+        "ru": "Связь и адресация в контексте ODE."
+      },
+      "status": "draft"
+    }
+  ],
+  "terms": [
+    {
+      "id": "file-post",
+      "group": "communication",
+      "status": "draft",
+      "revision": 1,
+      "modelKinds": [
+        "Connection"
+      ],
+      "seeAlso": [
+        "ode:communication-channel"
+      ],
+      "docs": [
+        "spec/COMMUNICATION.md"
+      ],
+      "externalMappings": [
+        {
+          "relation": "implementation",
+          "label": "Synthetic file mailbox",
+          "locator": "examples/context-personal/COMMUNICATION.md",
+          "revision": "0.4 example",
+          "note": "A declared file route, not a tested messaging service."
+        }
+      ],
+      "reviewNote": "",
+      "locales": {
+        "en": {
+          "preferred": "File post",
+          "aliases": [],
+          "definition": "A Connection with a communication block declaring address form and intended purposes; not marketing or sales distribution.",
+          "example": "A personal, family or company assistant uses explicit references.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        },
+        "ru": {
+          "preferred": "Файловая почта",
+          "aliases": [],
+          "definition": "Connection с описанием формы адреса и назначения связи; не маркетинговый или сбытовой канал.",
+          "example": "Личный, семейный или корпоративный помощник использует явные ссылки.",
+          "status": "draft",
+          "basedOnRevision": 1,
+          "reviewedRevision": null
+        }
+      }
+    }
+  ]
+}

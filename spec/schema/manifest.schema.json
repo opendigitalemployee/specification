@@ -5,7 +5,7 @@
     "specVersion",
     "id",
     "version",
-    "profile",
+    "packageType",
     "title",
     "entrypoints",
     "objects",
@@ -18,7 +18,7 @@
       "const": "digital-employee-package"
     },
     "specVersion": {
-      "const": "0.3.0-draft"
+      "const": "0.4.0-draft"
     },
     "id": {
       "type": "string",
@@ -28,11 +28,11 @@
       "type": "string",
       "minLength": 1
     },
-    "profile": {
+    "packageType": {
       "enum": [
         "dna",
         "environment",
-        "client",
+        "employee",
         "backup"
       ]
     },
@@ -58,7 +58,7 @@
           },
           "uniqueItems": true
         },
-        "agents": {
+        "employees": {
           "type": "array",
           "items": {
             "$ref": "#/$defs/ref"
@@ -105,7 +105,9 @@
               "DecisionStyle",
               "GoalMap",
               "DigitalEmployee",
-              "AgentIdentity",
+              "Agent",
+              "Identity",
+              "Assignment",
               "Space",
               "ActivationBinding",
               "ToolBinding",
@@ -334,7 +336,7 @@
     {
       "if": {
         "properties": {
-          "profile": {
+          "packageType": {
             "const": "backup"
           }
         }

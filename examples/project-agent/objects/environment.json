@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "Environment",
   "layer": "environment",
   "id": "urn:ode:example:project-agent:environment",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "title": "environment",
   "status": "draft",
   "provenance": {
@@ -12,13 +12,13 @@
   "spec": {
     "controllerRef": {
       "objectId": "urn:ode:example:project-agent:party",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "readiness": "design",
     "worldModelRefs": [
       {
         "objectId": "urn:ode:example:project-agent:world",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ]
   }

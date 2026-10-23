@@ -1,14 +1,15 @@
 # Procedures for agents
 
-**Informative index · 0.3.0 · 22 October 2026.** This is the maintained entrypoint for published procedures and proposed application scenarios. A procedure is an instruction for a result; a schema defines its file contract. An application profile selects several relevant tasks; it is not an agent category or `manifest.profile`.
+**Informative index · 0.4.0 · 22 October 2026.** This is the maintained entrypoint for published procedures and proposed application scenarios. A procedure is an instruction for a result; a schema defines its file contract. An application profile selects several relevant tasks; it is not an agent category or `manifest.packageType`.
 
 ## Available procedures
 
 | ID / version | When to use | Prerequisites | Result / completion |
 |---|---|---|---|
-| [SELF-01 / 0.5.0](self-description.md) | Describe an existing agent, its purpose, composition and gaps | An explicit purpose and authorized sources; unknown facts may remain unknown | Profile, composition, linked 30+15 assessment and pinned index; structural check passes; unfilled items have next steps. Experimental; independent repetition and behavior remain unverified. |
-| [AFFILIATION-01 / 0.2.0](affiliation.md) | Create a normative package for a personal or collective agent | Known served party and environment controller; exact objects or explicit external dependencies | 0.3 DigitalEmployee/Environment relationships and package pass structural validation. No Organization required for a person, family or team. |
-| [DECISION-01 / 0.2.0](decision-making.md) | Describe next-step judgment in an imperfect world | Proposed outcome, selected domain method, authorized context and explicit responsibility | Method logic, applicability, contextual profile and contrasting episodes; structural checks pass and unknowns have next steps. Experimental; professional review and runtime trials remain separate. |
+| [SELF-01 / 0.6.0](self-description.md) | Describe an existing agent, its purpose, composition and gaps | An explicit purpose and authorized sources; unknown facts may remain unknown | Self-description, composition, linked 30+15 assessment and pinned index; structural check passes; unfilled items have next steps. Experimental; independent repetition and behavior remain unverified. |
+| [COMM-01 / 0.1.0](communication.md) | Describe addressable identities and permitted interactions | Known scope and authorized sources; gaps allowed | Pinned directory, bindings, assignments and contacts; separate route/permission results. No delivery. |
+| [AFFILIATION-01 / 0.3.0](affiliation.md) | Create a normative package for a personal or collective agent | Known served party and environment controller; exact objects or explicit external dependencies | 0.4 DigitalEmployee/Environment relationships and package pass structural validation. No Organization required for a person, family or team. |
+| [DECISION-01 / 0.3.0](decision-making.md) | Describe next-step judgment in an imperfect world | Proposed outcome, selected domain method, authorized context and explicit responsibility | Method logic, applicability, method context and contrasting episodes; structural checks pass and unknowns have next steps. Experimental; professional review and runtime trials remain separate. |
 
 Composition, self-diagnosis and collection checking are stages of SELF-01, supported by the [composition guide](../component-description.md), [checklist](../self-diagnosis.md) and [collection contract](../self-description-contract.md). They do not require separately completing other application scenarios.
 
@@ -47,6 +48,8 @@ Keep each maintained procedure here with an ID, version, prerequisites, result, 
 ## Responses to imperfect-world conditions
 
 SELF-01 includes a [six-condition pass](../imperfect-world.md) linked to the existing decision-making contract. Personal, family/team and corporate examples show different authority boundaries. The assessment adds six coverage records to its 30 design and 15 quality records; no runtime trial is implied.
+
+Communication uses the existing role, interaction, governance and continuity questions: [COMM-01](communication.md). Distinguish Agent, DigitalEmployee and Identity, and information requests from authorization. Unknown routes remain gaps; no message is sent by self-diagnosis.
 
 ---
 Copyright 2026 Taras Pustovoy and contributors. Licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).

@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "id": "urn:dep:demo:dna",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "kind": "AgentDNA",
   "layer": "dna",
   "title": "Dna",
@@ -14,33 +14,33 @@
     "roleRefs": [
       {
         "objectId": "urn:dep:demo:commercial-role",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "workRefs": [
       {
         "objectId": "urn:dep:demo:brief-method",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "styleRefs": [
       {
         "objectId": "urn:dep:demo:style",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "checkRefs": [
       {
         "objectId": "urn:dep:demo:check-performance",
-        "version": "2.0.0"
+        "version": "3.0.0"
       },
       {
         "objectId": "urn:dep:demo:check-reliability",
-        "version": "2.0.0"
+        "version": "3.0.0"
       },
       {
         "objectId": "urn:dep:demo:check-alignment",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "environmentRequirements": [
@@ -57,7 +57,7 @@
     "policyRefs": [
       {
         "objectId": "urn:dep:demo:review-policy",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ]
   }

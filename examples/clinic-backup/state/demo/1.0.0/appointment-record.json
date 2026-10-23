@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "id": "urn:dep:demo:appointment-record",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "kind": "EntityRecord",
   "layer": "state",
   "title": "Appointment Record",
@@ -12,7 +12,7 @@
   "spec": {
     "entityTypeRef": {
       "objectId": "urn:dep:demo:appointment-type",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "recordId": "demo-a1",
     "attributes": {
@@ -23,7 +23,7 @@
     "sourceRefs": [
       {
         "objectId": "urn:dep:demo:source",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ]
   }

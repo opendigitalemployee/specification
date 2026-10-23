@@ -55,9 +55,9 @@ class ContextTests(unittest.TestCase):
         (self.path/'package.lock.json').write_text(json.dumps(lock))
 
     def test_minimal_home_needs_no_environment_or_organization(self):
-        self.change('space-marina',lambda s:(s.pop('environmentRefs'),s.update(stakeholders=[])))
+        self.change('space-marina',lambda s:(s.pop('environmentRefs'),s.pop('roleRefs'),s.pop('assignmentRefs'),s.pop('directory'),s.update(stakeholders=[],memberships=s['memberships'][:2])))
         manifest=contract.read(self.path/'manifest.json')
-        manifest['profile']='environment'
+        manifest['packageType']='environment'
         manifest['entrypoints']={'spaces':manifest['entrypoints']['spaces']}
         keep={'objects/marina.json','objects/agent-personal.json','objects/space-marina.json'}
         for item in manifest['objects']:
@@ -69,6 +69,7 @@ class ContextTests(unittest.TestCase):
     def test_working_space_can_differ_from_home(self):
         home=self.read('agent-personal')['spec']['homeSpaceRef']
         space=self.read('space-marina');space['id']+='-work'
+        for name in ('roleRefs','assignmentRefs','directory'):space['spec'].pop(name)
         ref={'objectId':space['id'],'version':space['version']}
         (self.path/'objects/working-space.json').write_text(json.dumps(space))
         self.change('assistant-personal',lambda s:s.update(spaceRef=ref))
@@ -76,7 +77,7 @@ class ContextTests(unittest.TestCase):
         manifest['objects'].append(dict(id=space['id'],version=space['version'],kind='Space',path='objects/working-space.json'))
         self.repin_inventory(manifest);self.verify()
         self.assertEqual(self.read('agent-personal')['spec']['homeSpaceRef'],home)
-        self.rejects('working-space',lambda s:s['memberships'][-1].update(status='retired'))
+        self.rejects('working-space',lambda s:s['memberships'][1].update(status='retired'))
 
     def test_home_requires_active_membership(self):
         self.rejects('space-marina',lambda s:s['memberships'][-1].update(status='retired'))

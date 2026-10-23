@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "0.4.0-draft",
+  "kind": "Connection",
+  "layer": "environment",
+  "id": "urn:ode:example:context-company:record-channel",
+  "version": "1.0.0",
+  "title": "record-channel",
+  "status": "draft",
+  "provenance": {
+    "synthetic": true
+  },
+  "spec": {
+    "protocol": "file-mailbox",
+    "configurationRequirements": {},
+    "secretRefs": [],
+    "communication": {
+      "purpose": [
+        "record"
+      ],
+      "addressForm": "mailboxes/<identity>/",
+      "durability": "Versioned synthetic fixture"
+    }
+  }
+}

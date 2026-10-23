@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.4.0-draft",
+  "kind": "InteractionContract",
+  "layer": "agent",
+  "id": "urn:ode:example:product-employee:analysis-interaction",
+  "version": "1.0.0",
+  "title": "Independent information and expert requests",
+  "status": "draft",
+  "provenance": {
+    "origin": "Authored synthetic scenario; not runtime evidence"
+  },
+  "spec": {
+    "participants": [
+      {
+        "participantRef": {
+          "objectId": "urn:ode:example:product-employee:analyst",
+          "version": "1.0.0"
+        },
+        "contribution": "Provide data and analysis; cannot authorize product action"
+      },
+      {
+        "participantRef": {
+          "objectId": "urn:ode:example:product-employee:agent",
+          "version": "3.0.0"
+        },
+        "contribution": "Prepare the proposed result"
+      }
+    ],
+    "allowedIntent": [
+      "information",
+      "expert-assessment"
+    ],
+    "attentionBudget": {
+      "minutesPerReview": 15
+    },
+    "decisionBrief": {
+      "required": [
+        "question",
+        "options",
+        "recommendation",
+        "consequences",
+        "deadline",
+        "whileWaiting"
+      ]
+    },
+    "policyRefs": [
+      {
+        "objectId": "urn:ode:example:product-employee:read-policy",
+        "version": "3.0.0"
+      }
+    ]
+  }
+}

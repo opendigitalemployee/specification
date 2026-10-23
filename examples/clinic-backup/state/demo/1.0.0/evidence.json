@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "id": "urn:dep:demo:evidence",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "kind": "Evidence",
   "layer": "state",
   "title": "Evidence",
@@ -12,11 +12,11 @@
   "spec": {
     "checkRef": {
       "objectId": "urn:dep:demo:check-reliability",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "runRef": {
       "objectId": "urn:dep:demo:pending-run",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "observations": [],
     "verdict": "review",

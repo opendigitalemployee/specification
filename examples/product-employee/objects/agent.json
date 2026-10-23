@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "DigitalEmployee",
   "layer": "agent",
   "id": "urn:ode:example:product-employee:agent",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "title": "Fictional product development employee",
   "status": "draft",
   "provenance": {
@@ -12,64 +12,68 @@
   "spec": {
     "dnaRef": {
       "objectId": "urn:ode:example:product-employee:dna",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "servesRef": {
       "objectId": "urn:ode:example:product-employee:party",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "authorityRef": {
       "objectId": "urn:ode:example:product-employee:reviewer",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "environmentRef": {
       "objectId": "urn:ode:example:product-employee:environment",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "workRefs": [
       {
         "objectId": "urn:ode:example:product-employee:work",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "toolBindingRefs": [
       {
         "objectId": "urn:ode:example:product-employee:binding",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "policyRefs": [
       {
         "objectId": "urn:ode:example:product-employee:read-policy",
-        "version": "2.0.0"
+        "version": "3.0.0"
       },
       {
         "objectId": "urn:ode:example:product-employee:contact-policy",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "goalRefs": [
       {
         "objectId": "urn:ode:example:product-employee:goal",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "styleRefs": [
       {
         "objectId": "urn:ode:example:product-employee:style",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "interactionRefs": [
       {
         "objectId": "urn:ode:example:product-employee:interaction",
-        "version": "2.0.0"
+        "version": "3.0.0"
+      },
+      {
+        "objectId": "urn:ode:example:product-employee:analysis-interaction",
+        "version": "1.0.0"
       }
     ],
     "checkRefs": [
       {
         "objectId": "urn:ode:example:product-employee:check",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ]
   }

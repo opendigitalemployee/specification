@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "DigitalEmployee",
   "layer": "agent",
   "id": "urn:ode:example:family-agent:agent",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "title": "agent",
   "status": "draft",
   "provenance": {
@@ -12,31 +12,31 @@
   "spec": {
     "dnaRef": {
       "objectId": "urn:ode:example:family-agent:dna",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "servesRef": {
       "objectId": "urn:ode:example:family-agent:party",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "authorityRef": {
       "objectId": "urn:ode:example:family-agent:reviewer",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "environmentRef": {
       "objectId": "urn:ode:example:family-agent:environment",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "workRefs": [],
     "toolBindingRefs": [
       {
         "objectId": "urn:ode:example:family-agent:binding",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "policyRefs": [
       {
         "objectId": "urn:ode:example:family-agent:read-policy",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ]
   }

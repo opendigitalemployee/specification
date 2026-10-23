@@ -30,7 +30,7 @@ class AffiliationTests(unittest.TestCase):
 
     def test_person_requires_no_organization(self):
         self.assertNotIn('organizationRef', ''.join(p.read_text() for p in self.root.rglob('*.json')))
-        self.assertEqual(self.verify()['specVersion'],'0.3.0-draft')
+        self.assertEqual(self.verify()['specVersion'],'0.4.0-draft')
 
     def test_three_documented_cases_have_complete_reference_paths(self):
         for name,category in [('personal-agent','person'),('family-agent','family'),('project-agent','team'),('company-agent','organization')]:
@@ -113,7 +113,7 @@ class AffiliationTests(unittest.TestCase):
 
     def test_binding_controller_must_match_environment(self):
         self.cross_boundary()
-        self.change('objects/binding.json',lambda o:o['spec']['controllerRef'].update(objectId='urn:ode:example:personal:person',version='2.0.0'))
+        self.change('objects/binding.json',lambda o:o['spec']['controllerRef'].update(objectId='urn:ode:example:personal:person',version='3.0.0'))
         with self.assertRaisesRegex(ValueError,'controllers disagree'):self.verify()
 
     def test_ref_relation_annotation_does_not_change_identity(self):
@@ -131,7 +131,7 @@ class AffiliationTests(unittest.TestCase):
     def test_refreshed_clinic_packages_valid(self):
         for name in ('clinic-employee','clinic-backup'):
             result=contract.check(ROOT/'examples'/name,ROOT)
-            self.assertEqual(result['specVersion'],'0.3.0-draft')
+            self.assertEqual(result['specVersion'],'0.4.0-draft')
 
     def test_unknown_version_rejected(self):
         self.change('manifest.json',lambda m:m.update(specVersion='9.0.0'))

@@ -1,18 +1,18 @@
 # Identity, spaces and stakeholders
 
-Normative companion to [the package specification](SPECIFICATION.md), format `0.3.0-draft`. Exact JSON shapes are in [object.schema.json](schema/object.schema.json). This draft replaces 0.1 and 0.2; the current checker accepts only 0.3.
+Normative companion to [the package specification](SPECIFICATION.md), format `0.4.0-draft`. Exact JSON shapes are in [object.schema.json](schema/object.schema.json). The current checker accepts only 0.4; previous draft tags preserve historical contracts.
 
-## DigitalEmployee and AgentIdentity
+## DigitalEmployee and Agent
 
-`DigitalEmployee` replaces `ClientAgent`. It selects a professional foundation, served party, environment and work. Its `identityRef` and `spaceRef` are optional as a pair: either both are absent or both select exact versions. A base design may omit persistent context; a description claiming a persistent agent and its working Space MUST supply both. Missing context remains a self-diagnosis gap, not an invented identity.
+`DigitalEmployee` replaces `ClientAgent`. It selects a professional foundation, served party, environment and work. Its `agentRef` and `spaceRef` are optional as a pair: either both are absent or both select exact versions. A base design may omit persistent context; a description claiming a persistent agent and its working Space MUST supply both. Missing context remains a self-diagnosis gap, not an invented identity.
 
-`AgentIdentity` is the persistent agent identity across work configurations, names and runtimes. Its envelope ID identifies the agent; `homeSpaceRef` selects exactly one current primary home. Optional `aliases`, `description` and `channelRefs` describe names and announced Connection objects. An absent channel list means no channel is declared, not that communication has been tested.
+`Agent` is the persistent agent identity across work configurations, names and runtimes. Its envelope ID identifies the agent; `homeSpaceRef` selects exactly one current primary home. Optional aliases and description describe the persistent subject. Addressing belongs to Identity and its bindings; see [COMMUNICATION.md](COMMUNICATION.md).
 
 **HomeSpace** means the Space selected as an agent's primary home. It is a relationship, not another kind or an exclusive category of Space. Several agents can share a home. The same Space may be a home for one agent and a working context for another. A change of DigitalEmployee, environment or deployment does not itself move the home.
 
-When the referenced home is included, it MUST contain an active membership of that exact AgentIdentity. The included working Space selected by a DigitalEmployee MUST also contain that identity as an active member. A working Space may differ from the HomeSpace. External exact references are permitted under ordinary package dependency rules; until resolved, their membership relations are not verified.
+When the referenced home is included, it MUST contain an active membership of that exact Agent. The included working Space selected by a DigitalEmployee MUST also contain that identity as an active member. A working Space may differ from the HomeSpace. External exact references are permitted under ordinary package dependency rules; until resolved, their membership relations are not verified.
 
-The AgentIdentity home reference is authoritative for which Space is selected as home. Space membership records describe admission separately. Disagreement is an error, not an instruction to overwrite either record. A move requires updated versions and pins; previous records must not silently reinstate an old home.
+The Agent home reference is authoritative for which Space is selected as home. Space membership records describe admission separately. Disagreement is an error, not an instruction to overwrite either record. A move requires updated versions and pins; previous records must not silently reinstate an old home.
 
 ## Space and membership
 
@@ -20,7 +20,7 @@ The AgentIdentity home reference is authoritative for which Space is selected as
 
 Space responsibility, object ownership, service to a beneficiary, authority over an employee and control of an Environment are separate relationships. Space membership MUST NOT be interpreted as permission, a work assignment, a representation mandate or automatic access to connected resources. No rights propagate from diagram containment.
 
-A membership contains a local unique ID, a `memberRef` to Party, Organization or AgentIdentity, a status (`proposed`, `active`, `retired`) and a basis. Each exact member appears once per Space version. Optional `roleLabel` is an explanation; it does not instantiate Role or establish authority.
+A membership contains a local unique ID, a `memberRef` to Party, Organization or Agent, a status (`proposed`, `active`, `retired`) and a basis. Each exact member appears once per Space version. Optional `roleLabel` is an explanation; it does not instantiate Role or establish authority.
 
 Space can link several Environments. Environment retains its controller and WorldModel/resource links. Private observations remain in their permitted sources or WorldModel scope. Sharing a Space does not expose those sources.
 
@@ -68,6 +68,10 @@ InteractionContract participants now have a typed `participantRef` and a describ
 Checks cover schemas, exact references and kinds, identity/Space membership consistency, unique local IDs, concern links, required bases, representation and resolution references, performer types, inventory and hashes. External references remain unresolved dependencies. Review quality, actual agreement, permission enforcement, stakeholder completeness and runtime behavior require separate evidence.
 
 See the [personal](../examples/context-personal/README.md), [family](../examples/context-family/README.md) and [company](../examples/context-company/README.md) examples and the [SELF-01 stakeholder inquiry](../docs/agents/procedures/stakeholders.md).
+
+## Communication in 0.4
+
+Space may publish a pinned directory and contextual Role/Assignment references. Membership may declare validity separately from recordedAt. Identity is an addressable representation, not a replacement for Agent. See [communication](COMMUNICATION.md) for temporal resolution and permission boundaries.
 
 ---
 Copyright 2026 Taras Pustovoy and contributors. Licensed under [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0).

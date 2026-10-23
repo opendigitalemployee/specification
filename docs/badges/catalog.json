@@ -21,7 +21,7 @@
     {
       "id": "format",
       "label": "format",
-      "value": "0.3.0-draft",
+      "value": "0.4.0-draft",
       "color": "#9a6815",
       "image": "format.svg",
       "href": "https://github.com/opendigitalemployee/specification/blob/main/STATUS.md"

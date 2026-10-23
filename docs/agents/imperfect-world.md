@@ -25,9 +25,9 @@ Preserve concern sources, differing interpretations and unresolved objections, i
 
 ## Save the answer in the existing collection
 
-1. Record sourced response claims in `profile.json`, using existing statement fields. Put relevant authority and unresolved questions in their existing sections. Native instructions or a JSON source can describe the method; an installed skill is not required.
+1. Record sourced response claims in `self-description.json`, using existing statement fields. Put relevant authority and unresolved questions in their existing sections. Native instructions or a JSON source can describe the method; an installed skill is not required.
 2. Register the method and its dependencies in `components.json`. Preserve availability, selection, application status and capability evidence independently. Keep environment resources outside the agent boundary unless deliberately included.
-3. In assessment format **0.2.0**, create one `operatingConditions` record per catalog code. `profileRefs` resolve to the claims; `methodRefs` resolve to composition methods. Reuse follow-up and evidence dependencies. Filled answers need a selected method; partial/missing answers need a next route; non-applicable answers need a reason specific to the declared use.
+3. In assessment format **0.2.0**, create one `operatingConditions` record per catalog code. `claimRefs` resolve to the claims; `methodRefs` resolve to composition methods. Reuse follow-up and evidence dependencies. Filled answers need a selected method; partial/missing answers need a next route; non-applicable answers need a reason specific to the declared use.
 4. Also assess the existing 30 design and 15 quality questions. The machine-readable checklist links condition prompts to those questions. The six condition records are a coverage view, not another design layer or a quality score. A complete author pass can retain gaps.
 5. Pin the profile, assessment, checklist and indexed resources. Run the collection checker and then review substantive adequacy with the responsible person. A structural pass does not establish truthful claims, human agreement, runtime enforcement or tested behavior.
 
@@ -37,9 +37,9 @@ Read the [collection contract](self-description-contract.md) for fields and chec
 
 | Context | Example | Distinct decision boundary |
 |---|---|---|
-| Personal | [Aster: weekly planning](../../examples/personal-description/0.4.0/README.md) | Alex can decide within his commitments; he cannot supply a colleague's consent. |
-| Family/team | [Hearth: shared weekend](../../examples/family-description/0.1.0/README.md) | Coordination, participant agreement, representation and spending authority are separate. A team adaptation is explained alongside the family case. |
-| Corporate | [Meridian: release recommendation](../../examples/company-description/0.1.0/README.md) | Data providers, resource owners and the release decision-maker have distinct roles and mandates. |
+| Personal | [Aster: weekly planning](../../examples/personal-description/0.5.0/README.md) | Alex can decide within his commitments; he cannot supply a colleague's consent. |
+| Family/team | [Hearth: shared weekend](../../examples/family-description/0.2.0/README.md) | Coordination, participant agreement, representation and spending authority are separate. A team adaptation is explained alongside the family case. |
+| Corporate | [Meridian: release recommendation](../../examples/company-description/0.2.0/README.md) | Data providers, resource owners and the release decision-maker have distinct roles and mandates. |
 
 Each collection includes all six condition records, a selected method, pinned source claims and explicit gaps. Their native response files describe authored continuations; they are not executed decision episodes. All behavior statuses remain `not_evaluated`. Hearth and Meridian focus on response mechanisms and leave broader profile questions open; they are not complete production-agent configurations.
 

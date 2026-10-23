@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "id": "urn:dep:demo:pending-run",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "kind": "Run",
   "layer": "state",
   "title": "Pending Run",
@@ -12,12 +12,12 @@
   "spec": {
     "specRef": {
       "objectId": "urn:dep:demo:client-brief",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "inputSnapshotRefs": [
       {
         "objectId": "urn:dep:demo:appointments-snapshot",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "executor": {

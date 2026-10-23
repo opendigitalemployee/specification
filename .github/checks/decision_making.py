@@ -51,18 +51,21 @@ def check_data(data, package, standard_root):
         require(value['kind'] in kinds, 'Wrong referenced object kind: ' + value['kind'])
         return value
 
-    profile = data['profile']; method = data['method']; bindings = profile['bindings']
-    expected = dict(agentRef=['DigitalEmployee'], goalRef=['GoalMap'],
+    profile = data['methodContext']; method = data['method']; bindings = profile['bindings']
+    expected = dict(employeeRef=['DigitalEmployee'], goalRef=['GoalMap'],
                     environmentRef=['Environment'], workRef=['Work'], styleRef=['DecisionStyle'],
-                    interactionRef=['InteractionContract'], metaSkillRef=['Skill'])
+                    metaSkillRef=['Skill'])
     resolved = {key: resolve(bindings[key], kinds) for key, kinds in expected.items()}
     policies = [resolve(pin, ['Policy']) for pin in bindings['policyRefs']]
     require(resolved['metaSkillRef']['spec'].get('skillKind') == 'meta-skill', 'Expected a meta-skill')
-    agent = resolved['agentRef']['spec']
+    agent = resolved['employeeRef']['spec']
     require(agent['environmentRef'] == bindings['environmentRef'], 'Profile environment differs from agent')
-    for scalar, plural in [('goalRef','goalRefs'), ('workRef','workRefs'), ('styleRef','styleRefs'), ('interactionRef','interactionRefs')]:
+    for scalar, plural in [('goalRef','goalRefs'), ('workRef','workRefs'), ('styleRef','styleRefs')]:
         require(bindings[scalar] in agent.get(plural, []), 'Profile binding not selected by agent: ' + scalar)
     require(all(pin in agent.get('policyRefs', []) for pin in bindings['policyRefs']), 'Unselected profile policy')
+    for ref in bindings['interactionRefs']:
+        resolve(ref,['InteractionContract'])
+        require(ref in agent.get('interactionRefs',[]),'Unselected interaction contract')
     require(bindings['metaSkillRef'] in resolved['workRef']['spec'].get('skillRefs', []), 'Work omits human meta-skill')
     extension = resolved['styleRef'].get('extensions', {}).get('org.opendigitalemployee.decision-making', {})
     require(extension == {'version':data['extensionVersion'], 'artifact':'decision-making.json'}, 'DecisionStyle extension binding missing')
@@ -70,7 +73,7 @@ def check_data(data, package, standard_root):
     limits = profile['limits']; history = {}
     for episode in data['episodes']:
         eid = episode['id']; require(eid not in history, 'Duplicate episode ID')
-        require(episode['methodVersion'] == method['version'] and episode['profileVersion'] == profile['version'], 'Method/profile version mismatch')
+        require(episode['methodVersion'] == method['version'] and episode['methodContextVersion'] == profile['version'], 'Method/profile version mismatch')
         decided = at(episode['decidedAt']); previous = episode['previousEpisodeId']
         if previous is not None:
             require(previous in history, 'Unknown or forward previous episode')
@@ -127,21 +130,59 @@ def check_data(data, package, standard_root):
             require(policy['mode'] == 'allow', 'Within-mandate requires an allowing policy')
         if authorization['status'] in ['within-mandate','approved']:
             require(policy['mode'] != 'deny', 'Deny policy cannot grant authority')
-        if authorization['status'] == 'pending':
-            require('humanRequest' in episode, 'Pending authority has no human request')
-        if 'humanRequest' in episode:
-            request = episode['humanRequest']
-            resolve(request['recipientRef'], ['Party','Organization'])
-            require(request['recipientRef'] == authorization['responsibleRef'], 'Human request goes to a different authority')
+        requests={q['id']:q for q in episode['requests']}
+        require(len(requests)==len(episode['requests']),'Duplicate request id')
+        for request in requests.values():
+            recipient=resolve(request['recipientRef'], ['Party','Organization','Identity'])
+            require(request['interactionRef'] in bindings['interactionRefs'],'Request uses unselected interaction')
+            contract=resolve(request['interactionRef'],['InteractionContract'])['spec']
+            require(all(ref in bindings['policyRefs'] for ref in request['policyRefs']),'Request uses unselected policy')
+            require(all(ref in request['policyRefs'] for ref in contract.get('policyRefs',[])),'Request omits contact policy')
+            policies=[resolve(ref,['Policy'])['spec'] for ref in request['policyRefs']]
+            for ref in request['disclosureRefs']:resolve(ref,list({o['kind'] for o in objects.values()}))
+            expected_admission='declared-permitted'
+            resolved_recipient=request['recipientRef']
+            if recipient['kind']=='Identity':
+                from communication import contact, route
+                com=contract.get('communication')
+                require(com and com['recipientRef']==request['recipientRef'],'Request has no directed identity contact')
+                sender=resolve(com['senderRef'],['Identity'])
+                require('routingSpaceRef' in request,'Identity request needs pinned routing Space')
+                routed=route(objects,request['recipientRef'],request['routingSpaceRef'],contract['channelRef'],episode['decidedAt'])
+                sent=route(objects,com['senderRef'],request['routingSpaceRef'],contract['channelRef'],episode['decidedAt'])
+                if sent['status']=='resolved':require(sent.get('holderRef')==agent.get('agentRef'),'Sender identity is not held by this employee Agent')
+                result=contact(objects,request['interactionRef'],com['senderRef'],com['recipientRef'],request['type'],episode['decidedAt'],request['disclosureRefs'],request.get('initiatingRequest'))
+                expected_admission=result['status']
+                if expected_admission=='declared-permitted' and (routed['status']!='resolved' or sent['status']!='resolved'):expected_admission='unresolved'
+                resolved_recipient=recipient['spec']['target'].get('subjectRef',routed.get('holderRef'))
+            else:
+                participants=[p['participantRef'] for p in contract['participants']]
+                if request['recipientRef'] not in participants or bindings['employeeRef'] not in participants or request['type'] not in contract['allowedIntent']:expected_admission='blocked'
+                if request['disclosureRefs'] and expected_admission=='declared-permitted':expected_admission='unresolved'
+            if any(p['mode']=='deny' for p in policies):expected_admission='blocked'
+            elif any(p['mode']=='approval-required' for p in policies) and expected_admission=='declared-permitted':expected_admission='unresolved'
+            require(request['admission']==expected_admission,'Request admission differs from contract, routing or disclosure limits')
+            if request['type']=='authorization':
+                require(resolved_recipient==authorization['responsibleRef'] or (resolved_recipient is None and request['admission']=='unresolved'),'Authorization request goes to a different authority')
+                require(request.get('candidateIds') and set(request['candidateIds'])<=set(selected),'Authorization request has no selected action scope')
             require(at(request['deadline']) >= decided, 'Request deadline predates decision')
+        approval_request=requests.get(authorization.get('requestId'))
+        if 'requestId' in authorization:
+            require(approval_request and approval_request['type']=='authorization','Authorization must reference its specific authorization request')
+        if authorization['status'] in ('pending','approved'):
+            require(approval_request,'Pending/approved authorization requires a linked request')
+        if authorization['status']=='approved':
+            require(approval_request['admission']=='declared-permitted','Approval request is not admissible')
         execution = episode['execution']
         require(set(execution['candidateIds']) <= set(selected) and len(set(execution['candidateIds'])) == len(execution['candidateIds']), 'Executed unselected or duplicate action')
         if execution['status'] != 'not-started':
             require(authorization['status'] in ['within-mandate','approved'], 'Execution without authority')
             require(decided <= at(authorization['recordedAt']) <= at(execution['startedAt']) <= at(execution['endedAt']), 'Execution chronology invalid')
             if any(candidates[c]['admissibility'] == 'requires-human' for c in execution['candidateIds']):
-                require(authorization['status'] == 'approved' and 'humanRequest' in episode, 'Human-required action lacks explicit approval/request')
-                require(episode['humanRequest']['type'] == 'authorization', 'Information request is not an authorization request')
+                require(authorization['status'] == 'approved' and approval_request, 'Human-required action lacks explicit approval/request')
+                require(approval_request['type'] == 'authorization', 'Information request is not an authorization request')
+            if authorization['status']=='approved':
+                require(set(execution['candidateIds'])<=set(approval_request['candidateIds']),'Execution exceeds authorization request scope')
             for item in inputs.values():
                 require(item['status'] == 'known', 'Execution with unknown required input')
                 age = at(execution['startedAt']) - at(item['observedAt'])

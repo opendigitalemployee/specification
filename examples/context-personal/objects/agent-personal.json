@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
-  "kind": "AgentIdentity",
+  "schemaVersion": "0.4.0-draft",
+  "kind": "Agent",
   "layer": "agent",
   "id": "urn:ode:example:context-personal:agent-personal",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "agent-personal",
   "status": "draft",
   "provenance": {
@@ -13,7 +13,7 @@
   "spec": {
     "homeSpaceRef": {
       "objectId": "urn:ode:example:context-personal:space-marina",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "description": "Synthetic persistent identity; no mailbox or runtime is claimed."
   }

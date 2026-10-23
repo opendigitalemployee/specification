@@ -1,126 +1,137 @@
 {
   "format": "digital-employee-package",
-  "specVersion": "0.3.0-draft",
+  "specVersion": "0.4.0-draft",
   "id": "urn:ode:example:product-employee:package",
-  "version": "2.0.0",
-  "profile": "client",
+  "version": "3.0.0",
   "title": "Synthetic product employee: judgment under uncertainty",
   "entrypoints": {
     "dna": [
       {
         "objectId": "urn:ode:example:product-employee:dna",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "environments": [
       {
         "objectId": "urn:ode:example:product-employee:environment",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
-    "agents": [
+    "employees": [
       {
         "objectId": "urn:ode:example:product-employee:agent",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ]
   },
   "objects": [
     {
       "id": "urn:ode:example:product-employee:agent",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "DigitalEmployee",
       "path": "objects/agent.json"
     },
     {
       "id": "urn:ode:example:product-employee:binding",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "ToolBinding",
       "path": "objects/binding.json"
     },
     {
       "id": "urn:ode:example:product-employee:check",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "Check",
       "path": "objects/check.json"
     },
     {
       "id": "urn:ode:example:product-employee:contact-policy",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "Policy",
       "path": "objects/contact-policy.json"
     },
     {
       "id": "urn:ode:example:product-employee:dna",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "AgentDNA",
       "path": "objects/dna.json"
     },
     {
       "id": "urn:ode:example:product-employee:environment",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "Environment",
       "path": "objects/environment.json"
     },
     {
       "id": "urn:ode:example:product-employee:goal",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "GoalMap",
       "path": "objects/goal.json"
     },
     {
       "id": "urn:ode:example:product-employee:human-skill",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "Skill",
       "path": "objects/human-skill.json"
     },
     {
       "id": "urn:ode:example:product-employee:interaction",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "InteractionContract",
       "path": "objects/interaction.json"
     },
     {
       "id": "urn:ode:example:product-employee:party",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "Party",
       "path": "objects/party.json"
     },
     {
       "id": "urn:ode:example:product-employee:read-policy",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "Policy",
       "path": "objects/read-policy.json"
     },
     {
       "id": "urn:ode:example:product-employee:reviewer",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "Party",
       "path": "objects/reviewer.json"
     },
     {
       "id": "urn:ode:example:product-employee:style",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "DecisionStyle",
       "path": "objects/style.json"
     },
     {
       "id": "urn:ode:example:product-employee:tool",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "ToolDefinition",
       "path": "objects/tool.json"
     },
     {
       "id": "urn:ode:example:product-employee:work",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "Work",
       "path": "objects/work.json"
     },
     {
       "id": "urn:ode:example:product-employee:world",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "kind": "WorldModel",
       "path": "objects/world.json"
+    },
+    {
+      "id": "urn:ode:example:product-employee:analyst",
+      "version": "1.0.0",
+      "kind": "Party",
+      "path": "objects/analyst.json"
+    },
+    {
+      "id": "urn:ode:example:product-employee:analysis-interaction",
+      "version": "1.0.0",
+      "kind": "InteractionContract",
+      "path": "objects/analysis-interaction.json"
     }
   ],
   "resources": [
@@ -159,5 +170,6 @@
       "required": false,
       "revision": "observed-2026-10-04"
     }
-  ]
+  ],
+  "packageType": "employee"
 }

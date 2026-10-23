@@ -1,7 +1,7 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "id": "urn:dep:demo:second-employee",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "kind": "DigitalEmployee",
   "layer": "agent",
   "title": "Second employee sharing the same company environment",
@@ -12,67 +12,67 @@
   "spec": {
     "dnaRef": {
       "objectId": "urn:dep:demo:dna",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "environmentRef": {
       "objectId": "urn:dep:demo:company-environment",
-      "version": "2.0.0"
+      "version": "3.0.0"
     },
     "workRefs": [
       {
         "objectId": "urn:dep:demo:client-brief",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "roleRefs": [
       {
         "objectId": "urn:dep:demo:commercial-role",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "goalRefs": [
       {
         "objectId": "urn:dep:demo:goals",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "styleRefs": [
       {
         "objectId": "urn:dep:demo:style",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "toolBindingRefs": [
       {
         "objectId": "urn:dep:demo:read-binding",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "activationRefs": [],
     "interactionRefs": [
       {
         "objectId": "urn:dep:demo:interaction",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "policyRefs": [
       {
         "objectId": "urn:dep:demo:review-policy",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "checkRefs": [
       {
         "objectId": "urn:dep:demo:check-performance",
-        "version": "2.0.0"
+        "version": "3.0.0"
       },
       {
         "objectId": "urn:dep:demo:check-reliability",
-        "version": "2.0.0"
+        "version": "3.0.0"
       },
       {
         "objectId": "urn:dep:demo:check-alignment",
-        "version": "2.0.0"
+        "version": "3.0.0"
       }
     ],
     "requiredCapabilities": [
@@ -82,7 +82,7 @@
     ],
     "servesRef": {
       "objectId": "urn:dep:demo:organization",
-      "version": "2.0.0"
+      "version": "3.0.0"
     }
   }
 }

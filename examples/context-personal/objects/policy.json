@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.3.0-draft",
+  "schemaVersion": "0.4.0-draft",
   "kind": "Policy",
   "layer": "agent",
   "id": "urn:ode:example:context-personal:policy",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "title": "policy",
   "status": "draft",
   "provenance": {
@@ -21,7 +21,7 @@
     "enforcement": "human",
     "principalRef": {
       "objectId": "urn:ode:example:context-personal:marina",
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     "approver": "Designated responsible human; permission not supplied by membership."
   }

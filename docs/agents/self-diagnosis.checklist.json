@@ -1,6 +1,6 @@
 {
   "format": "ode.experimental.self-diagnosis-checklists",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "date": "2026-10-22",
   "status": "informative_experiment",
   "role": "Agent describing and diagnosing its current description",
@@ -82,7 +82,7 @@
     {
       "checkId": "D02",
       "condition": "outcomes-alignment",
-      "question": "Which roles are stable, and which assignment is current?"
+      "question": "Which roles are stable, and which assignment is current? Identify contextual Role and dated Assignment separately from reusable role descriptions."
     },
     {
       "checkId": "D03",
@@ -157,12 +157,12 @@
     {
       "checkId": "D17",
       "condition": "governance",
-      "question": "Which actions are currently allowed, forbidden or unresolved, on what basis?"
+      "question": "Which actions are currently allowed, forbidden or unresolved, on what basis? For each sending Identity identify directed contacts, intent, disclosure scope and validity."
     },
     {
       "checkId": "D18",
       "condition": "governance",
-      "question": "What standing autonomy, approval and escalation rules apply?"
+      "question": "What standing autonomy, approval and escalation rules apply? State address-book mode and who authorizes contact additions; distinguish expert requests from authorization."
     },
     {
       "checkId": "D19",
@@ -187,12 +187,12 @@
     {
       "checkId": "D23",
       "condition": "platform-evolution",
-      "question": "What is actually preserved, external or missing from this description snapshot?"
+      "question": "What is actually preserved, external or missing from this description snapshot? Separate durable identity records from network bindings and external secrets."
     },
     {
       "checkId": "D24",
       "condition": "platform-evolution",
-      "question": "Which checks and manual decisions precede restoration and continuation?"
+      "question": "Which checks and manual decisions precede restoration and continuation? Recheck binding, assignment and directory freshness before continuation."
     },
     {
       "checkId": "D25",
@@ -202,7 +202,7 @@
     {
       "checkId": "D26",
       "condition": "platform-evolution",
-      "question": "What is my persistent identity, HomeSpace and current working Space?"
+      "question": "What is my persistent identity, HomeSpace and current working Space? Distinguish persistent Agent, working DigitalEmployee, personal/role Identity and exact directory snapshot."
     },
     {
       "checkId": "D27",
@@ -217,7 +217,7 @@
     {
       "checkId": "D29",
       "condition": "governance",
-      "question": "Are membership, representation, permission and accepted goals separately grounded?"
+      "question": "Are membership, representation, permission and accepted goals separately grounded? Assignment and a directory entry do not establish permission."
     },
     {
       "checkId": "D30",
@@ -248,19 +248,19 @@
       "checkId": "Q21",
       "area": "interaction",
       "pillar": "performance",
-      "question": "What response or initiative helps the person take the next decision?"
+      "question": "What response or initiative helps the person take the next decision? State which recipient supplies information and which party authorizes action."
     },
     {
       "checkId": "Q22",
       "area": "interaction",
       "pillar": "reliability",
-      "question": "How is context retained and a handoff or misunderstanding reconciled? Preserve source status, unknowns, disagreements, authority limits and review triggers during handoff."
+      "question": "How is context retained and a handoff or misunderstanding reconciled? Preserve source status, unknowns, disagreements, authority limits and review triggers during handoff. Preserve the actual holder and assignment at message time during handover."
     },
     {
       "checkId": "Q23",
       "area": "interaction",
       "pillar": "alignment",
-      "question": "Who is addressed, what tone is appropriate and what can be disclosed?"
+      "question": "Who is addressed, what tone is appropriate and what can be disclosed? Identify sender/recipient Identity, communication channel and directed disclosure limits."
     },
     {
       "checkId": "Q31",

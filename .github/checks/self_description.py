@@ -83,11 +83,11 @@ def validate(index_path, standard_root, allow_draft=False):
         require(digest(contained(root, raw)) == item['sha256'], 'Indexed digest mismatch: ' + raw)
 
     roles = {}
-    for role in ['reflective_profile', 'structured_composition', 'assessment']:
+    for role in ['reflective_description', 'structured_composition', 'assessment']:
         entries = [a for a in index['artifacts'] if a['role'] == role]
         require(len(entries) == 1, 'Exactly one artifact required for ' + role)
         roles[role] = entries[0]
-    profile = load(contained(root, roles['reflective_profile']['path']))
+    profile = load(contained(root, roles['reflective_description']['path']))
     comp = load(contained(root, roles['structured_composition']['path']))
     assessment = load(contained(root, roles['assessment']['path']))
     shape(profile, 'personal-self-description')
@@ -165,9 +165,9 @@ def validate(index_path, standard_root, allow_draft=False):
     if profile['unknowns']:
         require(followups, 'Unknowns require a follow-up route')
 
-    ap = assessment['profile']
+    ap = assessment['descriptionRef']
     require(ap['id'] == profile['descriptionId'] and ap['version'] == profile['version'], 'Assessment profile identity/version mismatch')
-    require(ap['path'] == roles['reflective_profile']['path'] and ap['sha256'] == roles['reflective_profile']['sha256'], 'Assessment profile pin mismatch')
+    require(ap['path'] == roles['reflective_description']['path'] and ap['sha256'] == roles['reflective_description']['sha256'], 'Assessment profile pin mismatch')
     checklist = assessment['checklist']
     cp = contained(standard_root, checklist['path'])
     require(checklist['path'] == 'docs/agents/self-diagnosis.checklist.json', 'Unsupported checklist catalog')
@@ -194,9 +194,9 @@ def validate(index_path, standard_root, allow_draft=False):
                 if item['fillStatus'] == 'filled':
                     require(item['methodRefs'], 'Filled response requires a selected method')
                     require(all(methods[m]['selected'] for m in item['methodRefs']), 'Filled response refers to an unselected method')
-            require(set(item['profileRefs']) <= set(claims), 'Unresolved assessment claim')
+            require(set(item['claimRefs']) <= set(claims), 'Unresolved assessment claim')
             if item['fillStatus'] in ['filled', 'partial']:
-                require(item['profileRefs'], 'Filled/partial answer requires claims')
+                require(item['claimRefs'], 'Filled/partial answer requires claims')
             require(set(item['followUpRefs']) <= set(followups), 'Unresolved follow-up')
             if item['fillStatus'] in ['partial', 'missing']:
                 require(item['followUpRefs'], 'Gap requires a follow-up route')
@@ -217,7 +217,7 @@ def validate(index_path, standard_root, allow_draft=False):
     for ref in profile['checkRefs']:
         require((ref['objectId'], ref['version']) in known_checks, 'Unresolved Check definition')
     return {'status': 'valid_draft' if draft else 'structurally_valid_author_description',
-            'descriptionId': profile['descriptionId'], 'profileVersion': profile['version'],
+            'descriptionId': profile['descriptionId'], 'descriptionVersion': profile['version'],
             'indexedFiles': len(paths), 'dependencies': len(dependencies),
             'assessmentCounts': assessment['completionCounts'],
             'operatingConditionCounts': dict(Counter(e['fillStatus'] for e in assessment['operatingConditions'])),
