@@ -1,5 +1,9 @@
 # Change history
 
+## 0.4.0-draft.3 — Support attribution
+
+Added support attribution for [8Hats Lab](https://8hats.ai/), with links to its research and Agent Desk. Documentation only: core format, schemas, examples, procedures and automated checks remain unchanged. [Release notes](docs/releases/0.4.0-draft.3.md).
+
 ## 0.4.0-draft.2 — English release communication
 
 Removed Russian release-note copies and their links from the current public tree. English notes remain; historical tags are preserved. Core format, schemas, examples and checks are unchanged from 0.4.0-draft.1. [Release notes](docs/releases/0.4.0-draft.2.md).

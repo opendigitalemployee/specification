@@ -11,13 +11,15 @@
 [![docs license: CC BY 4.0](docs/badges/docs-license.svg)](https://github.com/opendigitalemployee/specification/blob/main/LICENSES/CC-BY-4.0.txt)
 <!-- project-badges:end -->
 
-**Draft release 0.4.0-draft.2 · format 0.4.0-draft.** The package name and namespace remain provisional. The normative specification, schemas, examples and automated checks use Apache-2.0; explanatory documentation and glossary use CC BY 4.0. See [license scope](LICENSING.md).
+**Draft release 0.4.0-draft.3 · format 0.4.0-draft.** The package name and namespace remain provisional. The normative specification, schemas, examples and automated checks use Apache-2.0; explanatory documentation and glossary use CC BY 4.0. See [license scope](LICENSING.md).
 
 Design a digital employee around a **measurable business outcome in an imperfect world**. Agree on how its contribution will be assessed, treat work as a hypothesis for reaching that outcome, and describe the expertise, environment, permissions and checks it needs. Expertise includes doing the work and choosing the next step when evidence, interests or resources limit the options. Preserve that design independently of a runtime.
 
+Supported by [8Hats Lab](https://8hats.ai/), researching how humans and AI agents organize, verify, and share accountability for real work ([8Hats Lab Research](https://8hats.ai/research)).
+
 ## Latest release
 
-[**v0.4.0-draft.2 — release notes**](docs/releases/0.4.0-draft.2.md) · [Full 0.4 changes](docs/releases/0.4.0-draft.1.md)
+[**v0.4.0-draft.3 — release notes**](docs/releases/0.4.0-draft.3.md) · [Full 0.4 changes](docs/releases/0.4.0-draft.1.md)
 
 **Describe who an agent is, how to reach a role, and whom it may contact.**
 
@@ -61,6 +63,10 @@ Package/backup CLI tools and runtime adapters are **not distributed**. Read-only
 - [Change history](CHANGELOG.md), [contribution guidance](CONTRIBUTING.md), and a generated [release manifest](release-manifest.json) recording sources, hashes and checks.
 
 The website is [opendigitalemployee.org](https://opendigitalemployee.org). Definitions originate in the standard source; website copy and visual explanations are separate views. This directory is generated: propose changes through review and incorporate them into the source before re-export.
+
+## Supporters
+
+[8Hats Lab](https://8hats.ai/) supports this project. See [8Hats Lab Research](https://8hats.ai/research) and [Agent Desk](https://8hats.ai/agent-desk).
 
 ## Maintainers and licensing
 
